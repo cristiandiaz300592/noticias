@@ -1,23 +1,17 @@
 {
-  "actualizado": "2026-11-28T19:00:30.611592+00:00",
+  "actualizado": "2026-11-28T19:30:27.405652+00:00",
   "noticias": [
+    {
+      "titulo": "La Roja femenina cayó ante España en el inicio de su gira europea",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/la-roja-femenina-cayo-ante-espana-en-el-inicio-de-su-gira-europea/2026-11-28/160814.html",
+      "fecha_publicacion": "2026-11-28 160814"
+    },
     {
       "titulo": "[ESTADISTICAS] La tabla de posiciones de la Liga de Primera en la fecha 29",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/estadisticas-la-tabla-de-posiciones-de-la-liga-de-primera-en-la-fecha-29/2026-11-28/144730.html",
       "fecha_publicacion": "2026-11-28 144730"
-    },
-    {
-      "titulo": "Los resultados de la penúltima fecha de la Liga de Primera 2026",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/los-resultados-de-la-penultima-fecha-de-la-liga-de-primera-2026/2026-11-28/143955.html",
-      "fecha_publicacion": "2026-11-28 143955"
-    },
-    {
-      "titulo": "Gustavo Alvarez descartó rumores sobre La Roja: Estoy 24 horas trabajando en Liga de Quito",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/gustavo-alvarez-descarto-rumores-sobre-la-roja-estoy-24-horas/2026-11-28/111301.html",
-      "fecha_publicacion": "2026-11-28 111301"
     },
     {
       "titulo": "Colo Colo mueve las piezas por Vidal: Mosa y Pizarro se reunieron con el ’King’ para ver su renovación",
@@ -56,16 +50,10 @@
       "fecha_publicacion": "2026-11-27 133934"
     },
     {
-      "titulo": "Ortiz: Vidal tiene un contrato vigente y considero que es una pieza fundamental",
+      "titulo": "Sartor quiso sacar a Milad de la ANFP",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/ortiz-vidal-tiene-un-contrato-vigente-y-considero-que-es-una-pieza/2026-11-27/131259.html",
-      "fecha_publicacion": "2026-11-27 131259"
-    },
-    {
-      "titulo": "Chats del Caso Sartor destapan gestión por negocio ligado a la ANFP a espaldas de Michael Clark",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/chats-del-caso-sartor-destapan-gestion-por-negocio-ligado-a-la-anfp-a/2026-11-27/113214.html",
-      "fecha_publicacion": "2026-11-27 113214"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/sartor-quiso-sacar-a-milad-de-la-anfp/2026-11-27/113040.html",
+      "fecha_publicacion": "2026-11-27 113040"
     }
   ]
 }
