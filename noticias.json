@@ -1,11 +1,29 @@
 {
-  "actualizado": "2026-11-29T23:00:41.797478+00:00",
+  "actualizado": "2026-11-29T23:30:32.445092+00:00",
   "noticias": [
     {
-      "titulo": "[VIDEO] Zampedri marcó de penal y puso a la UC en ventaja sobre Huachipato",
+      "titulo": "La UC venció a Huachipato con el gol 30 de Zampedri, pero se quedó sin opciones de ganar el Chile 2",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/11/29/1218545/universidad-catolica-huachipato-campeonato-nacional.html",
+      "fecha_publicacion": "2026-11-29 20:03"
+    },
+    {
+      "titulo": "La UC cumplió ante Huachipato, pero se quedó sin \"Chile 2\"",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/video-zampedri-marco-de-penal-y-puso-a-la-uc-en-ventaja-sobre-huachipato/2026-11-29/184106.html",
-      "fecha_publicacion": "2026-11-29 184106"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/la-uc-cumplio-ante-huachipato-pero-se-quedo-sin-chile-2/2026-11-29/194158.html",
+      "fecha_publicacion": "2026-11-29 194158"
+    },
+    {
+      "titulo": "La U aplastó a Deportes Concepción y aseguró el \"Chile 2\" a la Copa Libertadores",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-u-aplasto-a-deportes-concepcion-y-aseguro-el-chile-2-a-la-copa/2026-11-29/190827.html",
+      "fecha_publicacion": "2026-11-29 190827"
+    },
+    {
+      "titulo": "La lucha por la permanencia en la penúltima fecha de la Liga de Primera",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-lucha-por-la-permanencia-en-la-penultima-fecha-de-la-liga-de-primera/2026-11-29/181659.html",
+      "fecha_publicacion": "2026-11-29 181659"
     },
     {
       "titulo": "Yerko Águila emociona tras avance de Arica en Liguilla: volvió al fútbol tras muerte de sus padres",
@@ -20,33 +38,15 @@
       "fecha_publicacion": "2026-11-29 10:05"
     },
     {
-      "titulo": "Así se jugarán las semifinales de la Liguilla de Ascenso: solo quedan cuatro equipos en carrera",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/11/29/liguilla-liga-de-ascenso-programacion-semifinales-recoleta-san-luis-arica-antofagasta.shtml",
-      "fecha_publicacion": "2026-11-29 09:46"
-    },
-    {
-      "titulo": "Luto en fútbol chileno: muere Martín Opazo, capitán Sub 18 de Deportes Recoleta",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/11/29/muere-martin-opazo-capitan-de-deportes-recoleta-sub-18.shtml",
-      "fecha_publicacion": "2026-11-29 09:09"
-    },
-    {
-      "titulo": "Coquimbo Unido extendió su invicto con sólido triunfo frente a Deportes Limache",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/coquimbo-unido-extendio-su-invicto-con-solido-triunfo-frente-a-deportes/2026-11-28/202321.html",
-      "fecha_publicacion": "2026-11-28 202321"
-    },
-    {
       "titulo": "[ESTADISTICAS] La tabla de posiciones de la Liga de Primera en la fecha 29",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/estadisticas-la-tabla-de-posiciones-de-la-liga-de-primera-en-la-fecha-29/2026-11-28/144730.html",
       "fecha_publicacion": "2026-11-28 144730"
     },
     {
-      "titulo": "[Radio en vivo🎙] La U golea a Concepción y tiene un pie en la Libertadores",
+      "titulo": "Los resultados de la penúltima fecha en la Liga de Primera",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/radio-en-vivo-la-u-golea-a-concepcion-y-tiene-un-pie-en-la/2026-11-28/143955.html",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/los-resultados-de-la-penultima-fecha-en-la-liga-de-primera/2026-11-28/143955.html",
       "fecha_publicacion": "2026-11-28 143955"
     }
   ]
