@@ -1,11 +1,23 @@
 {
-  "actualizado": "2026-11-29T02:30:27.461856+00:00",
+  "actualizado": "2026-11-29T03:00:32.574200+00:00",
   "noticias": [
+    {
+      "titulo": "Unión La Calera y U. de Concepción protagonizan una \"final\" por la permanencia",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/union-la-calera-y-u-de-concepcion-protagonizan-una-final-por-la/2026-11-28/235416.html",
+      "fecha_publicacion": "2026-11-28 235416"
+    },
     {
       "titulo": "Fernando Ortiz y la vuelta de Leandro Hernández: \"El fútbol y la vida continúan\"",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/fernando-ortiz-y-la-vuelta-de-leandro-hernandez-el-futbol-y-la-vida/2026-11-28/232450.html",
       "fecha_publicacion": "2026-11-28 232450"
+    },
+    {
+      "titulo": "Vidal: Amo a Colo Colo, quiero seguir jugando e ir por la segunda el próximo año",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/vidal-amo-a-colo-colo-quiero-seguir-jugando-e-ir-por-la-segunda-el/2026-11-28/232303.html",
+      "fecha_publicacion": "2026-11-28 232303"
     },
     {
       "titulo": "Familia de Vozinha llegó al Monumental y se quedó con las ganas de verlo jugar",
@@ -66,18 +78,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/la-roja-femenina-cayo-ante-espana-en-el-inicio-de-su-gira-europea/2026-11-28/160814.html",
       "fecha_publicacion": "2026-11-28 160814"
-    },
-    {
-      "titulo": "[ESTADISTICAS] La tabla de posiciones de la Liga de Primera en la fecha 29",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/estadisticas-la-tabla-de-posiciones-de-la-liga-de-primera-en-la-fecha-29/2026-11-28/144730.html",
-      "fecha_publicacion": "2026-11-28 144730"
-    },
-    {
-      "titulo": "Colo Colo mueve las piezas por Vidal: Mosa y Pizarro se reunieron con el ’King’ para ver su renovación",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/11/28/colo-colo-mueve-las-piezas-por-vidal-mosa-y-pizarro-se-reunieron-con-el-king-para-ver-su-renovacion.shtml",
-      "fecha_publicacion": "2026-11-28 09:25"
     },
     {
       "titulo": "Directorio de la ANFP descartó denunciar a Cobresal y Limache tras acusación de La Calera y UdeC",
