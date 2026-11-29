@@ -1,11 +1,23 @@
 {
-  "actualizado": "2026-11-29T01:00:30.429681+00:00",
+  "actualizado": "2026-11-29T01:30:30.707337+00:00",
   "noticias": [
     {
-      "titulo": "[VIDEO] Matías Marín anotó el 1-0 de La Serena en visita al campeón Colo Colo",
+      "titulo": "Arica eliminó a Magallanes y avanzó a semis de Liguilla: San Luis se sumó y así quedaron las llaves",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/11/28/arica-elimino-a-magallanes-y-avanzo-a-semis-de-liguilla-san-luis-se-sumo-y-asi-quedaron-las-llaves.shtml",
+      "fecha_publicacion": "2026-11-28 22:25"
+    },
+    {
+      "titulo": "[VIDEO] Alexander Oroz brilló con asistencia para empate de La Serena ante Colo Colo",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/la-serena/video-matias-marin-anoto-el-1-0-de-la-serena-en-visita-al-campeon-colo/2026-11-28/205822.html",
-      "fecha_publicacion": "2026-11-28 205822"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/la-serena/video-alexander-oroz-brillo-con-asistencia-para-empate-de-la-serena/2026-11-28/221942.html",
+      "fecha_publicacion": "2026-11-28 221942"
+    },
+    {
+      "titulo": "[VIDEO] Joaquín Sosa se lució con dos goles y Colo Colo remontó ante La Serena",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/video-joaquin-sosa-se-lucio-con-dos-goles-y-colo-colo-remonto-ante-la/2026-11-28/215606.html",
+      "fecha_publicacion": "2026-11-28 215606"
     },
     {
       "titulo": "Coquimbo batió a Limache y pone tensión por los cupos a Sudamericana: siete clubes están en disputa",
@@ -32,9 +44,15 @@
       "fecha_publicacion": "2026-11-28 160814"
     },
     {
-      "titulo": "[Radio en vivo🎙] Colo Colo cae con La Serena en la penúltima fecha de la Liga",
+      "titulo": "[ESTADISTICAS] La tabla de posiciones de la Liga de Primera en la fecha 29",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/radio-en-vivo-colo-colo-cae-con-la-serena-en-la-penultima-fecha-de-la/2026-11-28/143955.html",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/estadisticas-la-tabla-de-posiciones-de-la-liga-de-primera-en-la-fecha-29/2026-11-28/144730.html",
+      "fecha_publicacion": "2026-11-28 144730"
+    },
+    {
+      "titulo": "[Radio en vivo🎙] Colo Colo iguala a La Serena en la penúltima fecha de la Liga",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/radio-en-vivo-colo-colo-iguala-a-la-serena-en-la-penultima-fecha-de/2026-11-28/143955.html",
       "fecha_publicacion": "2026-11-28 143955"
     },
     {
