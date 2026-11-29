@@ -1,17 +1,23 @@
 {
-  "actualizado": "2026-11-28T23:00:33.471022+00:00",
+  "actualizado": "2026-11-29T00:00:40.162991+00:00",
   "noticias": [
+    {
+      "titulo": "Coquimbo batió a Limache y pone tensión por los cupos a Sudamericana: siete clubes están en disputa",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/11/28/coquimbo-batio-a-limache-y-pone-tension-por-los-cupos-a-sudamericana-siete-clubes-estan-en-disputa.shtml",
+      "fecha_publicacion": "2026-11-28 20:31"
+    },
+    {
+      "titulo": "Coquimbo Unido extendió su invicto con sólido triunfo frente a Deportes Limache",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/coquimbo-unido-extendio-su-invicto-con-solido-triunfo-frente-a-deportes/2026-11-28/202321.html",
+      "fecha_publicacion": "2026-11-28 202321"
+    },
     {
       "titulo": "Gran desafío ante las campeonas del mundo: La Roja femenina cayó en amistoso ante España",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/la-roja/2026/11/28/gran-desafio-ante-las-campeonas-del-mundo-la-roja-femenina-cayo-en-amistoso-ante-espana.shtml",
       "fecha_publicacion": "2026-11-28 19:55"
-    },
-    {
-      "titulo": "Mosa: La sensación es que Arturo Vidal se va a quedar",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/mosa-la-sensacion-es-que-arturo-vidal-se-va-a-quedar/2026-11-28/194604.html",
-      "fecha_publicacion": "2026-11-28 194604"
     },
     {
       "titulo": "La Roja femenina cayó ante España en el inicio de su gira europea",
@@ -20,9 +26,9 @@
       "fecha_publicacion": "2026-11-28 160814"
     },
     {
-      "titulo": "Coquimbo vence a Limache en la penúltima fecha de la Liga de Primera 2026",
+      "titulo": "[Radio en vivo🎙] Colo Colo cae con La Serena en la penúltima fecha de la Liga",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/coquimbo-vence-a-limache-en-la-penultima-fecha-de-la-liga-de-primera-2026/2026-11-28/143955.html",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/radio-en-vivo-colo-colo-cae-con-la-serena-en-la-penultima-fecha-de-la/2026-11-28/143955.html",
       "fecha_publicacion": "2026-11-28 143955"
     },
     {
@@ -42,18 +48,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/directorio-de-la-anfp-descarto-denunciar-a-cobresal-y-limache-tras/2026-11-27/205529.html",
       "fecha_publicacion": "2026-11-27 205529"
-    },
-    {
-      "titulo": "Ortiz: Vidal tiene un contrato vigente y considero que es una pieza fundamental",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/ortiz-vidal-tiene-un-contrato-vigente-y-considero-que-es-una-pieza/2026-11-27/131259.html",
-      "fecha_publicacion": "2026-11-27 131259"
-    },
-    {
-      "titulo": "Sartor quiso sacar a Milad de la ANFP",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/sartor-quiso-sacar-a-milad-de-la-anfp/2026-11-27/113040.html",
-      "fecha_publicacion": "2026-11-27 113040"
     }
   ]
 }
