@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T18:30:28.281438+00:00",
+  "actualizado": "2026-11-29T19:00:34.027453+00:00",
   "noticias": [
     {
       "titulo": "Deportes Concepción vs U de Chile por el torneo local: a qué hora juegan y dónde verlo en vivo",
@@ -50,12 +50,6 @@
       "fecha_publicacion": "2026-11-28 22:25"
     },
     {
-      "titulo": "Coquimbo batió a Limache y pone tensión por los cupos a Sudamericana: siete clubes están en disputa",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/11/28/coquimbo-batio-a-limache-y-pone-tension-por-los-cupos-a-sudamericana-siete-clubes-estan-en-disputa.shtml",
-      "fecha_publicacion": "2026-11-28 20:31"
-    },
-    {
       "titulo": "Coquimbo Unido extendió su invicto con sólido triunfo frente a Deportes Limache",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/coquimbo-unido-extendio-su-invicto-con-solido-triunfo-frente-a-deportes/2026-11-28/202321.html",
@@ -66,6 +60,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/la-roja-femenina-cayo-ante-espana-en-el-inicio-de-su-gira-europea/2026-11-28/160814.html",
       "fecha_publicacion": "2026-11-28 160814"
+    },
+    {
+      "titulo": "[ESTADISTICAS] La tabla de posiciones de la Liga de Primera en la fecha 29",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/estadisticas-la-tabla-de-posiciones-de-la-liga-de-primera-en-la-fecha-29/2026-11-28/144730.html",
+      "fecha_publicacion": "2026-11-28 144730"
     }
   ]
 }
