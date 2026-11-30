@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-11-30T15:00:36.002676+00:00",
+  "actualizado": "2026-11-30T15:30:38.250928+00:00",
   "noticias": [
+    {
+      "titulo": "Arbitro informó lanzamiento de pirotecnia por parte de la barra de Colo Colo",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/arbitro-informo-lanzamiento-de-pirotecnia-por-parte-de-la-barra-de-colo/2026-11-30/120132.html",
+      "fecha_publicacion": "2026-11-30 120132"
+    },
     {
       "titulo": "Esta semana parten las semis de la Copa Chile: Cómo se juegan con Colo Colo y la U incluidos y el factor O'Higgins",
       "fuente": "Emol",
@@ -44,10 +50,10 @@
       "fecha_publicacion": "2026-11-29 232150"
     },
     {
-      "titulo": "Audax Italiano derrotó a Palestino y quedó muy cerca de evitar el descenso",
+      "titulo": "Gago apuntó a la Copa Chile tras clasificación a la Libertadores",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/audax-italiano/audax-italiano-derroto-a-palestino-y-quedo-muy-cerca-de-evitar-el/2026-11-29/224725.html",
-      "fecha_publicacion": "2026-11-29 224725"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/gago-apunto-a-la-copa-chile-tras-clasificacion-a-la-libertadores/2026-11-29/225811.html",
+      "fecha_publicacion": "2026-11-29 225811"
     },
     {
       "titulo": "U. de Concepción cayó ante Unión La Calera y se despidió de la Primera División",
@@ -72,6 +78,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/garnero-mi-balance-es-negativo-porque-tenia-como-objetivo-salir-campeon/2026-11-29/215741.html",
       "fecha_publicacion": "2026-11-29 215741"
+    },
+    {
+      "titulo": "La UC cumplió ante Huachipato, pero se quedó sin \"Chile 2\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/la-uc-cumplio-ante-huachipato-pero-se-quedo-sin-chile-2/2026-11-29/194158.html",
+      "fecha_publicacion": "2026-11-29 194158"
     },
     {
       "titulo": "La U aplastó a Deportes Concepción y aseguró el \"Chile 2\" a la Copa Libertadores",
