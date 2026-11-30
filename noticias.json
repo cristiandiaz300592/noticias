@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-11-30T18:30:29.739112+00:00",
+  "actualizado": "2026-11-30T19:00:36.192448+00:00",
   "noticias": [
+    {
+      "titulo": "Milad asegura que \"todo Chile\" espera final de Copa entre La U y Colo Colo: descartó estadio Nacional",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/11/30/milad-asegura-que-todo-chile-espera-final-de-copa-entre-la-u-y-colo-colo-descarto-estadio-nacional.shtml",
+      "fecha_publicacion": "2026-11-30 15:35"
+    },
+    {
+      "titulo": "Con duelos decisivos en simultáneo: La agenda de la última fecha de la Liga de Primera",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/con-duelos-decisivos-en-simultaneo-la-agenda-de-la-ultima-fecha-de-la/2026-11-30/153049.html",
+      "fecha_publicacion": "2026-11-30 153049"
+    },
     {
       "titulo": "Con arbitraje en contra: Chile dice adiós al Mundial Sub-17 tras caer en polémico duelo ante Marruecos",
       "fuente": "BioBioChile",
@@ -62,34 +74,10 @@
       "fecha_publicacion": "2026-11-29 232150"
     },
     {
-      "titulo": "Audax Italiano derrotó a Palestino y quedó muy cerca de evitar el descenso",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/audax-italiano/audax-italiano-derroto-a-palestino-y-quedo-muy-cerca-de-evitar-el/2026-11-29/224725.html",
-      "fecha_publicacion": "2026-11-29 224725"
-    },
-    {
-      "titulo": "U. de Concepción cayó ante Unión La Calera y se despidió de la Primera División",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/u-de-concepcion-cayo-ante-union-la-calera-y-se-despidio-de-la-primera/2026-11-29/224214.html",
-      "fecha_publicacion": "2026-11-29 224214"
-    },
-    {
       "titulo": "UdeC es el primer descendido a Liga de Ascenso 2027: Calera la venció en ’final’ por permanencia",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/11/29/udec-es-el-primer-descendido-a-liga-de-ascenso-2027-calera-la-vencio-en-final-por-permanencia.shtml",
       "fecha_publicacion": "2026-11-29 22:29"
-    },
-    {
-      "titulo": "O'Higgins sufrió un amargo empate ante Everton y postergó su lucha por la permanencia",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/ohiggins/o-higgins-sufrio-un-amargo-empate-ante-everton-y-postergo-su-lucha-por/2026-11-29/222805.html",
-      "fecha_publicacion": "2026-11-29 222805"
-    },
-    {
-      "titulo": "Garnero: Mi balance es negativo, porque tenía como objetivo salir campeón",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/garnero-mi-balance-es-negativo-porque-tenia-como-objetivo-salir-campeon/2026-11-29/215741.html",
-      "fecha_publicacion": "2026-11-29 215741"
     },
     {
       "titulo": "La UC cumplió ante Huachipato, pero se quedó sin \"Chile 2\"",
