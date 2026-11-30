@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-11-30T13:00:34.591190+00:00",
+  "actualizado": "2026-11-30T13:30:32.242188+00:00",
   "noticias": [
+    {
+      "titulo": "Alamos por chats filtrados de Sartor: Hay una auditoría forense y luego tomaremos decisiones",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/alamos-por-chats-filtrados-de-sartor-hay-una-auditoria-forense-y-luego/2026-11-30/100856.html",
+      "fecha_publicacion": "2026-11-30 100856"
+    },
     {
       "titulo": "Sebastián Sáez y el duelo ante la U para evitar el descenso: \"Nos tenemos que ir a jugar todo\"",
       "fuente": "Cooperativa",
@@ -38,6 +44,12 @@
       "fecha_publicacion": "2026-11-29 225811"
     },
     {
+      "titulo": "Audax Italiano derrotó a Palestino y quedó muy cerca de evitar el descenso",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/audax-italiano/audax-italiano-derroto-a-palestino-y-quedo-muy-cerca-de-evitar-el/2026-11-29/224725.html",
+      "fecha_publicacion": "2026-11-29 224725"
+    },
+    {
       "titulo": "U. de Concepción cayó ante Unión La Calera y se despidió de la Primera División",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/u-de-concepcion-cayo-ante-union-la-calera-y-se-despidio-de-la-primera/2026-11-29/224214.html",
@@ -48,12 +60,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/11/29/udec-es-el-primer-descendido-a-liga-de-ascenso-2027-calera-la-vencio-en-final-por-permanencia.shtml",
       "fecha_publicacion": "2026-11-29 22:29"
-    },
-    {
-      "titulo": "O'Higgins sufrió un amargo empate ante Everton y postergó su lucha por la permanencia",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/ohiggins/o-higgins-sufrio-un-amargo-empate-ante-everton-y-postergo-su-lucha-por/2026-11-29/222805.html",
-      "fecha_publicacion": "2026-11-29 222805"
     },
     {
       "titulo": "Garnero: Mi balance es negativo, porque tenía como objetivo salir campeón",
