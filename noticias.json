@@ -1,23 +1,29 @@
 {
-  "actualizado": "2026-11-30T01:30:30.020348+00:00",
+  "actualizado": "2026-11-30T02:00:31.465922+00:00",
   "noticias": [
+    {
+      "titulo": "Audax Italiano derrotó a Palestino y quedó muy cerca de evitar el descenso",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/audax-italiano/audax-italiano-derroto-a-palestino-y-quedo-muy-cerca-de-evitar-el/2026-11-29/224725.html",
+      "fecha_publicacion": "2026-11-29 224725"
+    },
+    {
+      "titulo": "U. de Concepción cayó ante Unión La Calera y se despidió de la Primera División",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/u-de-concepcion-cayo-ante-union-la-calera-y-se-despidio-de-la-primera/2026-11-29/224214.html",
+      "fecha_publicacion": "2026-11-29 224214"
+    },
+    {
+      "titulo": "[VIDEO] El golazo de Oyarzo que mandó al descenso a U. de Concepción",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/union-la-calera/video-el-golazo-de-oyarzo-que-mando-al-descenso-a-u-de-concepcion/2026-11-29/224208.html",
+      "fecha_publicacion": "2026-11-29 224208"
+    },
     {
       "titulo": "UdeC es el primer descendido a Liga de Ascenso 2027: Calera la venció en ’final’ por permanencia",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/11/29/udec-es-el-primer-descendido-a-liga-de-ascenso-2027-calera-la-vencio-en-final-por-permanencia.shtml",
       "fecha_publicacion": "2026-11-29 22:29"
-    },
-    {
-      "titulo": "Garnero: Mi balance es negativo, porque tenía como objetivo salir campeón",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/garnero-mi-balance-es-negativo-porque-tenia-como-objetivo-salir-campeon/2026-11-29/215741.html",
-      "fecha_publicacion": "2026-11-29 215741"
-    },
-    {
-      "titulo": "[VIDEO] Ferreyra llenó de ilusión a La Calera y complicó a U. de Concepción",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/union-la-calera/video-ferreyra-lleno-de-ilusion-a-la-calera-y-complico-a-u-de/2026-11-29/210958.html",
-      "fecha_publicacion": "2026-11-29 210958"
     },
     {
       "titulo": "La UC venció a Huachipato con el gol 30 de Zampedri, pero se quedó sin opciones de ganar el Chile 2",
@@ -38,12 +44,6 @@
       "fecha_publicacion": "2026-11-29 190827"
     },
     {
-      "titulo": "[Radio en vivo🎙] Unión La Calera vence a U. de Concepción en la \"final\" por el descenso",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/radio-en-vivo-union-la-calera-vence-a-u-de-concepcion-en-la-final/2026-11-29/181659.html",
-      "fecha_publicacion": "2026-11-29 181659"
-    },
-    {
       "titulo": "El \"Fantasma de la B\": Así está la parte baja de la tabla en Primera División",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/el-fantasma-de-la-b-asi-esta-la-parte-baja-de-la-tabla-en-primera/2026-11-29/171207.html",
@@ -56,10 +56,10 @@
       "fecha_publicacion": "2026-11-29 17:05"
     },
     {
-      "titulo": "Los resultados de la penúltima fecha en la Liga de Primera",
+      "titulo": "[ESTADISTICAS] La tabla de posiciones de la Liga de Primera en la fecha 29",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/los-resultados-de-la-penultima-fecha-en-la-liga-de-primera/2026-11-28/143955.html",
-      "fecha_publicacion": "2026-11-28 143955"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/estadisticas-la-tabla-de-posiciones-de-la-liga-de-primera-en-la-fecha-29/2026-11-28/144730.html",
+      "fecha_publicacion": "2026-11-28 144730"
     }
   ]
 }
