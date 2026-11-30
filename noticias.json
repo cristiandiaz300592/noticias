@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-11-30T16:00:34.665314+00:00",
+  "actualizado": "2026-11-30T16:30:30.435147+00:00",
   "noticias": [
+    {
+      "titulo": "\"Nos están robando\": la roja a Marruecos que árbitro perdonó y validó viciado gol contra Chile Sub 17",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/la-roja/2026/11/30/nos-estan-robando-la-roja-a-marruecos-que-arbitro-perdono-y-el-viciado-gol-contra-chile-sub-17.shtml",
+      "fecha_publicacion": "2026-11-30 13:18"
+    },
     {
       "titulo": "Arbitro informó lanzamiento de pirotecnia por parte de la barra de Colo Colo",
       "fuente": "Cooperativa",
@@ -44,10 +50,10 @@
       "fecha_publicacion": "2026-11-29 23:38"
     },
     {
-      "titulo": "Gago apuntó a la Copa Chile tras clasificación a la Libertadores",
+      "titulo": "Resumen: La U es el \"Chile 2\" para la Libertadores y U. de Concepción descendió",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/gago-apunto-a-la-copa-chile-tras-clasificacion-a-la-libertadores/2026-11-29/225811.html",
-      "fecha_publicacion": "2026-11-29 225811"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/resumen-la-u-es-el-chile-2-para-la-libertadores-y-u-de-concepcion/2026-11-29/232150.html",
+      "fecha_publicacion": "2026-11-29 232150"
     },
     {
       "titulo": "Audax Italiano derrotó a Palestino y quedó muy cerca de evitar el descenso",
@@ -56,16 +62,16 @@
       "fecha_publicacion": "2026-11-29 224725"
     },
     {
-      "titulo": "U. de Concepción cayó ante Unión La Calera y se despidió de la Primera División",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/u-de-concepcion-cayo-ante-union-la-calera-y-se-despidio-de-la-primera/2026-11-29/224214.html",
-      "fecha_publicacion": "2026-11-29 224214"
-    },
-    {
       "titulo": "UdeC es el primer descendido a Liga de Ascenso 2027: Calera la venció en ’final’ por permanencia",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/11/29/udec-es-el-primer-descendido-a-liga-de-ascenso-2027-calera-la-vencio-en-final-por-permanencia.shtml",
       "fecha_publicacion": "2026-11-29 22:29"
+    },
+    {
+      "titulo": "O'Higgins sufrió un amargo empate ante Everton y postergó su lucha por la permanencia",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/ohiggins/o-higgins-sufrio-un-amargo-empate-ante-everton-y-postergo-su-lucha-por/2026-11-29/222805.html",
+      "fecha_publicacion": "2026-11-29 222805"
     },
     {
       "titulo": "Garnero: Mi balance es negativo, porque tenía como objetivo salir campeón",
@@ -84,12 +90,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-u-aplasto-a-deportes-concepcion-y-aseguro-el-chile-2-a-la-copa/2026-11-29/190827.html",
       "fecha_publicacion": "2026-11-29 190827"
-    },
-    {
-      "titulo": "Yerko Águila emociona tras avance de Arica en Liguilla: volvió al fútbol tras muerte de sus padres",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/11/29/yerko-aguila-emociona-tras-avance-de-arica-en-liguilla-volvio-al-futbol-tras-muerte-de-sus-padres.shtml",
-      "fecha_publicacion": "2026-11-29 17:05"
     }
   ]
 }
