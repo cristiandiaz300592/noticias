@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-11-30T12:30:31.449658+00:00",
+  "actualizado": "2026-11-30T13:00:34.591190+00:00",
   "noticias": [
+    {
+      "titulo": "Sebastián Sáez y el duelo ante la U para evitar el descenso: \"Nos tenemos que ir a jugar todo\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/union-la-calera/sebastian-saez-y-el-duelo-ante-la-u-para-evitar-el-descenso-nos/2026-11-30/094706.html",
+      "fecha_publicacion": "2026-11-30 094706"
+    },
     {
       "titulo": "Chile vs Marruecos por los 16avos de final del Mundial Sub-17: a qué hora juegan y dónde verlo en vivo",
       "fuente": "BioBioChile",
@@ -26,10 +32,10 @@
       "fecha_publicacion": "2026-11-29 232150"
     },
     {
-      "titulo": "Audax Italiano derrotó a Palestino y quedó muy cerca de evitar el descenso",
+      "titulo": "Gago apuntó a la Copa Chile tras clasificación a la Libertadores",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/audax-italiano/audax-italiano-derroto-a-palestino-y-quedo-muy-cerca-de-evitar-el/2026-11-29/224725.html",
-      "fecha_publicacion": "2026-11-29 224725"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/gago-apunto-a-la-copa-chile-tras-clasificacion-a-la-libertadores/2026-11-29/225811.html",
+      "fecha_publicacion": "2026-11-29 225811"
     },
     {
       "titulo": "U. de Concepción cayó ante Unión La Calera y se despidió de la Primera División",
@@ -60,6 +66,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/la-uc-cumplio-ante-huachipato-pero-se-quedo-sin-chile-2/2026-11-29/194158.html",
       "fecha_publicacion": "2026-11-29 194158"
+    },
+    {
+      "titulo": "La U aplastó a Deportes Concepción y aseguró el \"Chile 2\" a la Copa Libertadores",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-u-aplasto-a-deportes-concepcion-y-aseguro-el-chile-2-a-la-copa/2026-11-29/190827.html",
+      "fecha_publicacion": "2026-11-29 190827"
     },
     {
       "titulo": "Yerko Águila emociona tras avance de Arica en Liguilla: volvió al fútbol tras muerte de sus padres",
