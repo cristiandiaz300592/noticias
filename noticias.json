@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-11-30T01:00:32.615464+00:00",
+  "actualizado": "2026-11-30T01:30:30.020348+00:00",
   "noticias": [
+    {
+      "titulo": "UdeC es el primer descendido a Liga de Ascenso 2027: Calera la venció en ’final’ por permanencia",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/11/29/udec-es-el-primer-descendido-a-liga-de-ascenso-2027-calera-la-vencio-en-final-por-permanencia.shtml",
+      "fecha_publicacion": "2026-11-29 22:29"
+    },
+    {
+      "titulo": "Garnero: Mi balance es negativo, porque tenía como objetivo salir campeón",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/garnero-mi-balance-es-negativo-porque-tenia-como-objetivo-salir-campeon/2026-11-29/215741.html",
+      "fecha_publicacion": "2026-11-29 215741"
+    },
     {
       "titulo": "[VIDEO] Ferreyra llenó de ilusión a La Calera y complicó a U. de Concepción",
       "fuente": "Cooperativa",
@@ -26,9 +38,9 @@
       "fecha_publicacion": "2026-11-29 190827"
     },
     {
-      "titulo": "[Radio en vivo🎙] Unión La Calera iguala a U. de Concepción en la \"final\" por el descenso",
+      "titulo": "[Radio en vivo🎙] Unión La Calera vence a U. de Concepción en la \"final\" por el descenso",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/radio-en-vivo-union-la-calera-iguala-a-u-de-concepcion-en-la-final/2026-11-29/181659.html",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/radio-en-vivo-union-la-calera-vence-a-u-de-concepcion-en-la-final/2026-11-29/181659.html",
       "fecha_publicacion": "2026-11-29 181659"
     },
     {
