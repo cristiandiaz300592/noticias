@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-11-30T21:30:30.866049+00:00",
+  "actualizado": "2026-11-30T22:00:33.842474+00:00",
   "noticias": [
+    {
+      "titulo": "¿Cuándo y dónde ver la semifinal entre Coquimbo Unido y la U en la Copa Chile?",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/cuando-y-donde-ver-la-semifinal-entre-coquimbo-unido-y-la-u-en-la-copa/2026-11-30/182822.html",
+      "fecha_publicacion": "2026-11-30 182822"
+    },
     {
       "titulo": "¿Cuándo y dónde ver la semifinal entre O'Higgins y Colo Colo en la Copa Chile?",
       "fuente": "Cooperativa",
@@ -12,6 +18,12 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/11/30/cambios-en-la-programacion-de-la-liga-de-primera-asi-quedaron-los-duelos-de-la-ultima-fecha.shtml",
       "fecha_publicacion": "2026-11-30 17:31"
+    },
+    {
+      "titulo": "Colo Colo va por la gran obsesión de Ortiz para 2027, mientras la U define puestos a reforzar y ya suenan nombres",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/11/30/1218622/valdes-colocolo-fichajes-u.html",
+      "fecha_publicacion": "2026-11-30 17:22"
     },
     {
       "titulo": "Milad adelantó detalles sobre la final de Copa Chile y apuntó a un eventual Superclásico",
