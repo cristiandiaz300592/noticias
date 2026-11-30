@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-11-30T19:00:36.192448+00:00",
+  "actualizado": "2026-11-30T19:30:28.188799+00:00",
   "noticias": [
+    {
+      "titulo": "Milad adelantó detalles sobre la final de Copa Chile y apuntó a un eventual Superclásico",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/milad-adelanto-detalles-sobre-la-final-de-copa-chile-y-apunto-a-un/2026-11-30/162255.html",
+      "fecha_publicacion": "2026-11-30 162255"
+    },
+    {
+      "titulo": "Cinco técnicos y refuerzos al ’debe’: un desglose al fugaz descenso de UdeC en Liga de Primera",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/11/30/cinco-tecnicos-y-refuerzos-al-debe-un-desglose-al-fugaz-descenso-de-udec-en-liga-de-primera.shtml",
+      "fecha_publicacion": "2026-11-30 16:05"
+    },
     {
       "titulo": "Milad asegura que \"todo Chile\" espera final de Copa entre La U y Colo Colo: descartó estadio Nacional",
       "fuente": "BioBioChile",
@@ -38,12 +50,6 @@
       "fecha_publicacion": "2026-11-30 10:45"
     },
     {
-      "titulo": "Alamos por chats filtrados de Sartor: Hay una auditoría forense y luego tomaremos decisiones",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/alamos-por-chats-filtrados-de-sartor-hay-una-auditoria-forense-y-luego/2026-11-30/100856.html",
-      "fecha_publicacion": "2026-11-30 100856"
-    },
-    {
       "titulo": "Sebastián Sáez y el duelo ante la U para evitar el descenso: \"Nos tenemos que ir a jugar todo\"",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/union-la-calera/sebastian-saez-y-el-duelo-ante-la-u-para-evitar-el-descenso-nos/2026-11-30/094706.html",
@@ -72,24 +78,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/resumen-la-u-es-el-chile-2-para-la-libertadores-y-u-de-concepcion/2026-11-29/232150.html",
       "fecha_publicacion": "2026-11-29 232150"
-    },
-    {
-      "titulo": "UdeC es el primer descendido a Liga de Ascenso 2027: Calera la venció en ’final’ por permanencia",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/11/29/udec-es-el-primer-descendido-a-liga-de-ascenso-2027-calera-la-vencio-en-final-por-permanencia.shtml",
-      "fecha_publicacion": "2026-11-29 22:29"
-    },
-    {
-      "titulo": "La UC cumplió ante Huachipato, pero se quedó sin \"Chile 2\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/la-uc-cumplio-ante-huachipato-pero-se-quedo-sin-chile-2/2026-11-29/194158.html",
-      "fecha_publicacion": "2026-11-29 194158"
-    },
-    {
-      "titulo": "La U aplastó a Deportes Concepción y aseguró el \"Chile 2\" a la Copa Libertadores",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-u-aplasto-a-deportes-concepcion-y-aseguro-el-chile-2-a-la-copa/2026-11-29/190827.html",
-      "fecha_publicacion": "2026-11-29 190827"
     }
   ]
 }
