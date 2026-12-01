@@ -1,8 +1,14 @@
 {
-  "actualizado": "2026-12-01T12:30:26.283706+00:00",
+  "actualizado": "2026-12-01T13:00:32.209012+00:00",
   "noticias": [
     {
-      "titulo": "Medel: Estoy frustrado con el momento que estoy viviendo, no quiero terminar mi carrera de esta...",
+      "titulo": "Tras clausura de sede de Quilín: ANFP salda millonaria deuda con Municipalidad de Peñalolén",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/01/tras-clausura-de-sede-de-quilin-anfp-salda-millonaria-deuda-con-municipalidad-de-penalolen.shtml",
+      "fecha_publicacion": "2026-12-01 09:30"
+    },
+    {
+      "titulo": "Medel: Estoy frustrado con el momento que estoy viviendo, no quiero terminar mi carrera de esta forma",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/medel-estoy-frustrado-con-el-momento-que-estoy-viviendo-no-quiero/2026-11-30/205554.html",
       "fecha_publicacion": "2026-11-30 205554"
@@ -12,12 +18,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/renovacion-con-larga-estadia-el-plan-de-colo-colo-con-alvaro-madrid/2026-11-30/202334.html",
       "fecha_publicacion": "2026-11-30 202334"
-    },
-    {
-      "titulo": "¿Cuándo y dónde ver la semifinal entre Coquimbo Unido y la U en la Copa Chile?",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/cuando-y-donde-ver-la-semifinal-entre-coquimbo-unido-y-la-u-en-la-copa/2026-11-30/182822.html",
-      "fecha_publicacion": "2026-11-30 182822"
     },
     {
       "titulo": "¿Cuándo y dónde ver la semifinal entre O'Higgins y Colo Colo en la Copa Chile?",
