@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T22:30:27.774242+00:00",
+  "actualizado": "2026-12-01T23:00:32.626973+00:00",
   "noticias": [
     {
       "titulo": "\"Que disfruten al Torito\": Fernando Zampedri disipa rumores sobre su futuro en Universidad Católica",
@@ -20,6 +20,12 @@
       "fecha_publicacion": "2026-12-01 16:45"
     },
     {
+      "titulo": "¿Duelo crucial de U. de Chile con Unión La Calera será sin hinchas visitantes?",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/duelo-crucial-de-u-de-chile-con-union-la-calera-sera-sin-hinchas/2026-12-01/161708.html",
+      "fecha_publicacion": "2026-12-01 161708"
+    },
+    {
       "titulo": "Volvería Vozinha: Cómo formaría Colo Colo frente a O'Higgins por semis de la Copa Chile y la advertencia de Fernando Ortiz",
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/01/1218766/colocolo-formacion-ohiggins-copa-chile.html",
@@ -36,12 +42,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/daniel-garnero-esta-en-la-orbita-de-independiente-de-avellaneda-y-cerro/2026-12-01/153424.html",
       "fecha_publicacion": "2026-12-01 153424"
-    },
-    {
-      "titulo": "Matías Zaldivia fue destacado en el podio de los mejores zagueros de Sudamérica",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/matias-zaldivia-fue-destacado-en-el-podio-de-los-mejores-zagueros-de/2026-12-01/144324.html",
-      "fecha_publicacion": "2026-12-01 144324"
     },
     {
       "titulo": "Hasta $50 mil a sus hinchas: indignación por precios de Cobresal en duelo por descenso ante Colo Colo",
