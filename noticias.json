@@ -1,11 +1,29 @@
 {
-  "actualizado": "2026-12-01T19:30:34.571774+00:00",
+  "actualizado": "2026-12-01T20:00:36.440602+00:00",
   "noticias": [
+    {
+      "titulo": "Chile prepara reclamo ante la FIFA por polémico arbitraje en eliminación del Mundial Sub 17",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/la-roja/2026/12/01/chile-prepara-reclamo-ante-la-fifa-por-polemico-arbitraje-en-eliminacion-del-mundial-sub-17.shtml",
+      "fecha_publicacion": "2026-12-01 16:53"
+    },
+    {
+      "titulo": "Claudio Bravo defendió a Arturo Vidal por el \"trato\" en Colo Colo",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/01/1218736/claudiobravo-arturovidal-colocolo-seleccion.html",
+      "fecha_publicacion": "2026-12-01 16:45"
+    },
     {
       "titulo": "¿Duelo crucial de U. de Chile con Unión La Calera será sin hinchas visitantes?",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/duelo-crucial-de-u-de-chile-con-union-la-calera-sera-sin-hinchas/2026-12-01/161708.html",
       "fecha_publicacion": "2026-12-01 161708"
+    },
+    {
+      "titulo": "Volvería Vozinha: Cómo formaría Colo Colo frente a O'Higgins por semis de la Copa Chile y la advertencia de Fernando Ortiz",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/01/1218766/colocolo-formacion-ohiggins-copa-chile.html",
+      "fecha_publicacion": "2026-12-01 15:56"
     },
     {
       "titulo": "Milad golpea ilusión de La U: advierte complejo escenario para reducir castigo de cara a Libertadores",
@@ -36,6 +54,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/fernando-ortiz-la-copa-chile-es-un-objetivo-que-queremos-cumplir/2026-12-01/131047.html",
       "fecha_publicacion": "2026-12-01 131047"
+    },
+    {
+      "titulo": "Corfuch eligió directiva tras 20 años de inactividad: Reinardo Gajewski asumirá como presidente",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/corfuch-eligio-directiva-tras-20-anos-de-inactividad-reinardo-gajewski/2026-12-01/130241.html",
+      "fecha_publicacion": "2026-12-01 130241"
     },
     {
       "titulo": "ANFP ratifica desafiliación de Santiago City: Tribunal rechaza apelación y los condena al amateurismo",
@@ -84,12 +108,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/11/30/cambios-en-la-programacion-de-la-liga-de-primera-asi-quedaron-los-duelos-de-la-ultima-fecha.shtml",
       "fecha_publicacion": "2026-11-30 17:31"
-    },
-    {
-      "titulo": "Con duelos decisivos en simultáneo: La agenda de la última fecha de la Liga de Primera",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/con-duelos-decisivos-en-simultaneo-la-agenda-de-la-ultima-fecha-de-la/2026-11-30/153049.html",
-      "fecha_publicacion": "2026-11-30 153049"
     },
     {
       "titulo": "Arbitro informó lanzamiento de pirotecnia por parte de la barra de Colo Colo",
