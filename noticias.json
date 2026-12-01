@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-01T18:30:28.491243+00:00",
+  "actualizado": "2026-12-01T19:00:32.569882+00:00",
   "noticias": [
+    {
+      "titulo": "Milad golpea ilusión de La U: advierte complejo escenario para reducir castigo de cara a Libertadores",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/01/milad-golpea-ilusion-de-la-u-advierte-complejo-escenario-para-reducir-castigo-de-cara-a-libertadores.shtml",
+      "fecha_publicacion": "2026-12-01 15:40"
+    },
+    {
+      "titulo": "Daniel Garnero está en la órbita de Independiente de Avellaneda y Cerro Porteño",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/daniel-garnero-esta-en-la-orbita-de-independiente-de-avellaneda-y-cerro/2026-12-01/153424.html",
+      "fecha_publicacion": "2026-12-01 153424"
+    },
     {
       "titulo": "Matías Zaldivia fue destacado en el podio de los mejores zagueros de Sudamérica",
       "fuente": "Cooperativa",
@@ -44,6 +56,12 @@
       "fecha_publicacion": "2026-12-01 11:26"
     },
     {
+      "titulo": "Claudio Bravo por dilatada renovación de Vidal: \"El cariño debía haber sido distinto\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/claudio-bravo-por-dilatada-renovacion-de-vidal-el-carino-debia-haber/2026-12-01/110843.html",
+      "fecha_publicacion": "2026-12-01 110843"
+    },
+    {
       "titulo": "Todo lo que sube Nicolás Jarry en el ranking tras su triunfo en Bogotá y el gran salto de seguir avanzando",
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/01/1218716/nicolasjarry-bogota-ranking.html",
@@ -72,18 +90,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/milad-adelanto-detalles-sobre-la-final-de-copa-chile-y-apunto-a-un/2026-11-30/162255.html",
       "fecha_publicacion": "2026-11-30 162255"
-    },
-    {
-      "titulo": "Cinco técnicos y refuerzos al ’debe’: un desglose al fugaz descenso de UdeC en Liga de Primera",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/11/30/cinco-tecnicos-y-refuerzos-al-debe-un-desglose-al-fugaz-descenso-de-udec-en-liga-de-primera.shtml",
-      "fecha_publicacion": "2026-11-30 16:05"
-    },
-    {
-      "titulo": "Con duelos decisivos en simultáneo: La agenda de la última fecha de la Liga de Primera",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/con-duelos-decisivos-en-simultaneo-la-agenda-de-la-ultima-fecha-de-la/2026-11-30/153049.html",
-      "fecha_publicacion": "2026-11-30 153049"
     },
     {
       "titulo": "Arbitro informó lanzamiento de pirotecnia por parte de la barra de Colo Colo",
