@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-01T14:00:35.430904+00:00",
+  "actualizado": "2026-12-01T14:30:27.320798+00:00",
   "noticias": [
+    {
+      "titulo": "UdeC esquiva sanción por minutos Sub 21 en Liga de Primera: podrán cumplir con regla ante Católica",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/01/udec-esquiva-sancion-por-minutos-sub-21-en-liga-de-primera-podran-cumplir-con-regla-ante-catolica.shtml",
+      "fecha_publicacion": "2026-12-01 11:26"
+    },
+    {
+      "titulo": "Claudio Bravo por dilatada renovación de Arturo Vidal en Colo Colo: \"El cariño debía haber sido distinto\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/claudio-bravo-por-dilatada-renovacion-de-arturo-vidal-en-colo-colo-el/2026-12-01/110843.html",
+      "fecha_publicacion": "2026-12-01 110843"
+    },
+    {
+      "titulo": "Todo lo que sube Nicolás Jarry en el ranking tras su triunfo en Bogotá y el gran salto de seguir avanzando",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/01/1218716/nicolasjarry-bogota-ranking.html",
+      "fecha_publicacion": "2026-12-01 11:03"
+    },
     {
       "titulo": "Tras clausura de sede de Quilín: ANFP salda millonaria deuda con Municipalidad de Peñalolén",
       "fuente": "BioBioChile",
@@ -42,6 +60,12 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/11/30/milad-asegura-que-todo-chile-espera-final-de-copa-entre-la-u-y-colo-colo-descarto-estadio-nacional.shtml",
       "fecha_publicacion": "2026-11-30 15:35"
+    },
+    {
+      "titulo": "Con duelos decisivos en simultáneo: La agenda de la última fecha de la Liga de Primera",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/con-duelos-decisivos-en-simultaneo-la-agenda-de-la-ultima-fecha-de-la/2026-11-30/153049.html",
+      "fecha_publicacion": "2026-11-30 153049"
     },
     {
       "titulo": "Con arbitraje en contra: Chile dice adiós al Mundial Sub-17 tras caer en polémico duelo ante Marruecos",
