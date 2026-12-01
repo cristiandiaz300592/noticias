@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-01T15:00:33.886319+00:00",
+  "actualizado": "2026-12-01T15:30:27.414052+00:00",
   "noticias": [
+    {
+      "titulo": "La UC sacó promoción de 90 entradas a 90 pesos para el Fan Fest Cruzado 2027",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/la-uc-saco-promocion-de-90-entradas-a-90-pesos-para-el-fan-fest-cruzado/2026-12-01/121149.html",
+      "fecha_publicacion": "2026-12-01 121149"
+    },
     {
       "titulo": "UdeC esquiva sanción por minutos Sub 21 en Liga de Primera: podrán cumplir con regla ante Católica",
       "fuente": "BioBioChile",
@@ -84,12 +90,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/arbitro-informo-lanzamiento-de-pirotecnia-por-parte-de-la-barra-de-colo/2026-11-30/120132.html",
       "fecha_publicacion": "2026-11-30 120132"
-    },
-    {
-      "titulo": "Alamos por chats filtrados de Sartor: Hay una auditoría forense y luego tomaremos decisiones",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/alamos-por-chats-filtrados-de-sartor-hay-una-auditoria-forense-y-luego/2026-11-30/100856.html",
-      "fecha_publicacion": "2026-11-30 100856"
     }
   ]
 }
