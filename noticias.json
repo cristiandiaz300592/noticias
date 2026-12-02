@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-02T22:00:34.472589+00:00",
+  "actualizado": "2026-12-02T22:30:27.889077+00:00",
   "noticias": [
+    {
+      "titulo": "Nicolás Jarry gana en sets corridos y se instala en cuartos de final del Challenger de Bogotá",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/02/1218913/nicolas-jarry-tenis-challenger-bogota.html",
+      "fecha_publicacion": "2026-12-02 19:22"
+    },
+    {
+      "titulo": "[VIDEO] Colo Colo madrugó a O'Higgins con un cabezazo de Maxi Romero",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/video-colo-colo-madrugo-a-o-higgins-con-un-cabezazo-de-maxi-romero/2026-12-02/191251.html",
+      "fecha_publicacion": "2026-12-02 191251"
+    },
     {
       "titulo": "Octavio Rivero y los 100 años de la U: Es un lindo momento para disfrutar",
       "fuente": "Cooperativa",
@@ -8,9 +20,9 @@
       "fecha_publicacion": "2026-12-02 172500"
     },
     {
-      "titulo": "[Radio en vivo🎙] O'Higgins y Colo Colo se enfrentan por la ida de las semis en Copa Chile",
+      "titulo": "[Radio en vivo🎙] Colo Colo vence a O'Higgins por la ida de las semis en Copa Chile",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/radio-en-vivo-o-higgins-y-colo-colo-se-enfrentan-por-la-ida-de-las/2026-12-02/151310.html",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/radio-en-vivo-colo-colo-vence-a-o-higgins-por-la-ida-de-las-semis-en/2026-12-02/151310.html",
       "fecha_publicacion": "2026-12-02 151310"
     },
     {
