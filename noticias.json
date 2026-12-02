@@ -1,23 +1,23 @@
 {
-  "actualizado": "2026-12-02T23:00:32.339386+00:00",
+  "actualizado": "2026-12-02T23:30:36.453854+00:00",
   "noticias": [
     {
-      "titulo": "[VIDEO] Madrid anotó tras asistencia de Gedeón Díaz y estiró la ventaja de Colo Colo ante O'Higgins",
+      "titulo": "[ESTADISTICAS] La tabla de posiciones de la Liga de Primera en la última fecha",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/video-madrid-anoto-tras-asistencia-de-gedeon-diaz-y-estiro-la-ventaja/2026-12-02/192556.html",
-      "fecha_publicacion": "2026-12-02 192556"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/estadisticas-la-tabla-de-posiciones-de-la-liga-de-primera-en-la-ultima/2026-12-02/200859.html",
+      "fecha_publicacion": "2026-12-02 200859"
+    },
+    {
+      "titulo": "[VIDEO] Figura ante la mirada de su familia: Vozinha atajó un penal para Colo Colo ante O'Higgins",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/video-figura-ante-la-mirada-de-su-familia-vozinha-atajo-un-penal-para/2026-12-02/195442.html",
+      "fecha_publicacion": "2026-12-02 195442"
     },
     {
       "titulo": "Nicolás Jarry gana en sets corridos y se instala en cuartos de final del Challenger de Bogotá",
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/02/1218913/nicolas-jarry-tenis-challenger-bogota.html",
       "fecha_publicacion": "2026-12-02 19:22"
-    },
-    {
-      "titulo": "[VIDEO] Colo Colo madrugó a O'Higgins con un cabezazo de Maxi Romero",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/video-colo-colo-madrugo-a-o-higgins-con-un-cabezazo-de-maxi-romero/2026-12-02/191251.html",
-      "fecha_publicacion": "2026-12-02 191251"
     },
     {
       "titulo": "Octavio Rivero y los 100 años de la U: Es un lindo momento para disfrutar",
@@ -36,6 +36,12 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/02/me-daban-el-sueldo-de-riquelme-olarra-conto-que-rechazo-a-boca-en-2000-y-quien-llego-en-su-lugar.shtml",
       "fecha_publicacion": "2026-12-02 15:03"
+    },
+    {
+      "titulo": "Atención Colo Colo: Fernando Ortiz fue citado por el Tribunal",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/atencion-colo-colo-fernando-ortiz-fue-citado-por-el-tribunal/2026-12-02/143210.html",
+      "fecha_publicacion": "2026-12-02 143210"
     },
     {
       "titulo": "Santiago City se defiende ante acusación de amaño de partido en Segunda: club respaldó al plantel",
@@ -78,12 +84,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/02/coquimbo-ataca-a-milad-por-desear-final-colo-colo-la-u-en-copa-chile-queremos-cerrarle-la-boca.shtml",
       "fecha_publicacion": "2026-12-02 09:03"
-    },
-    {
-      "titulo": "¿Duelo crucial de U. de Chile con Unión La Calera será sin hinchas visitantes?",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/duelo-crucial-de-u-de-chile-con-union-la-calera-sera-sin-hinchas/2026-12-01/161708.html",
-      "fecha_publicacion": "2026-12-01 161708"
     }
   ]
 }
