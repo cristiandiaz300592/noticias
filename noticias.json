@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-02T13:00:35.448616+00:00",
+  "actualizado": "2026-12-02T13:30:28.945628+00:00",
   "noticias": [
+    {
+      "titulo": "¿Vélez Sarsfield busca sacar a Fernando Gago de la U?",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/velez-sarsfield-busca-sacar-a-fernando-gago-de-la-u/2026-12-02/101340.html",
+      "fecha_publicacion": "2026-12-02 101340"
+    },
     {
       "titulo": "Guarello acusa que plantel de Santiago City apostó a sí mismos: Pdte. fija \"balas\" tras desafiliación",
       "fuente": "BioBioChile",
@@ -78,6 +84,12 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/01/hasta-50-mil-a-sus-hinchas-indignacion-por-precios-de-cobresal-en-duelo-por-descenso-ante-colo-colo.shtml",
       "fecha_publicacion": "2026-12-01 14:02"
+    },
+    {
+      "titulo": "Fernando Ortiz: La Copa Chile es un objetivo que queremos cumplir",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/fernando-ortiz-la-copa-chile-es-un-objetivo-que-queremos-cumplir/2026-12-01/131047.html",
+      "fecha_publicacion": "2026-12-01 131047"
     },
     {
       "titulo": "ANFP ratifica desafiliación de Santiago City: Tribunal rechaza apelación y los condena al amateurismo",
