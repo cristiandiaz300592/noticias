@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-02T00:00:34.561587+00:00",
+  "actualizado": "2026-12-02T00:30:29.909644+00:00",
   "noticias": [
+    {
+      "titulo": "Sonríe la U: Vargas estará disponible para la semifinal contra Coquimbo Unido en la Copa Chile",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/sonrie-la-u-vargas-estara-disponible-para-la-semifinal-contra-coquimbo/2026-12-01/210709.html",
+      "fecha_publicacion": "2026-12-01 210709"
+    },
     {
       "titulo": "Reinardo Gajewski, presidente electo de la Corfuch: Queremos estar a la altura",
       "fuente": "Cooperativa",
@@ -44,16 +50,16 @@
       "fecha_publicacion": "2026-12-01 15:40"
     },
     {
+      "titulo": "Matías Zaldivia fue destacado en el podio de los mejores zagueros de Sudamérica",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/matias-zaldivia-fue-destacado-en-el-podio-de-los-mejores-zagueros-de/2026-12-01/144324.html",
+      "fecha_publicacion": "2026-12-01 144324"
+    },
+    {
       "titulo": "Hasta $50 mil a sus hinchas: indignación por precios de Cobresal en duelo por descenso ante Colo Colo",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/01/hasta-50-mil-a-sus-hinchas-indignacion-por-precios-de-cobresal-en-duelo-por-descenso-ante-colo-colo.shtml",
       "fecha_publicacion": "2026-12-01 14:02"
-    },
-    {
-      "titulo": "Fernando Ortiz: La Copa Chile es un objetivo que queremos cumplir",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/fernando-ortiz-la-copa-chile-es-un-objetivo-que-queremos-cumplir/2026-12-01/131047.html",
-      "fecha_publicacion": "2026-12-01 131047"
     },
     {
       "titulo": "ANFP ratifica desafiliación de Santiago City: Tribunal rechaza apelación y los condena al amateurismo",
@@ -74,22 +80,10 @@
       "fecha_publicacion": "2026-12-01 11:26"
     },
     {
-      "titulo": "Claudio Bravo por dilatada renovación de Vidal: \"El cariño debía haber sido distinto\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/claudio-bravo-por-dilatada-renovacion-de-vidal-el-carino-debia-haber/2026-12-01/110843.html",
-      "fecha_publicacion": "2026-12-01 110843"
-    },
-    {
       "titulo": "Tras clausura de sede de Quilín: ANFP salda millonaria deuda con Municipalidad de Peñalolén",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/01/tras-clausura-de-sede-de-quilin-anfp-salda-millonaria-deuda-con-municipalidad-de-penalolen.shtml",
       "fecha_publicacion": "2026-12-01 09:30"
-    },
-    {
-      "titulo": "Medel: Estoy frustrado con el momento que estoy viviendo, no quiero terminar mi carrera de esta forma",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/medel-estoy-frustrado-con-el-momento-que-estoy-viviendo-no-quiero/2026-11-30/205554.html",
-      "fecha_publicacion": "2026-11-30 205554"
     }
   ]
 }
