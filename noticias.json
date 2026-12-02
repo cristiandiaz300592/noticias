@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-02T12:00:32.870501+00:00",
+  "actualizado": "2026-12-02T12:30:30.060045+00:00",
   "noticias": [
+    {
+      "titulo": "\"Cerrarle la boca\": Frase de Milad arma polémica y enciende las semifinales de la Copa Chile",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/02/1218816/milad-copachile-coquimbo.html",
+      "fecha_publicacion": "2026-12-02 09:15"
+    },
+    {
+      "titulo": "Coquimbo ataca a Milad por ’desear’ final Colo Colo-La U en Copa Chile: \"Queremos cerrarle la boca\"",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/02/coquimbo-ataca-a-milad-por-desear-final-colo-colo-la-u-en-copa-chile-queremos-cerrarle-la-boca.shtml",
+      "fecha_publicacion": "2026-12-02 09:03"
+    },
     {
       "titulo": "Colo Colo quiere dar el primer golpe ante O'Higgins y acercarse a la final de la Copa Chile",
       "fuente": "Cooperativa",
@@ -8,9 +20,9 @@
       "fecha_publicacion": "2026-12-01 222352"
     },
     {
-      "titulo": "Coquimbo Unido respondió a dichos de Milad: Nos dan más ganas de cerrar bocas y llegar la final",
+      "titulo": "Coquimbo Unido respondió a Milad: Dan más ganas de cerrar bocas y llegar la final",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/coquimbo-unido-respondio-a-dichos-de-milad-nos-dan-mas-ganas-de-cerrar/2026-12-01/212542.html",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/coquimbo-unido-respondio-a-milad-dan-mas-ganas-de-cerrar-bocas-y-llegar/2026-12-01/212542.html",
       "fecha_publicacion": "2026-12-01 212542"
     },
     {
@@ -18,12 +30,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/sonrie-la-u-vargas-estara-disponible-para-la-semifinal-contra-coquimbo/2026-12-01/210709.html",
       "fecha_publicacion": "2026-12-01 210709"
-    },
-    {
-      "titulo": "Reinardo Gajewski, presidente electo de la Corfuch: Queremos estar a la altura",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/reinardo-gajewski-presidente-electo-de-la-corfuch-queremos-estar-a-la/2026-12-01/204443.html",
-      "fecha_publicacion": "2026-12-01 204443"
     },
     {
       "titulo": "\"Que disfruten al Torito\": Fernando Zampedri disipa rumores sobre su futuro en Universidad Católica",
@@ -50,6 +56,12 @@
       "fecha_publicacion": "2026-12-01 15:40"
     },
     {
+      "titulo": "Matías Zaldivia fue destacado en el podio de los mejores zagueros de Sudamérica",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/matias-zaldivia-fue-destacado-en-el-podio-de-los-mejores-zagueros-de/2026-12-01/144324.html",
+      "fecha_publicacion": "2026-12-01 144324"
+    },
+    {
       "titulo": "Hasta $50 mil a sus hinchas: indignación por precios de Cobresal en duelo por descenso ante Colo Colo",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/01/hasta-50-mil-a-sus-hinchas-indignacion-por-precios-de-cobresal-en-duelo-por-descenso-ante-colo-colo.shtml",
@@ -72,18 +84,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/la-uc-lanzo-promocion-de-90-entradas-a-90-pesos-para-el-fan-fest-cruzado/2026-12-01/121149.html",
       "fecha_publicacion": "2026-12-01 121149"
-    },
-    {
-      "titulo": "UdeC esquiva sanción por minutos Sub 21 en Liga de Primera: podrán cumplir con regla ante Católica",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/01/udec-esquiva-sancion-por-minutos-sub-21-en-liga-de-primera-podran-cumplir-con-regla-ante-catolica.shtml",
-      "fecha_publicacion": "2026-12-01 11:26"
-    },
-    {
-      "titulo": "Claudio Bravo por dilatada renovación de Vidal: \"El cariño debía haber sido distinto\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/claudio-bravo-por-dilatada-renovacion-de-vidal-el-carino-debia-haber/2026-12-01/110843.html",
-      "fecha_publicacion": "2026-12-01 110843"
     },
     {
       "titulo": "Con duelos decisivos en simultáneo: La agenda de la última fecha de la Liga de Primera",
