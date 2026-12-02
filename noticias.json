@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-02T17:30:30.545921+00:00",
+  "actualizado": "2026-12-02T17:37:24.657989+00:00",
   "noticias": [
+    {
+      "titulo": "Atención Colo Colo: Fernando Ortiz fue citado por el tribunal",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/atencion-colo-colo-fernando-ortiz-fue-citado-por-el-tribunal/2026-12-02/143210.html",
+      "fecha_publicacion": "2026-12-02 143210"
+    },
     {
       "titulo": "Santiago City se defiende ante acusación de amaño de partido en Segunda: club respaldó al plantel",
       "fuente": "BioBioChile",
@@ -26,6 +32,12 @@
       "fecha_publicacion": "2026-12-02 11:48"
     },
     {
+      "titulo": "¿Vélez Sarsfield busca sacar a Fernando Gago de la U?",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/velez-sarsfield-busca-sacar-a-fernando-gago-de-la-u/2026-12-02/101340.html",
+      "fecha_publicacion": "2026-12-02 101340"
+    },
+    {
       "titulo": "Guarello acusa que plantel de Santiago City apostó a sí mismos: Pdte. fija \"balas\" tras desafiliación",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/02/guarello-acusa-que-plantel-de-santiago-city-aposto-a-si-mismos-pdte-fija-balas-tras-desafiliacion.shtml",
@@ -44,22 +56,10 @@
       "fecha_publicacion": "2026-12-02 09:03"
     },
     {
-      "titulo": "Colo Colo quiere dar el primer golpe ante O'Higgins y acercarse a la final de la Copa Chile",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/colo-colo-quiere-dar-el-primer-golpe-ante-o-higgins-y-acercarse-a-la/2026-12-01/222352.html",
-      "fecha_publicacion": "2026-12-01 222352"
-    },
-    {
       "titulo": "Coquimbo Unido respondió a Milad: Dan más ganas de cerrar bocas y llegar la final",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/coquimbo-unido-respondio-a-milad-dan-mas-ganas-de-cerrar-bocas-y-llegar/2026-12-01/212542.html",
       "fecha_publicacion": "2026-12-01 212542"
-    },
-    {
-      "titulo": "Reinardo Gajewski, presidente electo de la Corfuch: Queremos estar a la altura",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/reinardo-gajewski-presidente-electo-de-la-corfuch-queremos-estar-a-la/2026-12-01/204443.html",
-      "fecha_publicacion": "2026-12-01 204443"
     },
     {
       "titulo": "\"Que disfruten al Torito\": Fernando Zampedri disipa rumores sobre su futuro en Universidad Católica",
