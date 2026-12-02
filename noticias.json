@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-02T17:00:37.075871+00:00",
+  "actualizado": "2026-12-02T17:30:30.545921+00:00",
   "noticias": [
+    {
+      "titulo": "Santiago City se defiende ante acusación de amaño de partido en Segunda: club respaldó al plantel",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/02/santiago-city-se-defiende-ante-acusacion-de-amano-de-partido-en-segunda-club-respaldo-al-plantel.shtml",
+      "fecha_publicacion": "2026-12-02 14:03"
+    },
     {
       "titulo": "Mayo desechó opción de Gago en Vélez: \"Estamos planificando el 2027\"",
       "fuente": "Cooperativa",
@@ -50,12 +56,6 @@
       "fecha_publicacion": "2026-12-01 212542"
     },
     {
-      "titulo": "Sonríe la U: Vargas estará disponible para la semifinal contra Coquimbo Unido en la Copa Chile",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/sonrie-la-u-vargas-estara-disponible-para-la-semifinal-contra-coquimbo/2026-12-01/210709.html",
-      "fecha_publicacion": "2026-12-01 210709"
-    },
-    {
       "titulo": "Reinardo Gajewski, presidente electo de la Corfuch: Queremos estar a la altura",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/reinardo-gajewski-presidente-electo-de-la-corfuch-queremos-estar-a-la/2026-12-01/204443.html",
@@ -66,12 +66,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/01/que-disfruten-al-torito-fernando-zampedri-disipa-rumores-sobre-su-futuro-en-universidad-catolica.shtml",
       "fecha_publicacion": "2026-12-01 18:41"
-    },
-    {
-      "titulo": "Chile prepara reclamo ante la FIFA por polémico arbitraje en eliminación del Mundial Sub 17",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/la-roja/2026/12/01/chile-prepara-reclamo-ante-la-fifa-por-polemico-arbitraje-en-eliminacion-del-mundial-sub-17.shtml",
-      "fecha_publicacion": "2026-12-01 16:53"
     },
     {
       "titulo": "¿Duelo crucial de U. de Chile con Unión La Calera será sin hinchas visitantes?",
