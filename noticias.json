@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-02T16:00:35.530476+00:00",
+  "actualizado": "2026-12-02T16:30:31.528262+00:00",
   "noticias": [
+    {
+      "titulo": "Fernando Gago palpitó duelo ante Coquimbo Unido: Será un partido complicado",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/fernando-gago-palpito-duelo-ante-coquimbo-unido-sera-un-partido/2026-12-02/130725.html",
+      "fecha_publicacion": "2026-12-02 130725"
+    },
     {
       "titulo": "O’Higgins vs Colo Colo por semis de ida de Copa Chile: a qué hora juegan y dónde verlo en vivo",
       "fuente": "BioBioChile",
@@ -72,6 +78,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/duelo-crucial-de-u-de-chile-con-union-la-calera-sera-sin-hinchas/2026-12-01/161708.html",
       "fecha_publicacion": "2026-12-01 161708"
+    },
+    {
+      "titulo": "Fernando Ortiz: La Copa Chile es un objetivo que queremos cumplir",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/fernando-ortiz-la-copa-chile-es-un-objetivo-que-queremos-cumplir/2026-12-01/131047.html",
+      "fecha_publicacion": "2026-12-01 131047"
     }
   ]
 }
