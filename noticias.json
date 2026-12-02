@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T10:30:29.501456+00:00",
+  "actualizado": "2026-12-02T11:00:33.564483+00:00",
   "noticias": [
     {
       "titulo": "Colo Colo quiere dar el primer golpe ante O'Higgins y acercarse a la final de la Copa Chile",
@@ -74,6 +74,12 @@
       "fecha_publicacion": "2026-12-01 12:58"
     },
     {
+      "titulo": "La UC lanzó promoción de 90 entradas a 90 pesos para el Fan Fest Cruzado 2027",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/la-uc-lanzo-promocion-de-90-entradas-a-90-pesos-para-el-fan-fest-cruzado/2026-12-01/121149.html",
+      "fecha_publicacion": "2026-12-01 121149"
+    },
+    {
       "titulo": "UdeC esquiva sanción por minutos Sub 21 en Liga de Primera: podrán cumplir con regla ante Católica",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/01/udec-esquiva-sancion-por-minutos-sub-21-en-liga-de-primera-podran-cumplir-con-regla-ante-catolica.shtml",
@@ -90,6 +96,12 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/01/tras-clausura-de-sede-de-quilin-anfp-salda-millonaria-deuda-con-municipalidad-de-penalolen.shtml",
       "fecha_publicacion": "2026-12-01 09:30"
+    },
+    {
+      "titulo": "Con duelos decisivos en simultáneo: La agenda de la última fecha de la Liga de Primera",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/con-duelos-decisivos-en-simultaneo-la-agenda-de-la-ultima-fecha-de-la/2026-11-30/153049.html",
+      "fecha_publicacion": "2026-11-30 153049"
     }
   ]
 }
