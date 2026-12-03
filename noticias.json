@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-03T11:30:35.652256+00:00",
+  "actualizado": "2026-12-03T12:00:41.209518+00:00",
   "noticias": [
+    {
+      "titulo": "Gustavo Huerta analiza retiro y pone punto final a su historia en Cobresal: \"Es una decisión tomada\"",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/03/gustavo-huerta-analiza-retiro-y-pone-punto-final-a-su-historia-en-cobresal-es-una-decision-tomada.shtml",
+      "fecha_publicacion": "2026-12-03 08:44"
+    },
     {
       "titulo": "Sin público y sin transmisión: así fue el duelo \"fantasma\" por el que acusan de amaño a Santiago City",
       "fuente": "BioBioChile",
@@ -30,6 +36,12 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/02/chupete-y-felipe-flores-viven-tenso-cruce-tras-pelotazo-suazo-lo-acuso-de-querer-echarlo-de-san-luis.shtml",
       "fecha_publicacion": "2026-12-02 22:08"
+    },
+    {
+      "titulo": "Ortiz fue cauto tras la goleada de Colo Colo a O'Higgins: \"No está cerrada la llave\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/ortiz-fue-cauto-tras-la-goleada-de-colo-colo-a-o-higgins-no-esta/2026-12-02/215528.html",
+      "fecha_publicacion": "2026-12-02 215528"
     },
     {
       "titulo": "Humberto Suazo tuvo encontronazo con Felipe Flores en triunfo de San Luis y realizó fuertes declaraciones",
@@ -62,22 +74,10 @@
       "fecha_publicacion": "2026-12-02 172500"
     },
     {
-      "titulo": "\"Me daban el sueldo de Riquelme\": Olarra contó que rechazó a Boca en 2000 y quién llegó en su lugar",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/02/me-daban-el-sueldo-de-riquelme-olarra-conto-que-rechazo-a-boca-en-2000-y-quien-llego-en-su-lugar.shtml",
-      "fecha_publicacion": "2026-12-02 15:03"
-    },
-    {
       "titulo": "Atención Colo Colo: Fernando Ortiz fue citado por el Tribunal",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/atencion-colo-colo-fernando-ortiz-fue-citado-por-el-tribunal/2026-12-02/143210.html",
       "fecha_publicacion": "2026-12-02 143210"
-    },
-    {
-      "titulo": "Mayo desechó opción de Gago en Vélez: \"Estamos planificando el 2027\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/mayo-desecho-opcion-de-gago-en-velez-estamos-planificando-el-2027/2026-12-02/132728.html",
-      "fecha_publicacion": "2026-12-02 132728"
     },
     {
       "titulo": "Fernando Gago palpitó duelo ante Coquimbo Unido: Será un partido complicado",
