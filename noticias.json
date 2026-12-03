@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-03T17:30:29.972684+00:00",
+  "actualizado": "2026-12-03T18:00:46.895113+00:00",
   "noticias": [
+    {
+      "titulo": "La UC y Coquimbo Unido figuran entre los 10 planteles más estables de Sudamérica",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/la-uc-y-coquimbo-unido-figuran-entre-los-10-planteles-mas-estables-de/2026-12-03/144300.html",
+      "fecha_publicacion": "2026-12-03 144300"
+    },
     {
       "titulo": "La U prepara demanda contra casa de apuestas por 120 mil camisetas que quedaron sin utilizar",
       "fuente": "Cooperativa",
@@ -90,12 +96,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/02/chupete-y-felipe-flores-viven-tenso-cruce-tras-pelotazo-suazo-lo-acuso-de-querer-echarlo-de-san-luis.shtml",
       "fecha_publicacion": "2026-12-02 22:08"
-    },
-    {
-      "titulo": "Con épica remontada: San Luis superó a domicilio a Recoleta y se ilusiona con el ascenso a Primera",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/02/con-epica-remontada-san-luis-supero-a-domicilio-a-recoleta-y-se-ilusiona-con-el-ascenso-a-primera.shtml",
-      "fecha_publicacion": "2026-12-02 21:21"
     },
     {
       "titulo": "Colo Colo goleó a O'Higgins en Rancagua y acaricia la final de la Copa Chile",
