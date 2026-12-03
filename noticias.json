@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-03T23:00:30.920259+00:00",
+  "actualizado": "2026-12-03T23:30:29.318121+00:00",
   "noticias": [
+    {
+      "titulo": "Aránguiz y su futuro en la U: Estoy enfocado en los partidos que quedan, después veré qué más...",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/aranguiz-y-su-futuro-en-la-u-estoy-enfocado-en-los-partidos-que-quedan/2026-12-03/202335.html",
+      "fecha_publicacion": "2026-12-03 202335"
+    },
+    {
+      "titulo": "¿Se viene un Superclásico? La U le ganó a Coquimbo de visita y se acerca a la final de la Copa Chile",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/03/1219044/udechile-coquimbo-copa-chile-semifinal.html",
+      "fecha_publicacion": "2026-12-03 20:14"
+    },
+    {
+      "titulo": "La U pisa fuerte en Copa Chile: venció a Coquimbo de visitante y toma ventaja en llave de semifinales",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/03/la-u-pisa-fuerte-en-copa-chile-vencio-a-coquimbo-de-visitante-y-toma-ventaja-en-llave-de-semifinales.shtml",
+      "fecha_publicacion": "2026-12-03 20:08"
+    },
+    {
+      "titulo": "La U tumbó a Coquimbo como visita y obtuvo una valiosa ventaja en semis de Copa Chile",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/la-u-tumbo-a-coquimbo-como-visita-y-obtuvo-una-valiosa-ventaja-en-semis/2026-12-03/195946.html",
+      "fecha_publicacion": "2026-12-03 195946"
+    },
     {
       "titulo": "[VIDEO] Agustín Arce marcó para la U tras una contra letal ante Coquimbo en la Copa Chile",
       "fuente": "Cooperativa",
@@ -14,22 +38,10 @@
       "fecha_publicacion": "2026-12-03 19:00"
     },
     {
-      "titulo": "[VIDEO] La U sacudió a Coquimbo Unido en la Copa Chile con un golazo de Charles Aránguiz",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/video-la-u-sacudio-a-coquimbo-unido-en-la-copa-chile-con-un-golazo-de/2026-12-03/182337.html",
-      "fecha_publicacion": "2026-12-03 182337"
-    },
-    {
       "titulo": "El ranking protegido que mete a Nicolás Jarry en el Abierto de Australia 2027",
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/03/1218992/nicolasjarry-rankingprotegido-abierto-australia.html",
       "fecha_publicacion": "2026-12-03 17:17"
-    },
-    {
-      "titulo": "La U y Frosinone avanzaron conversaciones para sellar la venta de Tamayo",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-u-y-frosinone-avanzaron-conversaciones-para-sellar-la-venta-de-tamayo/2026-12-03/160413.html",
-      "fecha_publicacion": "2026-12-03 160413"
     },
     {
       "titulo": "Dirigente recién electo de ANFP indigna por despectivos dichos sobre Antofagasta: les dijo \"gatitas\"",
@@ -42,12 +54,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/la-uc-y-coquimbo-unido-figuran-entre-los-10-planteles-mas-estables-de/2026-12-03/144300.html",
       "fecha_publicacion": "2026-12-03 144300"
-    },
-    {
-      "titulo": "La U prepara demanda contra casa de apuestas por 120 mil camisetas que quedaron sin utilizar",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-u-prepara-demanda-contra-casa-de-apuestas-por-120-mil-camisetas-que/2026-12-03/140028.html",
-      "fecha_publicacion": "2026-12-03 140028"
     },
     {
       "titulo": "Garnero respondió a Medel y evitó polemizar: \"Si yo tengo que hablar con alguien, voy y lo hago\"",
@@ -92,9 +98,9 @@
       "fecha_publicacion": "2026-12-03 08:44"
     },
     {
-      "titulo": "[Radio en vivo🎙] La U vence a Coquimbo en la ida de las semifinales de Copa Chile",
+      "titulo": "Los resultados de la ida de semifinales de la Copa Chile 2026",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/radio-en-vivo-la-u-vence-a-coquimbo-en-la-ida-de-las-semifinales-de/2026-12-02/151310.html",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/los-resultados-de-la-ida-de-semifinales-de-la-copa-chile-2026/2026-12-02/151310.html",
       "fecha_publicacion": "2026-12-02 151310"
     }
   ]
