@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-03T13:00:32.586098+00:00",
+  "actualizado": "2026-12-03T13:30:29.425813+00:00",
   "noticias": [
+    {
+      "titulo": "Felipe Flores contesta a Suazo tras polémica en la B: Chupete recibió pelotazo y lo liquidó en vivo",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/03/felipe-flores-contesta-a-suazo-tras-polemica-en-la-b-chupete-recibio-pelotazo-y-lo-liquido-en-vivo.shtml",
+      "fecha_publicacion": "2026-12-03 10:13"
+    },
+    {
+      "titulo": "Bovaglio tras presentar equipo alternativo: Mantener la categoría está por encima de todo",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/bovaglio-tras-presentar-equipo-alternativo-mantener-la-categoria-esta/2026-12-03/100757.html",
+      "fecha_publicacion": "2026-12-03 100757"
+    },
     {
       "titulo": "La polémica entre la hinchada, Aníbal Mosa y el Club Social y Deportivo que hace ruido en Colo Colo",
       "fuente": "Emol",
@@ -38,12 +50,6 @@
       "fecha_publicacion": "2026-12-02 22:08"
     },
     {
-      "titulo": "Ortiz fue cauto tras la goleada de Colo Colo a O'Higgins: \"No está cerrada la llave\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/ortiz-fue-cauto-tras-la-goleada-de-colo-colo-a-o-higgins-no-esta/2026-12-02/215528.html",
-      "fecha_publicacion": "2026-12-02 215528"
-    },
-    {
       "titulo": "Con épica remontada: San Luis superó a domicilio a Recoleta y se ilusiona con el ascenso a Primera",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/02/con-epica-remontada-san-luis-supero-a-domicilio-a-recoleta-y-se-ilusiona-con-el-ascenso-a-primera.shtml",
@@ -78,6 +84,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/mayo-desecho-opcion-de-gago-en-velez-estamos-planificando-el-2027/2026-12-02/132728.html",
       "fecha_publicacion": "2026-12-02 132728"
+    },
+    {
+      "titulo": "Fernando Gago palpitó duelo ante Coquimbo Unido: Será un partido complicado",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/fernando-gago-palpito-duelo-ante-coquimbo-unido-sera-un-partido/2026-12-02/130725.html",
+      "fecha_publicacion": "2026-12-02 130725"
     }
   ]
 }
