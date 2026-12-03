@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-03T14:00:39.382466+00:00",
+  "actualizado": "2026-12-03T14:30:37.845031+00:00",
   "noticias": [
+    {
+      "titulo": "ANFP avanza por estadio de Concepción ante \"esperada\" final con Superclásico en Copa Chile",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/03/anfp-avanza-por-estadio-de-concepcion-ante-esperada-final-con-superclasico-en-copa-chile.shtml",
+      "fecha_publicacion": "2026-12-03 11:12"
+    },
+    {
+      "titulo": "Por qué la goleada que sufrió O'Higgins en Copa Chile le abre la ilusión a varios equipos de cara a la fecha final del Torneo Nacional",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/03/1218941/ohiggins-copalibertadores-fecha-torneonacional.html",
+      "fecha_publicacion": "2026-12-03 10:41"
+    },
     {
       "titulo": "Felipe Flores contesta a Suazo tras polémica en la B: Chupete recibió pelotazo y lo liquidó en vivo",
       "fuente": "BioBioChile",
@@ -14,7 +26,7 @@
       "fecha_publicacion": "2026-12-03 100757"
     },
     {
-      "titulo": "La polémica entre la hinchada, Aníbal Mosa y el Club Social y Deportivo que hace ruido en Colo Colo",
+      "titulo": "La polémica entre la hinchada, Mosa y el CSyD que hace ruido en Colo Colo",
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/03/1218946/hinchas-csyd-colocolo-mosa-abonos.html",
       "fecha_publicacion": "2026-12-03 09:37"
@@ -48,6 +60,12 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/02/chupete-y-felipe-flores-viven-tenso-cruce-tras-pelotazo-suazo-lo-acuso-de-querer-echarlo-de-san-luis.shtml",
       "fecha_publicacion": "2026-12-02 22:08"
+    },
+    {
+      "titulo": "Ortiz fue cauto tras la goleada de Colo Colo a O'Higgins: \"No está cerrada la llave\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/ortiz-fue-cauto-tras-la-goleada-de-colo-colo-a-o-higgins-no-esta/2026-12-02/215528.html",
+      "fecha_publicacion": "2026-12-02 215528"
     },
     {
       "titulo": "Con épica remontada: San Luis superó a domicilio a Recoleta y se ilusiona con el ascenso a Primera",
