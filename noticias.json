@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-03T00:00:34.053670+00:00",
+  "actualizado": "2026-12-03T00:30:27.217005+00:00",
   "noticias": [
+    {
+      "titulo": "Con épica remontada: San Luis superó a domicilio a Recoleta y se ilusiona con el ascenso a Primera",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/02/con-epica-remontada-san-luis-supero-a-domicilio-a-recoleta-y-se-ilusiona-con-el-ascenso-a-primera.shtml",
+      "fecha_publicacion": "2026-12-02 21:21"
+    },
+    {
+      "titulo": "Colo Colo goleó a O'Higgins en Rancagua y acaricia la final de la Copa Chile",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/colo-colo-goleo-a-o-higgins-en-rancagua-y-acaricia-la-final-de-la-copa/2026-12-02/210644.html",
+      "fecha_publicacion": "2026-12-02 210644"
+    },
     {
       "titulo": "Colo Colo goleó a O’Higgins en Rancagua y acaricia la gran final de Copa Chile: Vozinha tapó penal",
       "fuente": "BioBioChile",
@@ -20,12 +32,6 @@
       "fecha_publicacion": "2026-12-02 203853"
     },
     {
-      "titulo": "[VIDEO] Francisco Marchant anotó el tercero para Colo Colo ante O'Higgins en la Copa Chile",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/video-francisco-marchant-anoto-el-tercero-para-colo-colo-ante/2026-12-02/203227.html",
-      "fecha_publicacion": "2026-12-02 203227"
-    },
-    {
       "titulo": "Nicolás Jarry gana en sets corridos y se instala en cuartos de final del Challenger de Bogotá",
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/02/1218913/nicolas-jarry-tenis-challenger-bogota.html",
@@ -38,9 +44,9 @@
       "fecha_publicacion": "2026-12-02 172500"
     },
     {
-      "titulo": "[Radio en vivo🎙] Colo Colo vence a O'Higgins por la ida de las semis en Copa Chile",
+      "titulo": "Los resultados de la ida de semifinales de la Copa Chile",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/radio-en-vivo-colo-colo-vence-a-o-higgins-por-la-ida-de-las-semis-en/2026-12-02/151310.html",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/los-resultados-de-la-ida-de-semifinales-de-la-copa-chile/2026-12-02/151310.html",
       "fecha_publicacion": "2026-12-02 151310"
     },
     {
@@ -84,12 +90,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/velez-sarsfield-busca-sacar-a-fernando-gago-de-la-u/2026-12-02/101340.html",
       "fecha_publicacion": "2026-12-02 101340"
-    },
-    {
-      "titulo": "Guarello acusa que plantel de Santiago City apostó a sí mismos: Pdte. fija \"balas\" tras desafiliación",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/02/guarello-acusa-que-plantel-de-santiago-city-aposto-a-si-mismos-pdte-fija-balas-tras-desafiliacion.shtml",
-      "fecha_publicacion": "2026-12-02 09:43"
     }
   ]
 }
