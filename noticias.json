@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-03T17:00:38.402827+00:00",
+  "actualizado": "2026-12-03T17:30:29.972684+00:00",
   "noticias": [
+    {
+      "titulo": "La U prepara demanda contra casa de apuestas por 120 mil camisetas que quedaron sin utilizar",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-u-prepara-demanda-contra-casa-de-apuestas-por-120-mil-camisetas-que/2026-12-03/140028.html",
+      "fecha_publicacion": "2026-12-03 140028"
+    },
     {
       "titulo": "Garnero respondió a Medel y evitó polemizar: \"Si yo tengo que hablar con alguien, voy y lo hago\"",
       "fuente": "Cooperativa",
@@ -90,6 +96,12 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/02/con-epica-remontada-san-luis-supero-a-domicilio-a-recoleta-y-se-ilusiona-con-el-ascenso-a-primera.shtml",
       "fecha_publicacion": "2026-12-02 21:21"
+    },
+    {
+      "titulo": "Colo Colo goleó a O'Higgins en Rancagua y acaricia la final de la Copa Chile",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/colo-colo-goleo-a-o-higgins-en-rancagua-y-acaricia-la-final-de-la-copa/2026-12-02/210644.html",
+      "fecha_publicacion": "2026-12-02 210644"
     },
     {
       "titulo": "Atención Colo Colo: Fernando Ortiz fue citado por el Tribunal",
