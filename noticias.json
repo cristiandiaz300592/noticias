@@ -1,11 +1,23 @@
 {
-  "actualizado": "2026-12-03T00:30:27.217005+00:00",
+  "actualizado": "2026-12-03T01:00:30.294476+00:00",
   "noticias": [
+    {
+      "titulo": "Ortiz fue cauto tras la goleada de Colo Colo a O'Higgins: \"No está cerrada la llave\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/ortiz-fue-cauto-tras-la-goleada-de-colo-colo-a-o-higgins-no-esta/2026-12-02/215528.html",
+      "fecha_publicacion": "2026-12-02 215528"
+    },
     {
       "titulo": "Con épica remontada: San Luis superó a domicilio a Recoleta y se ilusiona con el ascenso a Primera",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/02/con-epica-remontada-san-luis-supero-a-domicilio-a-recoleta-y-se-ilusiona-con-el-ascenso-a-primera.shtml",
       "fecha_publicacion": "2026-12-02 21:21"
+    },
+    {
+      "titulo": "Colo Colo goleó a O'Higgins en Rancagua y dio un gran paso rumbo a la final de la Copa Chile",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/02/1218917/ohiggins-colocolo-semifinal-copachile-goles.html",
+      "fecha_publicacion": "2026-12-02 21:10"
     },
     {
       "titulo": "Colo Colo goleó a O'Higgins en Rancagua y acaricia la final de la Copa Chile",
@@ -26,10 +38,10 @@
       "fecha_publicacion": "2026-12-02 204526"
     },
     {
-      "titulo": "[VIDEO] O'Higgins encendió el duelo con Colo Colo con los descuentos de Moreira y Schor",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/video-o-higgins-encendio-el-duelo-con-colo-colo-con-los-descuentos-de/2026-12-02/203853.html",
-      "fecha_publicacion": "2026-12-02 203853"
+      "titulo": "Video: El penal que atajó Vozinha en el duelo de Colo Colo con O'Higgins por la semifinal de ida de la Copa Chile",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/02/1218915/vozinha-colocolo-ohiggins-penal-copachile.html",
+      "fecha_publicacion": "2026-12-02 20:01"
     },
     {
       "titulo": "Nicolás Jarry gana en sets corridos y se instala en cuartos de final del Challenger de Bogotá",
