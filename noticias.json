@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-03T22:00:31.693487+00:00",
+  "actualizado": "2026-12-03T22:30:29.563869+00:00",
   "noticias": [
+    {
+      "titulo": "Tras recurso de reconsideración: ANFA reduce sanción a Fernández Vial a un año y club alista apelación",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/03/tras-recurso-de-reconsideracion-anfa-reduce-sancion-a-fernandez-vial-a-un-ano-y-club-alista-apelacion.shtml",
+      "fecha_publicacion": "2026-12-03 19:00"
+    },
     {
       "titulo": "[VIDEO] La U sacudió a Coquimbo Unido en la Copa Chile con un golazo de Charles Aránguiz",
       "fuente": "Cooperativa",
@@ -36,6 +42,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-u-prepara-demanda-contra-casa-de-apuestas-por-120-mil-camisetas-que/2026-12-03/140028.html",
       "fecha_publicacion": "2026-12-03 140028"
+    },
+    {
+      "titulo": "Garnero respondió a Medel y evitó polemizar: \"Si yo tengo que hablar con alguien, voy y lo hago\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/garnero-respondio-a-medel-y-evito-polemizar-si-yo-tengo-que-hablar-con/2026-12-03/135136.html",
+      "fecha_publicacion": "2026-12-03 135136"
     },
     {
       "titulo": "Ante eventual Superclásico: ANFP reservó el \"Ester Roa\" para la final de Copa Chile",
@@ -74,22 +86,10 @@
       "fecha_publicacion": "2026-12-03 08:44"
     },
     {
-      "titulo": "Sin público y sin transmisión: así fue el duelo \"fantasma\" por el que acusan de amaño a Santiago City",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/03/sin-publico-y-sin-transmision-asi-fue-el-duelo-fantasma-por-el-que-acusan-de-amano-a-santiago-city.shtml",
-      "fecha_publicacion": "2026-12-03 06:45"
-    },
-    {
       "titulo": "[Radio en vivo🎙] La U vence a Coquimbo en la ida de las semifinales de Copa Chile",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/radio-en-vivo-la-u-vence-a-coquimbo-en-la-ida-de-las-semifinales-de/2026-12-02/151310.html",
       "fecha_publicacion": "2026-12-02 151310"
-    },
-    {
-      "titulo": "Atención Colo Colo: Fernando Ortiz fue citado por el Tribunal",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/atencion-colo-colo-fernando-ortiz-fue-citado-por-el-tribunal/2026-12-02/143210.html",
-      "fecha_publicacion": "2026-12-02 143210"
     }
   ]
 }
