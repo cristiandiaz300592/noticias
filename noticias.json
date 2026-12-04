@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-04T15:00:35.076137+00:00",
+  "actualizado": "2026-12-04T15:30:29.224629+00:00",
   "noticias": [
+    {
+      "titulo": "UdeC se niega a la B: pide desafiliación de Limache y Cobresal en denuncias al Tribunal de Disciplina",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/04/udec-se-niega-a-la-b-pide-desafiliacion-de-limache-y-cobresal-en-denuncias-al-tribunal-de-disciplina.shtml",
+      "fecha_publicacion": "2026-12-04 12:25"
+    },
     {
       "titulo": "Marcelo Vega reaviva polémica Chupete-Flores evocando conflicto de Suazo con Sierra: \"Hizo lo mismo\"",
       "fuente": "BioBioChile",
@@ -90,12 +96,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-u-y-frosinone-avanzaron-conversaciones-para-sellar-la-venta-de-tamayo/2026-12-03/160413.html",
       "fecha_publicacion": "2026-12-03 160413"
-    },
-    {
-      "titulo": "Dirigente recién electo de ANFP indigna por despectivos dichos sobre Antofagasta: les dijo \"gatitas\"",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/03/dirigente-recien-electo-de-anfp-indigna-por-despectivos-dichos-sobre-antofagasta-les-dijo-gatitas.shtml",
-      "fecha_publicacion": "2026-12-03 15:15"
     },
     {
       "titulo": "Garnero respondió a Medel y evitó polemizar: \"Si yo tengo que hablar con alguien, voy y lo hago\"",
