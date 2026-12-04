@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-04T17:30:29.587826+00:00",
+  "actualizado": "2026-12-04T18:00:32.013913+00:00",
   "noticias": [
+    {
+      "titulo": "Javier Correa lidera ranking de los centrodelanteros más creativos de Sudamérica",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/javier-correa-lidera-ranking-de-los-centrodelanteros-mas-creativos-de/2026-12-04/144602.html",
+      "fecha_publicacion": "2026-12-04 144602"
+    },
     {
       "titulo": "Pizarro explicó en que está la renovación de Vozinha en Colo Colo: \"Está absolutamente en proceso\"",
       "fuente": "Cooperativa",
@@ -26,16 +32,16 @@
       "fecha_publicacion": "2026-12-04 11:36"
     },
     {
-      "titulo": "¿Cuándo y dónde ver a la U contra La Calera en la fecha final de la Liga de Primera?",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/cuando-y-donde-ver-a-la-u-contra-la-calera-en-la-fecha-final-de-la-liga/2026-12-04/113315.html",
-      "fecha_publicacion": "2026-12-04 113315"
-    },
-    {
       "titulo": "¿Cuándo y dónde ver la visita de Colo Colo a Cobresal en la última fecha de la Liga de Primera?",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/cuando-y-donde-ver-la-visita-de-colo-colo-a-cobresal-en-la-ultima-fecha/2026-12-04/111637.html",
       "fecha_publicacion": "2026-12-04 111637"
+    },
+    {
+      "titulo": "Desbordes descartó estadio de la U en Santiago y reveló anécdota con Cecilia Pérez: \"Soy del Colo\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/desbordes-descarto-estadio-de-la-u-en-santiago-y-revelo-anecdota-con/2026-12-04/111353.html",
+      "fecha_publicacion": "2026-12-04 111353"
     },
     {
       "titulo": "En busca de un ’escritoriazo’: La Calera envía informes a la ANFP pidiéndole denunciar a dos clubes",
@@ -50,12 +56,6 @@
       "fecha_publicacion": "2026-12-04 092034"
     },
     {
-      "titulo": "Arce puso mesura ante posible final con Colo Colo: \"Primero debemos centrarnos en lo que viene\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/arce-puso-mesura-ante-posible-final-con-colo-colo-primero-debemos/2026-12-04/082936.html",
-      "fecha_publicacion": "2026-12-04 082936"
-    },
-    {
       "titulo": "Lo feo del fútbol: captan pelea de barristas que empañó duelo de Copa Chile entre Coquimbo y La U",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/03/lo-feo-del-futbol-captan-pelea-de-barristas-que-empano-duelo-de-copa-chile-entre-coquimbo-y-la-u.shtml",
@@ -66,12 +66,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/asi-se-transmitira-la-fecha-final-de-la-liga-de-primera-2026/2026-12-03/222351.html",
       "fecha_publicacion": "2026-12-03 222351"
-    },
-    {
-      "titulo": "Aránguiz y su futuro en la U: Estoy en lo que queda, después veré qué más sigue",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/aranguiz-y-su-futuro-en-la-u-estoy-en-lo-que-queda-despues-vere-que/2026-12-03/202335.html",
-      "fecha_publicacion": "2026-12-03 202335"
     },
     {
       "titulo": "La U pisa fuerte en Copa Chile: venció a Coquimbo de visitante y toma ventaja en llave de semifinales",
