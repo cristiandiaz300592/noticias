@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-04T12:00:35.429993+00:00",
+  "actualizado": "2026-12-04T12:30:28.691903+00:00",
   "noticias": [
+    {
+      "titulo": "Medel descartó el retiro y ahondó en su quiebre con Garnero: \"Estoy en un momento complicado\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/medel-descarto-el-retiro-y-ahondo-en-su-quiebre-con-garnero-estoy-en/2026-12-04/092034.html",
+      "fecha_publicacion": "2026-12-04 092034"
+    },
     {
       "titulo": "Arce puso mesura ante posible final con Colo Colo: \"Primero debemos centrarnos en lo que viene\"",
       "fuente": "Cooperativa",
@@ -62,12 +68,6 @@
       "fecha_publicacion": "2026-12-03 19:00"
     },
     {
-      "titulo": "Cuatro equipos en riesgo: La calculadora del descenso para la última fecha",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/cuatro-equipos-en-riesgo-la-calculadora-del-descenso-para-la-ultima-fecha/2026-12-03/183440.html",
-      "fecha_publicacion": "2026-12-03 183440"
-    },
-    {
       "titulo": "La U y Frosinone avanzaron conversaciones para sellar la venta de Tamayo",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-u-y-frosinone-avanzaron-conversaciones-para-sellar-la-venta-de-tamayo/2026-12-03/160413.html",
@@ -96,12 +96,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/garnero-respondio-a-medel-y-evito-polemizar-si-yo-tengo-que-hablar-con/2026-12-03/135136.html",
       "fecha_publicacion": "2026-12-03 135136"
-    },
-    {
-      "titulo": "Ante eventual Superclásico: ANFP reservó el \"Ester Roa\" para la final de Copa Chile",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/ante-eventual-superclasico-anfp-reservo-el-ester-roa-para-la-final-de/2026-12-03/134919.html",
-      "fecha_publicacion": "2026-12-03 134919"
     },
     {
       "titulo": "La larga lista de jugadores que tienen que volver de préstamo en Colo Colo, la U y la UC",
