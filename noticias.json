@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-04T18:00:32.013913+00:00",
+  "actualizado": "2026-12-04T18:30:28.329256+00:00",
   "noticias": [
+    {
+      "titulo": "Desbordes por negativa a estadio de la U: Soy colocolino de la cuna, pero hay razones técnicas",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/desbordes-por-negativa-a-estadio-de-la-u-soy-colocolino-de-la-cuna/2026-12-04/151726.html",
+      "fecha_publicacion": "2026-12-04 151726"
+    },
+    {
+      "titulo": "Jhojan Valencia abordó el quiebre entre Medel y Garnero: \"Las cosas se hablan adentro del camarín\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/jhojan-valencia-abordo-el-quiebre-entre-medel-y-garnero-las-cosas-se/2026-12-04/150015.html",
+      "fecha_publicacion": "2026-12-04 150015"
+    },
     {
       "titulo": "Javier Correa lidera ranking de los centrodelanteros más creativos de Sudamérica",
       "fuente": "Cooperativa",
@@ -32,6 +44,12 @@
       "fecha_publicacion": "2026-12-04 11:36"
     },
     {
+      "titulo": "¿Cuándo y dónde ver a la U contra La Calera en la fecha final de la Liga de Primera?",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/cuando-y-donde-ver-a-la-u-contra-la-calera-en-la-fecha-final-de-la-liga/2026-12-04/113315.html",
+      "fecha_publicacion": "2026-12-04 113315"
+    },
+    {
       "titulo": "¿Cuándo y dónde ver la visita de Colo Colo a Cobresal en la última fecha de la Liga de Primera?",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/cuando-y-donde-ver-la-visita-de-colo-colo-a-cobresal-en-la-ultima-fecha/2026-12-04/111637.html",
@@ -54,6 +72,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/medel-descarto-el-retiro-y-ahondo-en-su-quiebre-con-garnero-estoy-en/2026-12-04/092034.html",
       "fecha_publicacion": "2026-12-04 092034"
+    },
+    {
+      "titulo": "Arce puso mesura ante posible final con Colo Colo: \"Primero debemos centrarnos en lo que viene\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/arce-puso-mesura-ante-posible-final-con-colo-colo-primero-debemos/2026-12-04/082936.html",
+      "fecha_publicacion": "2026-12-04 082936"
     },
     {
       "titulo": "Lo feo del fútbol: captan pelea de barristas que empañó duelo de Copa Chile entre Coquimbo y La U",
