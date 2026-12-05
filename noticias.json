@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-05T01:00:27.589592+00:00",
+  "actualizado": "2026-12-05T01:30:28.016285+00:00",
   "noticias": [
+    {
+      "titulo": "Caos en fútbol chileno: La Calera se suma a UdeC y oficializa denuncias contra Limache y Cobresal",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/04/caos-en-futbol-chileno-la-calera-se-suma-a-udec-y-oficializa-denuncias-contra-limache-y-cobresal.shtml",
+      "fecha_publicacion": "2026-12-04 22:08"
+    },
     {
       "titulo": "Las claves para ver a Universidad de Chile vs. Unión La Calera por HBO Max",
       "fuente": "Cooperativa",
@@ -14,16 +20,22 @@
       "fecha_publicacion": "2026-12-04 18:18"
     },
     {
-      "titulo": "Ministro Riveros y la final de Copa Chile: Trabajamos independiente de quiénes se van a enfrentar",
+      "titulo": "Los pasajes para Sudamericana se definen a cuatro bandas en la última fecha de la Liga",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/ministro-riveros-y-la-final-de-copa-chile-trabajamos-independiente-de/2026-12-04/165644.html",
-      "fecha_publicacion": "2026-12-04 165644"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/los-pasajes-para-sudamericana-se-definen-a-cuatro-bandas-en-la-ultima/2026-12-04/175457.html",
+      "fecha_publicacion": "2026-12-04 175457"
     },
     {
       "titulo": "Rangers confirma reconocido abogado para ir al TAS: lideró a Senegal en recurso contra CAF y Marruecos",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/04/rangers-confirma-reconocido-abogado-para-ir-al-tas-lidero-a-senegal-en-recurso-contra-caf-y-marruecos.shtml",
       "fecha_publicacion": "2026-12-04 16:48"
+    },
+    {
+      "titulo": "Desbordes por negativa a estadio de la U: Soy colocolino de la cuna, pero hay razones técnicas",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/desbordes-por-negativa-a-estadio-de-la-u-soy-colocolino-de-la-cuna/2026-12-04/151726.html",
+      "fecha_publicacion": "2026-12-04 151726"
     },
     {
       "titulo": "Jhojan Valencia abordó el quiebre entre Medel y Garnero: \"Las cosas se hablan adentro del camarín\"",
