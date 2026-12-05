@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T01:30:28.016285+00:00",
+  "actualizado": "2026-12-05T01:55:52.827108+00:00",
   "noticias": [
     {
       "titulo": "Caos en fútbol chileno: La Calera se suma a UdeC y oficializa denuncias contra Limache y Cobresal",
@@ -14,6 +14,12 @@
       "fecha_publicacion": "2026-12-04 203639"
     },
     {
+      "titulo": "\"Mágico, descarado para jugar\": Los elogios en Inglaterra a Ángel Díaz, ex Colo Colo que juega en equipo de séptima división",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/04/1219127/angel-diaz-wimborne-town-colocolo.html",
+      "fecha_publicacion": "2026-12-04 19:09"
+    },
+    {
       "titulo": "Un estadio menos: DPR del Bío Bío rechaza solicitud de ANFP de llevar final de Copa Chile al Ester Roa",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/04/un-estadio-menos-dpr-del-bio-bio-rechaza-solicitud-de-anfp-de-llevar-final-de-copa-chile-al-ester-roa.shtml",
@@ -26,10 +32,22 @@
       "fecha_publicacion": "2026-12-04 175457"
     },
     {
+      "titulo": "Nicolás Jarry se retira del Challenger de Bogotá antes de su partido por los cuartos de final",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/04/1219141/nicolas-jarry-walkover-challenger-bogota.html",
+      "fecha_publicacion": "2026-12-04 17:18"
+    },
+    {
       "titulo": "Rangers confirma reconocido abogado para ir al TAS: lideró a Senegal en recurso contra CAF y Marruecos",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/04/rangers-confirma-reconocido-abogado-para-ir-al-tas-lidero-a-senegal-en-recurso-contra-caf-y-marruecos.shtml",
       "fecha_publicacion": "2026-12-04 16:48"
+    },
+    {
+      "titulo": "La posible final entre Colo Colo y la U por Copa Chile ya causa problemas en el fútbol chileno",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/04/1219130/u-colocolo-copachile-final-estadio.html",
+      "fecha_publicacion": "2026-12-04 16:19"
     },
     {
       "titulo": "Desbordes por negativa a estadio de la U: Soy colocolino de la cuna, pero hay razones técnicas",
@@ -102,12 +120,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/la-u-tumbo-a-coquimbo-como-visita-y-obtuvo-una-valiosa-ventaja-en-semis/2026-12-03/195946.html",
       "fecha_publicacion": "2026-12-03 195946"
-    },
-    {
-      "titulo": "La larga lista de jugadores que tienen que volver de préstamo en Colo Colo, la U y la UC",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/03/1218961/jugadores-prestamo-colocolo-u-uc.html",
-      "fecha_publicacion": "2026-12-03 07:53"
     }
   ]
 }
