@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-05T18:00:32.191866+00:00",
+  "actualizado": "2026-12-05T18:30:25.249683+00:00",
   "noticias": [
+    {
+      "titulo": "Lucas Barrera figura en el top 10 de los mediocampistas defensivos sub 24 en Sudamérica",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/lucas-barrera-figura-en-el-top-10-de-los-mediocampistas-defensivos-sub/2026-12-05/150201.html",
+      "fecha_publicacion": "2026-12-05 150201"
+    },
     {
       "titulo": "Movidas: Colo Colo renueva a Álvaro Madrid, Católica alista primer fichaje y polémico casting de DT en Concepción",
       "fuente": "Emol",
@@ -32,6 +38,12 @@
       "fecha_publicacion": "2026-12-04 175457"
     },
     {
+      "titulo": "Ministro Riveros y la final de Copa Chile: Trabajamos independiente de quiénes se van a enfrentar",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/ministro-riveros-y-la-final-de-copa-chile-trabajamos-independiente-de/2026-12-04/165644.html",
+      "fecha_publicacion": "2026-12-04 165644"
+    },
+    {
       "titulo": "Rangers confirma reconocido abogado para ir al TAS: lideró a Senegal en recurso contra CAF y Marruecos",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/04/rangers-confirma-reconocido-abogado-para-ir-al-tas-lidero-a-senegal-en-recurso-contra-caf-y-marruecos.shtml",
@@ -56,12 +68,6 @@
       "fecha_publicacion": "2026-12-04 144602"
     },
     {
-      "titulo": "Pizarro explicó en que está la renovación de Vozinha en Colo Colo: \"Está absolutamente en proceso\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/pizarro-explico-en-que-esta-la-renovacion-de-vozinha-en-colo-colo-esta/2026-12-04/134842.html",
-      "fecha_publicacion": "2026-12-04 134842"
-    },
-    {
       "titulo": "Ortiz y la visita a Cobresal: Esta camiseta requiere responsabilidad y compromiso en cada partido",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/ortiz-y-la-visita-a-cobresal-esta-camiseta-requiere-responsabilidad-y/2026-12-04/125707.html",
@@ -72,12 +78,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/medel-descarto-el-retiro-y-ahondo-en-su-quiebre-con-garnero-estoy-en/2026-12-04/092034.html",
       "fecha_publicacion": "2026-12-04 092034"
-    },
-    {
-      "titulo": "La U tumbó a Coquimbo como visita y obtuvo una valiosa ventaja en semis de Copa Chile",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/la-u-tumbo-a-coquimbo-como-visita-y-obtuvo-una-valiosa-ventaja-en-semis/2026-12-03/195946.html",
-      "fecha_publicacion": "2026-12-03 195946"
     }
   ]
 }
