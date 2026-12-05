@@ -1,12 +1,6 @@
 {
-  "actualizado": "2026-12-05T17:30:28.331557+00:00",
+  "actualizado": "2026-12-05T18:00:32.191866+00:00",
   "noticias": [
-    {
-      "titulo": "Blanco y Negro le contestó al CSyD Colo Colo por uso del Monumental",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/blanco-y-negro-le-contesto-al-csyd-colo-colo-por-uso-del-monumental/2026-12-05/113645.html",
-      "fecha_publicacion": "2026-12-05 113645"
-    },
     {
       "titulo": "Movidas: Colo Colo renueva a Álvaro Madrid, Católica alista primer fichaje y polémico casting de DT en Concepción",
       "fuente": "Emol",
@@ -38,16 +32,16 @@
       "fecha_publicacion": "2026-12-04 175457"
     },
     {
-      "titulo": "Ministro Riveros y la final de Copa Chile: Trabajamos independiente de quiénes se van a enfrentar",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/ministro-riveros-y-la-final-de-copa-chile-trabajamos-independiente-de/2026-12-04/165644.html",
-      "fecha_publicacion": "2026-12-04 165644"
-    },
-    {
       "titulo": "Rangers confirma reconocido abogado para ir al TAS: lideró a Senegal en recurso contra CAF y Marruecos",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/04/rangers-confirma-reconocido-abogado-para-ir-al-tas-lidero-a-senegal-en-recurso-contra-caf-y-marruecos.shtml",
       "fecha_publicacion": "2026-12-04 16:48"
+    },
+    {
+      "titulo": "Desbordes por negativa a estadio de la U: Soy colocolino de la cuna, pero hay razones técnicas",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/desbordes-por-negativa-a-estadio-de-la-u-soy-colocolino-de-la-cuna/2026-12-04/151726.html",
+      "fecha_publicacion": "2026-12-04 151726"
     },
     {
       "titulo": "Jhojan Valencia abordó el quiebre entre Medel y Garnero: \"Las cosas se hablan adentro del camarín\"",
