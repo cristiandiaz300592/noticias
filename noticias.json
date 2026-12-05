@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-05T21:30:24.982876+00:00",
+  "actualizado": "2026-12-05T22:00:29.475267+00:00",
   "noticias": [
+    {
+      "titulo": "Fernando Aguad confirmó opciones de llegar a la Federación de Fútbol: \"Me lo pidieron y está tomando forma\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/palestino/fernando-aguad-confirmo-opciones-de-llegar-a-la-federacion-de-futbol/2026-12-05/182240.html",
+      "fecha_publicacion": "2026-12-05 182240"
+    },
     {
       "titulo": "Tras polémica por uso del Monumental: Club Social confirma asamblea en Pedrero y apunta a ByN",
       "fuente": "BioBioChile",
@@ -56,28 +62,10 @@
       "fecha_publicacion": "2026-12-04 165644"
     },
     {
-      "titulo": "Desbordes por negativa a estadio de la U: Soy colocolino de la cuna, pero hay razones técnicas",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/desbordes-por-negativa-a-estadio-de-la-u-soy-colocolino-de-la-cuna/2026-12-04/151726.html",
-      "fecha_publicacion": "2026-12-04 151726"
-    },
-    {
       "titulo": "Jhojan Valencia abordó el quiebre entre Medel y Garnero: \"Las cosas se hablan adentro del camarín\"",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/jhojan-valencia-abordo-el-quiebre-entre-medel-y-garnero-las-cosas-se/2026-12-04/150015.html",
       "fecha_publicacion": "2026-12-04 150015"
-    },
-    {
-      "titulo": "Javier Correa lidera ranking de los centrodelanteros más creativos de Sudamérica",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/javier-correa-lidera-ranking-de-los-centrodelanteros-mas-creativos-de/2026-12-04/144602.html",
-      "fecha_publicacion": "2026-12-04 144602"
-    },
-    {
-      "titulo": "Pizarro explicó en que está la renovación de Vozinha en Colo Colo: \"Está absolutamente en proceso\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/pizarro-explico-en-que-esta-la-renovacion-de-vozinha-en-colo-colo-esta/2026-12-04/134842.html",
-      "fecha_publicacion": "2026-12-04 134842"
     }
   ]
 }
