@@ -1,11 +1,17 @@
 {
-  "actualizado": "2026-12-05T21:00:27.263352+00:00",
+  "actualizado": "2026-12-05T21:30:24.982876+00:00",
   "noticias": [
     {
       "titulo": "Tras polémica por uso del Monumental: Club Social confirma asamblea en Pedrero y apunta a ByN",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/05/tras-polemica-por-uso-del-monumental-club-social-confirma-asamblea-en-pedrero-y-apunta-a-byn.shtml",
       "fecha_publicacion": "2026-12-05 17:46"
+    },
+    {
+      "titulo": "Llegó recién en fin de año: Panini lanzó el álbum del fútbol chileno 2026",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/llego-recien-en-fin-de-ano-panini-lanzo-el-album-del-futbol-chileno/2026-12-05/171552.html",
+      "fecha_publicacion": "2026-12-05 171552"
     },
     {
       "titulo": "Correa y las comparaciones con Zampedri: Ser campeón equivale a todo",
@@ -20,16 +26,16 @@
       "fecha_publicacion": "2026-12-05 150201"
     },
     {
-      "titulo": "[Radio en vivo🎙] Palestino y Everton se juegan su clasificación internacional en la última fecha",
+      "titulo": "[Radio en vivo🎙] Everton vence a Palestino en la última fecha de la Liga de Primera",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/radio-en-vivo-palestino-y-everton-se-juegan-su-clasificacion/2026-12-05/140856.html",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/radio-en-vivo-everton-vence-a-palestino-en-la-ultima-fecha-de-la-liga/2026-12-05/140856.html",
       "fecha_publicacion": "2026-12-05 140856"
     },
     {
-      "titulo": "Movidas: Colo Colo renueva a Álvaro Madrid, Católica alista primer fichaje y polémico casting de DT en Concepción",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/05/1219162/movidas-colocolo-catolica-concepcion.html",
-      "fecha_publicacion": "2026-12-05 10:30"
+      "titulo": "Blanco y Negro le contestó al CSyD Colo Colo por uso del Monumental",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/blanco-y-negro-le-contesto-al-csyd-colo-colo-por-uso-del-monumental/2026-12-05/113645.html",
+      "fecha_publicacion": "2026-12-05 113645"
     },
     {
       "titulo": "Caos en fútbol chileno: La Calera se suma a UdeC y oficializa denuncias contra Limache y Cobresal",
@@ -54,6 +60,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/desbordes-por-negativa-a-estadio-de-la-u-soy-colocolino-de-la-cuna/2026-12-04/151726.html",
       "fecha_publicacion": "2026-12-04 151726"
+    },
+    {
+      "titulo": "Jhojan Valencia abordó el quiebre entre Medel y Garnero: \"Las cosas se hablan adentro del camarín\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/jhojan-valencia-abordo-el-quiebre-entre-medel-y-garnero-las-cosas-se/2026-12-04/150015.html",
+      "fecha_publicacion": "2026-12-04 150015"
     },
     {
       "titulo": "Javier Correa lidera ranking de los centrodelanteros más creativos de Sudamérica",
