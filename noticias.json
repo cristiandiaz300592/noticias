@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-06T13:30:27.692819+00:00",
+  "actualizado": "2026-12-06T14:00:30.067512+00:00",
   "noticias": [
+    {
+      "titulo": "Alcalde de Lampa ofreció su comuna a la U para construir su estadio: \"Estamos disponibles\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/alcalde-de-lampa-ofrecio-su-comuna-a-la-u-para-construir-su-estadio/2026-12-06/104301.html",
+      "fecha_publicacion": "2026-12-06 104301"
+    },
     {
       "titulo": "Felipe Gutiérrez celebró clasificación de La Serena: \"Llevarnos este premio es más que merecido\"",
       "fuente": "Cooperativa",
@@ -62,12 +68,6 @@
       "fecha_publicacion": "2026-12-05 17:46"
     },
     {
-      "titulo": "Cobresal busca la permanencia ante Colo Colo en el adiós definitivo de Gustavo Huerta",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/cobresal-busca-la-permanencia-ante-colo-colo-en-el-adios-definitivo-de/2026-12-05/172259.html",
-      "fecha_publicacion": "2026-12-05 172259"
-    },
-    {
       "titulo": "La U recibe a una Unión La Calera que se juega la permanencia en la última fecha",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-u-recibe-a-una-union-la-calera-que-se-juega-la-permanencia-en-la/2026-12-05/170214.html",
@@ -84,6 +84,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/blanco-y-negro-le-contesto-al-csyd-colo-colo-por-uso-del-monumental/2026-12-05/113645.html",
       "fecha_publicacion": "2026-12-05 113645"
+    },
+    {
+      "titulo": "Las claves para ver a Universidad de Chile vs. Unión La Calera por HBO Max",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/las-claves-para-ver-a-universidad-de-chile-vs-union-la-calera-por-hbo-max/2026-12-04/203639.html",
+      "fecha_publicacion": "2026-12-04 203639"
     }
   ]
 }
