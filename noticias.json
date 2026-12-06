@@ -1,17 +1,23 @@
 {
-  "actualizado": "2026-12-06T18:30:30.303820+00:00",
+  "actualizado": "2026-12-06T19:00:31.744742+00:00",
   "noticias": [
+    {
+      "titulo": "Larrivey analizó su futuro tras dejar Deportes Concepción: abrió la puerta a iniciar carrera como DT",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/06/larrivey-analizo-su-futuro-tras-dejar-deportes-concepcion-abrio-la-puerta-a-iniciar-carrera-como-dt.shtml",
+      "fecha_publicacion": "2026-12-06 15:42"
+    },
+    {
+      "titulo": "Gabriel Maureira y Christian Bravo lideran ranking de los arqueros más jóvenes de Sudamérica",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/gabriel-maureira-y-christian-bravo-lideran-ranking-de-los-arqueros-mas/2026-12-06/152808.html",
+      "fecha_publicacion": "2026-12-06 152808"
+    },
     {
       "titulo": "La UC goleó a la descendida U. de Conce y sumó confianza para el duelo por el \"Chile 4\"",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-uc-goleo-a-la-descendida-u-de-conce-y-sumo-confianza-para-el-duelo/2026-12-06/140100.html",
       "fecha_publicacion": "2026-12-06 140100"
-    },
-    {
-      "titulo": "[VIDEO] El tempranero gol de Giani para la UC a los dos minutos ante U. de Conce",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/video-el-tempranero-gol-de-giani-para-la-uc-a-los-dos-minutos-ante-u/2026-12-06/130146.html",
-      "fecha_publicacion": "2026-12-06 130146"
     },
     {
       "titulo": "U de Chile vs La Calera por el torneo local: a qué hora juegan y dónde verlo en vivo",
@@ -26,22 +32,16 @@
       "fecha_publicacion": "2026-12-06 104301"
     },
     {
-      "titulo": "Felipe Gutiérrez celebró clasificación de La Serena: \"Llevarnos este premio es más que merecido\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/la-serena/felipe-gutierrez-celebro-clasificacion-de-la-serena-llevarnos-este/2026-12-05/212853.html",
-      "fecha_publicacion": "2026-12-05 212853"
-    },
-    {
-      "titulo": "Ribonetto tras clasificar con Everton a copas internacionales: \"El club se lo merece\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/everton/ribonetto-tras-clasificar-con-everton-a-copas-internacionales-el-club/2026-12-05/212138.html",
-      "fecha_publicacion": "2026-12-05 212138"
-    },
-    {
       "titulo": "Rivero y Limache a la Sudamericana: Somos un club joven, pero con identidad",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/rivero-y-limache-a-la-sudamericana-somos-un-club-joven-pero-con-identidad/2026-12-05/210926.html",
       "fecha_publicacion": "2026-12-05 210926"
+    },
+    {
+      "titulo": "Deportes La Serena concretó una sufrida e inédita clasificación a Copa Sudamericana",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/deportes-la-serena-concreto-una-sufrida-e-inedita-clasificacion-a-copa/2026-12-05/203545.html",
+      "fecha_publicacion": "2026-12-05 203545"
     },
     {
       "titulo": "Ñublense igualó ante Huachipato y quedó a la espera de definir su paso a Sudamericana",
@@ -60,12 +60,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/everton-vencio-con-autoridad-a-palestino-y-aseguro-pasajes-a-la-copa/2026-12-05/201059.html",
       "fecha_publicacion": "2026-12-05 201059"
-    },
-    {
-      "titulo": "Deportes Limache venció a Concepción y selló su primera clasificación internacional",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/deportes-limache-vencio-a-concepcion-y-sello-su-primera-clasificacion/2026-12-05/200539.html",
-      "fecha_publicacion": "2026-12-05 200539"
     },
     {
       "titulo": "Fernando Aguad confirmó opciones de llegar a la Federación de Fútbol: \"Me lo pidieron y está tomando forma\"",
