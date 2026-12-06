@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T22:30:26.615069+00:00",
+  "actualizado": "2026-12-06T23:00:34.407771+00:00",
   "noticias": [
     {
       "titulo": "\"A veces nadie piensa en ti\": un afectado Waterman admite que pensó dejar el fútbol tras mal año",
@@ -38,6 +38,12 @@
       "fecha_publicacion": "2026-12-06 11:45"
     },
     {
+      "titulo": "Alcalde de Lampa ofreció su comuna para el estadio de la U: \"Estamos disponibles\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/alcalde-de-lampa-ofrecio-su-comuna-para-el-estadio-de-la-u-estamos/2026-12-06/104301.html",
+      "fecha_publicacion": "2026-12-06 104301"
+    },
+    {
       "titulo": "Felipe Gutiérrez celebró clasificación de La Serena: \"Llevarnos este premio es más que merecido\"",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/la-serena/felipe-gutierrez-celebro-clasificacion-de-la-serena-llevarnos-este/2026-12-05/212853.html",
@@ -50,16 +56,10 @@
       "fecha_publicacion": "2026-12-05 210926"
     },
     {
-      "titulo": "Ñublense igualó ante Huachipato y quedó a la espera de definir su paso a Sudamericana",
+      "titulo": "Deportes La Serena concretó una sufrida e inédita clasificación a Copa Sudamericana",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/nublense-igualo-ante-huachipato-y-quedo-a-la-espera-de-definir-su-paso-a/2026-12-05/202034.html",
-      "fecha_publicacion": "2026-12-05 202034"
-    },
-    {
-      "titulo": "Everton venció con autoridad a Palestino y aseguró pasajes a la Copa Sudamericana",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/everton-vencio-con-autoridad-a-palestino-y-aseguro-pasajes-a-la-copa/2026-12-05/201059.html",
-      "fecha_publicacion": "2026-12-05 201059"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/deportes-la-serena-concreto-una-sufrida-e-inedita-clasificacion-a-copa/2026-12-05/203545.html",
+      "fecha_publicacion": "2026-12-05 203545"
     },
     {
       "titulo": "Deportes Limache venció a Concepción y selló su primera clasificación internacional",
