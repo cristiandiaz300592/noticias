@@ -1,10 +1,22 @@
 {
-  "actualizado": "2026-12-06T00:30:25.449027+00:00",
+  "actualizado": "2026-12-06T01:00:26.026895+00:00",
   "noticias": [
     {
-      "titulo": "Rivero tras clasificar con Limache a la Sudamericana: Somos un club joven pero se ha ido generando identidad",
+      "titulo": "Felipe Gutiérrez celebró clasificación de La Serena: \"Llevarnos este premio es más que merecido\"",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/rivero-tras-clasificar-con-limache-a-la-sudamericana-somos-un-club/2026-12-05/210926.html",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/la-serena/felipe-gutierrez-celebro-clasificacion-de-la-serena-llevarnos-este/2026-12-05/212853.html",
+      "fecha_publicacion": "2026-12-05 212853"
+    },
+    {
+      "titulo": "Ribonetto tras clasificar con Everton a copas internacionales: \"El club se lo merece\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/everton/ribonetto-tras-clasificar-con-everton-a-copas-internacionales-el-club/2026-12-05/212138.html",
+      "fecha_publicacion": "2026-12-05 212138"
+    },
+    {
+      "titulo": "Rivero y Limache a la Sudamericana: Somos un club joven, pero con identidad",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/rivero-y-limache-a-la-sudamericana-somos-un-club-joven-pero-con-identidad/2026-12-05/210926.html",
       "fecha_publicacion": "2026-12-05 210926"
     },
     {
@@ -44,12 +56,6 @@
       "fecha_publicacion": "2026-12-05 200539"
     },
     {
-      "titulo": "Fernando Aguad confirmó opciones de llegar a la Federación de Fútbol: \"Me lo pidieron y está tomando forma\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/palestino/fernando-aguad-confirmo-opciones-de-llegar-a-la-federacion-de-futbol/2026-12-05/182240.html",
-      "fecha_publicacion": "2026-12-05 182240"
-    },
-    {
       "titulo": "Tras polémica por uso del Monumental: Club Social confirma asamblea en Pedrero y apunta a ByN",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/05/tras-polemica-por-uso-del-monumental-club-social-confirma-asamblea-en-pedrero-y-apunta-a-byn.shtml",
@@ -60,6 +66,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/lucas-barrera-figura-en-el-top-10-de-los-mediocampistas-defensivos-sub/2026-12-05/150201.html",
       "fecha_publicacion": "2026-12-05 150201"
+    },
+    {
+      "titulo": "Blanco y Negro le contestó al CSyD Colo Colo por uso del Monumental",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/blanco-y-negro-le-contesto-al-csyd-colo-colo-por-uso-del-monumental/2026-12-05/113645.html",
+      "fecha_publicacion": "2026-12-05 113645"
     },
     {
       "titulo": "Caos en fútbol chileno: La Calera se suma a UdeC y oficializa denuncias contra Limache y Cobresal",
