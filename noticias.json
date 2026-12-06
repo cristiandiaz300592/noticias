@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T20:30:29.862773+00:00",
+  "actualizado": "2026-12-06T21:00:29.945085+00:00",
   "noticias": [
     {
       "titulo": "\"A veces nadie piensa en ti\": un afectado Waterman admite que pensó dejar el fútbol tras mal año",
@@ -8,7 +8,7 @@
       "fecha_publicacion": "2026-12-06 16:23"
     },
     {
-      "titulo": "Garnero y su futuro: Lo único que pienso es dónde, con quién y cuándo jugamos el próximo...",
+      "titulo": "Garnero y su futuro: Lo único que pienso es dónde, con quién y cuándo jugamos el próximo partido",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/garnero-y-su-futuro-lo-unico-que-pienso-es-donde-con-quien-y-cuando/2026-12-06/160719.html",
       "fecha_publicacion": "2026-12-06 160719"
@@ -62,12 +62,6 @@
       "fecha_publicacion": "2026-12-05 202034"
     },
     {
-      "titulo": "Everton, La Serena y Limache hacen historia y aseguran su presencia en la Copa Sudamericana 2027",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/05/everton-la-serena-y-limache-hacen-historia-y-aseguran-su-presencia-en-la-copa-sudamericana-2027.shtml",
-      "fecha_publicacion": "2026-12-05 20:15"
-    },
-    {
       "titulo": "Everton venció con autoridad a Palestino y aseguró pasajes a la Copa Sudamericana",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/everton-vencio-con-autoridad-a-palestino-y-aseguro-pasajes-a-la-copa/2026-12-05/201059.html",
@@ -78,6 +72,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/deportes-limache-vencio-a-concepcion-y-sello-su-primera-clasificacion/2026-12-05/200539.html",
       "fecha_publicacion": "2026-12-05 200539"
+    },
+    {
+      "titulo": "[Radio en vivo🎙] La Calera y Cobresal buscan evitar el descenso en la última fecha",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/radio-en-vivo-la-calera-y-cobresal-buscan-evitar-el-descenso-en-la/2026-12-05/140856.html",
+      "fecha_publicacion": "2026-12-05 140856"
     }
   ]
 }
