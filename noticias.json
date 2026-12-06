@@ -1,17 +1,53 @@
 {
-  "actualizado": "2026-12-06T23:00:34.407771+00:00",
+  "actualizado": "2026-12-06T23:30:26.514251+00:00",
   "noticias": [
+    {
+      "titulo": "Unión La Calera venció a la U, pero no le alcanzó y perdió la categoría",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/union-la-calera-vencio-a-la-u-pero-no-le-alcanzo-y-perdio-la/2026-12-06/201525.html",
+      "fecha_publicacion": "2026-12-06 201525"
+    },
+    {
+      "titulo": "El último descendido se va con drama y solo por diferencia de goles: Unión La Calera cae a la Primera B",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/06/1219249/lacalera-descenso-cobresal-ohiggins.html",
+      "fecha_publicacion": "2026-12-06 20:15"
+    },
+    {
+      "titulo": "Cobresal venció a Colo Colo y salvó la categoría en la despedida de Gustavo Huerta",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/cobresal-vencio-a-colo-colo-y-salvo-la-categoria-en-la-despedida-de/2026-12-06/200416.html",
+      "fecha_publicacion": "2026-12-06 200416"
+    },
+    {
+      "titulo": "Unión La Calera venció a La U pero no hubo milagro: cuadro ’cementero’ descendió en cancha en Talca",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/06/union-la-calera-vencio-a-la-u-pero-no-hubo-milagro-cuadro-cementero-descendio-en-cancha-en-talca.shtml",
+      "fecha_publicacion": "2026-12-06 20:03"
+    },
+    {
+      "titulo": "Cobresal superó con sufrimiento a Colo Colo y aseguró su permanencia en La Liga de Primera",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/06/cobresal-supero-con-sufrimiento-a-colo-colo-y-aseguro-su-permanencia-en-la-liga-de-primera.shtml",
+      "fecha_publicacion": "2026-12-06 20:02"
+    },
+    {
+      "titulo": "O’Higgins respira: ’Celestes’ se impusieron a Coquimbo y confirmaron permanencia sin depender de nadie",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/06/ohiggins-respira-celestes-se-impusieron-a-coquimbo-y-confirmaron-permanencia-sin-depender-de-nadie.shtml",
+      "fecha_publicacion": "2026-12-06 20:01"
+    },
+    {
+      "titulo": "El campeón Colo Colo cerró el Torneo con derrota ante Cobresal que logró salvarse del descenso",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/06/1219246/cobresal-colocolo-campeonato-nacional.html",
+      "fecha_publicacion": "2026-12-06 20:01"
+    },
     {
       "titulo": "\"A veces nadie piensa en ti\": un afectado Waterman admite que pensó dejar el fútbol tras mal año",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/06/cecilio-waterman-penso-dejar-futbol-tras-mal-ano-udec.shtml",
       "fecha_publicacion": "2026-12-06 16:23"
-    },
-    {
-      "titulo": "Garnero y su futuro: Lo único que pienso es dónde, con quién y cuándo jugamos el próximo partido",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/garnero-y-su-futuro-lo-unico-que-pienso-es-donde-con-quien-y-cuando/2026-12-06/160719.html",
-      "fecha_publicacion": "2026-12-06 160719"
     },
     {
       "titulo": "Larrivey analizó su futuro tras dejar Deportes Concepción: abrió la puerta a iniciar carrera como DT",
@@ -26,12 +62,6 @@
       "fecha_publicacion": "2026-12-06 152808"
     },
     {
-      "titulo": "La UC goleó a la descendida U. de Conce y sumó confianza para el duelo por el \"Chile 4\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-uc-goleo-a-la-descendida-u-de-conce-y-sumo-confianza-para-el-duelo/2026-12-06/140100.html",
-      "fecha_publicacion": "2026-12-06 140100"
-    },
-    {
       "titulo": "U de Chile vs La Calera por el torneo local: a qué hora juegan y dónde verlo en vivo",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/servicios/toma-nota/2026/12/06/u-de-chile-vs-la-calera-por-el-torneo-local-a-que-hora-juegan-y-donde-verlo-en-vivo.shtml",
@@ -42,12 +72,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/alcalde-de-lampa-ofrecio-su-comuna-para-el-estadio-de-la-u-estamos/2026-12-06/104301.html",
       "fecha_publicacion": "2026-12-06 104301"
-    },
-    {
-      "titulo": "Felipe Gutiérrez celebró clasificación de La Serena: \"Llevarnos este premio es más que merecido\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/la-serena/felipe-gutierrez-celebro-clasificacion-de-la-serena-llevarnos-este/2026-12-05/212853.html",
-      "fecha_publicacion": "2026-12-05 212853"
     },
     {
       "titulo": "Rivero y Limache a la Sudamericana: Somos un club joven, pero con identidad",
@@ -62,16 +86,16 @@
       "fecha_publicacion": "2026-12-05 203545"
     },
     {
+      "titulo": "Everton venció con autoridad a Palestino y aseguró pasajes a la Copa Sudamericana",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/everton-vencio-con-autoridad-a-palestino-y-aseguro-pasajes-a-la-copa/2026-12-05/201059.html",
+      "fecha_publicacion": "2026-12-05 201059"
+    },
+    {
       "titulo": "Deportes Limache venció a Concepción y selló su primera clasificación internacional",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/deportes-limache-vencio-a-concepcion-y-sello-su-primera-clasificacion/2026-12-05/200539.html",
       "fecha_publicacion": "2026-12-05 200539"
-    },
-    {
-      "titulo": "[Radio en vivo🎙] La Calera y Cobresal buscan evitar el descenso en la última fecha",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/radio-en-vivo-la-calera-y-cobresal-buscan-evitar-el-descenso-en-la/2026-12-05/140856.html",
-      "fecha_publicacion": "2026-12-05 140856"
     }
   ]
 }
