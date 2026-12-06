@@ -1,11 +1,29 @@
 {
-  "actualizado": "2026-12-05T23:30:27.440898+00:00",
+  "actualizado": "2026-12-06T00:00:30.904231+00:00",
   "noticias": [
+    {
+      "titulo": "Deportes La Serena concretó una sufrida e inédita clasificación a Copa Sudamericana",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/deportes-la-serena-concreto-una-sufrida-e-inedita-clasificacion-a-copa/2026-12-05/203545.html",
+      "fecha_publicacion": "2026-12-05 203545"
+    },
+    {
+      "titulo": "Los equipos aseguraron su cupo en la Sudamericana y el papel clave que cumple O'Higgins",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/05/1219202/everton-limache-laserena-copa-sudamericana.html",
+      "fecha_publicacion": "2026-12-05 20:23"
+    },
     {
       "titulo": "Ñublense igualó ante Huachipato y quedó a la espera de definir su paso a Sudamericana",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/nublense-igualo-ante-huachipato-y-quedo-a-la-espera-de-definir-su-paso-a/2026-12-05/202034.html",
       "fecha_publicacion": "2026-12-05 202034"
+    },
+    {
+      "titulo": "Everton, La Serena y Limache hacen historia y aseguran su presencia en la Copa Sudamericana 2027",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/05/everton-la-serena-y-limache-hacen-historia-y-aseguran-su-presencia-en-la-copa-sudamericana-2027.shtml",
+      "fecha_publicacion": "2026-12-05 20:15"
     },
     {
       "titulo": "Everton venció con autoridad a Palestino y aseguró pasajes a la Copa Sudamericana",
@@ -32,12 +50,6 @@
       "fecha_publicacion": "2026-12-05 17:46"
     },
     {
-      "titulo": "Lucas Barrera figura en el top 10 de los mediocampistas defensivos sub 24 en Sudamérica",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/lucas-barrera-figura-en-el-top-10-de-los-mediocampistas-defensivos-sub/2026-12-05/150201.html",
-      "fecha_publicacion": "2026-12-05 150201"
-    },
-    {
       "titulo": "Blanco y Negro le contestó al CSyD Colo Colo por uso del Monumental",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/blanco-y-negro-le-contesto-al-csyd-colo-colo-por-uso-del-monumental/2026-12-05/113645.html",
@@ -50,22 +62,10 @@
       "fecha_publicacion": "2026-12-04 22:08"
     },
     {
-      "titulo": "Un estadio menos: DPR del Bío Bío rechaza solicitud de ANFP de llevar final de Copa Chile al Ester Roa",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/04/un-estadio-menos-dpr-del-bio-bio-rechaza-solicitud-de-anfp-de-llevar-final-de-copa-chile-al-ester-roa.shtml",
-      "fecha_publicacion": "2026-12-04 18:18"
-    },
-    {
       "titulo": "Ministro Riveros y la final de Copa Chile: Trabajamos independiente de quiénes se van a enfrentar",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/ministro-riveros-y-la-final-de-copa-chile-trabajamos-independiente-de/2026-12-04/165644.html",
       "fecha_publicacion": "2026-12-04 165644"
-    },
-    {
-      "titulo": "Jhojan Valencia abordó el quiebre entre Medel y Garnero: \"Las cosas se hablan adentro del camarín\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/jhojan-valencia-abordo-el-quiebre-entre-medel-y-garnero-las-cosas-se/2026-12-04/150015.html",
-      "fecha_publicacion": "2026-12-04 150015"
     }
   ]
 }
