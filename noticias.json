@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-07T15:00:35.569914+00:00",
+  "actualizado": "2026-12-07T15:30:29.614837+00:00",
   "noticias": [
+    {
+      "titulo": "Peñarol recordó a Colo Colo para burlarse de Nacional tras ser campeón en Uruguay",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/penarol-recordo-a-colo-colo-para-burlarse-de-nacional-tras-ser-campeon/2026-12-07/121908.html",
+      "fecha_publicacion": "2026-12-07 121908"
+    },
     {
       "titulo": "Palestino anunció la partida de su capitán Bryan Carrasco",
       "fuente": "Cooperativa",
@@ -50,12 +56,6 @@
       "fecha_publicacion": "2026-12-06 22:40"
     },
     {
-      "titulo": "Armijo tras el descenso de La Calera: Hay clubes que cometen errores y no son sancionados",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/armijo-tras-el-descenso-de-la-calera-hay-clubes-que-cometen-errores-y/2026-12-06/215752.html",
-      "fecha_publicacion": "2026-12-06 215752"
-    },
-    {
       "titulo": "Resumen: Unión La Calera descendió y Limache con La Serena hicieron historia",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/resumen-union-la-calera-descendio-y-limache-con-la-serena-hicieron/2026-12-06/214717.html",
@@ -66,18 +66,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/ortiz-disparo-contra-el-arbitraje-de-diego-flores-se-manifesto-contra/2026-12-06/211006.html",
       "fecha_publicacion": "2026-12-06 211006"
-    },
-    {
-      "titulo": "O'Higgins superó a Coquimbo Unido y dejó atrás el fantasma del descenso",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/o-higgins-supero-a-coquimbo-unido-y-dejo-atras-el-fantasma-del-descenso/2026-12-06/204310.html",
-      "fecha_publicacion": "2026-12-06 204310"
-    },
-    {
-      "titulo": "Cobresal venció a Colo Colo y salvó la categoría en la despedida de Gustavo Huerta",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/cobresal-vencio-a-colo-colo-y-salvo-la-categoria-en-la-despedida-de/2026-12-06/200416.html",
-      "fecha_publicacion": "2026-12-06 200416"
     },
     {
       "titulo": "Unión La Calera venció a La U pero no hubo milagro: cuadro ’cementero’ descendió en cancha en Talca",
