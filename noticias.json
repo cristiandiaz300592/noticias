@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-07T01:00:31.576575+00:00",
+  "actualizado": "2026-12-07T01:30:26.569885+00:00",
   "noticias": [
+    {
+      "titulo": "Armijo tras el descenso de La Calera: Hay clubes que cometen errores y no son sancionados",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/armijo-tras-el-descenso-de-la-calera-hay-clubes-que-cometen-errores-y/2026-12-06/215752.html",
+      "fecha_publicacion": "2026-12-06 215752"
+    },
+    {
+      "titulo": "Resumen: Unión La Calera descendió y Limache con La Serena hicieron historia",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/resumen-union-la-calera-descendio-y-limache-con-la-serena-hicieron/2026-12-06/214717.html",
+      "fecha_publicacion": "2026-12-06 214717"
+    },
     {
       "titulo": "Ortiz disparó contra el arbitraje de Diego Flores: Se manifestó contra mis jugadores",
       "fuente": "Cooperativa",
@@ -12,12 +24,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/o-higgins-supero-a-coquimbo-unido-y-dejo-atras-el-fantasma-del-descenso/2026-12-06/204310.html",
       "fecha_publicacion": "2026-12-06 204310"
-    },
-    {
-      "titulo": "Unión La Calera venció a la U, pero no le alcanzó y perdió la categoría",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/union-la-calera-vencio-a-la-u-pero-no-le-alcanzo-y-perdio-la/2026-12-06/201525.html",
-      "fecha_publicacion": "2026-12-06 201525"
     },
     {
       "titulo": "El último descendido se va con drama y solo por diferencia de goles: Unión La Calera cae a la Primera B",
@@ -80,10 +86,10 @@
       "fecha_publicacion": "2026-12-06 140100"
     },
     {
-      "titulo": "U de Chile vs La Calera por el torneo local: a qué hora juegan y dónde verlo en vivo",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/servicios/toma-nota/2026/12/06/u-de-chile-vs-la-calera-por-el-torneo-local-a-que-hora-juegan-y-donde-verlo-en-vivo.shtml",
-      "fecha_publicacion": "2026-12-06 11:45"
+      "titulo": "Alcalde de Lampa ofreció su comuna para el estadio de la U: \"Estamos disponibles\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/alcalde-de-lampa-ofrecio-su-comuna-para-el-estadio-de-la-u-estamos/2026-12-06/104301.html",
+      "fecha_publicacion": "2026-12-06 104301"
     },
     {
       "titulo": "Everton venció con autoridad a Palestino y aseguró pasajes a la Copa Sudamericana",
