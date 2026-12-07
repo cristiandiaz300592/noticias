@@ -1,17 +1,23 @@
 {
-  "actualizado": "2026-12-07T18:30:26.332060+00:00",
+  "actualizado": "2026-12-07T19:00:31.287750+00:00",
   "noticias": [
+    {
+      "titulo": "Conmebol rechazó apelación de Colo Colo y mantuvo castigo para la Libertadores 2027",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/conmebol-rechazo-apelacion-de-colo-colo-y-mantuvo-castigo-para-la/2026-12-07/154407.html",
+      "fecha_publicacion": "2026-12-07 154407"
+    },
+    {
+      "titulo": "Mosa se sumó a las críticas contra el árbitro Diego Flores: \"Me molestó\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/mosa-se-sumo-a-las-criticas-contra-el-arbitro-diego-flores-me/2026-12-07/153614.html",
+      "fecha_publicacion": "2026-12-07 153614"
+    },
     {
       "titulo": "El torneo en La Paz que bate un increíble récord y que jugará Nicolás Jarry desde este martes",
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/07/1219302/nicolasjarry-challenger-lapaz-record.html",
       "fecha_publicacion": "2026-12-07 15:27"
-    },
-    {
-      "titulo": "Comisión de Arbitros entregó explicación a la expulsión de Javier Méndez",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/comision-de-arbitros-entrego-explicacion-a-la-expulsion-de-javier/2026-12-07/145336.html",
-      "fecha_publicacion": "2026-12-07 145336"
     },
     {
       "titulo": "Medio paraguayo: Garnero arregló su regreso a Libertad",
@@ -44,12 +50,6 @@
       "fecha_publicacion": "2026-12-07 122651"
     },
     {
-      "titulo": "Peñarol recordó a Colo Colo para burlarse de Nacional tras ser campeón en Uruguay",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/penarol-recordo-a-colo-colo-para-burlarse-de-nacional-tras-ser-campeon/2026-12-07/121908.html",
-      "fecha_publicacion": "2026-12-07 121908"
-    },
-    {
       "titulo": "Palestino anunció la partida de su capitán Bryan Carrasco",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/palestino/palestino-anuncio-la-partida-de-su-capitan-bryan-carrasco/2026-12-07/103417.html",
@@ -78,12 +78,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/06/liguilla-de-ascenso-san-luis-y-antofagasta-mantuvieron-sus-ventajas-y-avanzaron-a-la-gran-final.shtml",
       "fecha_publicacion": "2026-12-06 22:40"
-    },
-    {
-      "titulo": "Unión La Calera venció a La U pero no hubo milagro: cuadro ’cementero’ descendió en cancha en Talca",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/06/union-la-calera-vencio-a-la-u-pero-no-hubo-milagro-cuadro-cementero-descendio-en-cancha-en-talca.shtml",
-      "fecha_publicacion": "2026-12-06 20:03"
     }
   ]
 }
