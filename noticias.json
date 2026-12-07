@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T21:00:32.325821+00:00",
+  "actualizado": "2026-12-07T21:30:26.574310+00:00",
   "noticias": [
     {
       "titulo": "¿La Liga de Primera 2027 ya tiene fecha de inicio?",
@@ -44,6 +44,12 @@
       "fecha_publicacion": "2026-12-07 15:27"
     },
     {
+      "titulo": "Medio paraguayo: Garnero arregló su regreso a Libertad",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/medio-paraguayo-garnero-arreglo-su-regreso-a-libertad/2026-12-07/144950.html",
+      "fecha_publicacion": "2026-12-07 144950"
+    },
+    {
       "titulo": "ANFP programa definición de Liguilla de Ascenso: así se jugarán finales entre San Luis y Antofagasta",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/07/liga-de-ascenso-programacion-final-liguilla-san-luis-antofagasta.shtml",
@@ -62,6 +68,12 @@
       "fecha_publicacion": "2026-12-07 122651"
     },
     {
+      "titulo": "Peñarol recordó a Colo Colo para burlarse de Nacional tras ser campeón en Uruguay",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/penarol-recordo-a-colo-colo-para-burlarse-de-nacional-tras-ser-campeon/2026-12-07/121908.html",
+      "fecha_publicacion": "2026-12-07 121908"
+    },
+    {
       "titulo": "Palestino anunció la partida de su capitán Bryan Carrasco",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/palestino/palestino-anuncio-la-partida-de-su-capitan-bryan-carrasco/2026-12-07/103417.html",
@@ -78,12 +90,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/fuiste-a-pasear-a-brasil-javier-mendez-acuso-a-diego-flores-de/2026-12-07/084210.html",
       "fecha_publicacion": "2026-12-07 084210"
-    },
-    {
-      "titulo": "Con Calera descendiendo y los clasificados a Sudamericana: así terminó la tabla de la Liga de Primera",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/07/liga-de-primera-asi-se-cerro-la-tabla-del-torneo.shtml",
-      "fecha_publicacion": "2026-12-07 07:33"
     }
   ]
 }
