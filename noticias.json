@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-07T13:00:32.391320+00:00",
+  "actualizado": "2026-12-07T13:30:28.562984+00:00",
   "noticias": [
+    {
+      "titulo": "La programación de los duelos de revancha en semifinales de Copa Chile",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/la-programacion-de-los-duelos-de-revancha-en-semifinales-de-copa-chile/2026-12-07/101812.html",
+      "fecha_publicacion": "2026-12-07 101812"
+    },
     {
       "titulo": "Gustavo Huerta apuntó contra exarquero de Cobresal por mal año: \"Lo sacamos y arreglamos todo\"",
       "fuente": "BioBioChile",
@@ -42,6 +48,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/fernando-zampedri-se-consagro-heptagoleador-de-la-liga-de-primera-con/2026-12-06/222955.html",
       "fecha_publicacion": "2026-12-06 222955"
+    },
+    {
+      "titulo": "Armijo tras el descenso de La Calera: Hay clubes que cometen errores y no son sancionados",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/armijo-tras-el-descenso-de-la-calera-hay-clubes-que-cometen-errores-y/2026-12-06/215752.html",
+      "fecha_publicacion": "2026-12-06 215752"
     },
     {
       "titulo": "Resumen: Unión La Calera descendió y Limache con La Serena hicieron historia",
@@ -90,18 +102,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/06/ohiggins-respira-celestes-se-impusieron-a-coquimbo-y-confirmaron-permanencia-sin-depender-de-nadie.shtml",
       "fecha_publicacion": "2026-12-06 20:01"
-    },
-    {
-      "titulo": "\"A veces nadie piensa en ti\": un afectado Waterman admite que pensó dejar el fútbol tras mal año",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/06/cecilio-waterman-penso-dejar-futbol-tras-mal-ano-udec.shtml",
-      "fecha_publicacion": "2026-12-06 16:23"
-    },
-    {
-      "titulo": "Gabriel Maureira y Christian Bravo lideran ranking de los arqueros más jóvenes de Sudamérica",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/gabriel-maureira-y-christian-bravo-lideran-ranking-de-los-arqueros-mas/2026-12-06/152808.html",
-      "fecha_publicacion": "2026-12-06 152808"
     }
   ]
 }
