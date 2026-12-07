@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-07T01:30:26.569885+00:00",
+  "actualizado": "2026-12-07T02:00:31.026242+00:00",
   "noticias": [
+    {
+      "titulo": "Liguilla de Ascenso: San Luis y Antofagasta mantuvieron sus ventajas y avanzaron a la gran final",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/06/liguilla-de-ascenso-san-luis-y-antofagasta-mantuvieron-sus-ventajas-y-avanzaron-a-la-gran-final.shtml",
+      "fecha_publicacion": "2026-12-06 22:40"
+    },
+    {
+      "titulo": "San Luis y Antofagasta jugarán la final de la liguilla por el segundo ascenso de la Primera B",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/06/1219252/sanluis-antofagasta-final-liguilla-primerab.html",
+      "fecha_publicacion": "2026-12-06 22:40"
+    },
+    {
+      "titulo": "Fernando Zampedri se consagró heptagoleador de la Liga de Primera con contundente registro",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/fernando-zampedri-se-consagro-heptagoleador-de-la-liga-de-primera-con/2026-12-06/222955.html",
+      "fecha_publicacion": "2026-12-06 222955"
+    },
     {
       "titulo": "Armijo tras el descenso de La Calera: Hay clubes que cometen errores y no son sancionados",
       "fuente": "Cooperativa",
@@ -26,16 +44,16 @@
       "fecha_publicacion": "2026-12-06 204310"
     },
     {
+      "titulo": "Unión La Calera venció a la U, pero no le alcanzó y perdió la categoría",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/union-la-calera-vencio-a-la-u-pero-no-le-alcanzo-y-perdio-la/2026-12-06/201525.html",
+      "fecha_publicacion": "2026-12-06 201525"
+    },
+    {
       "titulo": "El último descendido se va con drama y solo por diferencia de goles: Unión La Calera cae a la Primera B",
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/06/1219249/lacalera-descenso-cobresal-ohiggins.html",
       "fecha_publicacion": "2026-12-06 20:15"
-    },
-    {
-      "titulo": "Cobresal venció a Colo Colo y salvó la categoría en la despedida de Gustavo Huerta",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/cobresal-vencio-a-colo-colo-y-salvo-la-categoria-en-la-despedida-de/2026-12-06/200416.html",
-      "fecha_publicacion": "2026-12-06 200416"
     },
     {
       "titulo": "Unión La Calera venció a La U pero no hubo milagro: cuadro ’cementero’ descendió en cancha en Talca",
