@@ -1,11 +1,23 @@
 {
-  "actualizado": "2026-12-07T23:03:08.465559+00:00",
+  "actualizado": "2026-12-07T23:30:29.201842+00:00",
   "noticias": [
+    {
+      "titulo": "Matías Claro y el futuro de Garnero: Cuando termine la temporada nos vamos a sentar con el entrenador",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/matias-claro-y-el-futuro-de-garnero-cuando-termine-la-temporada-nos/2026-12-07/200454.html",
+      "fecha_publicacion": "2026-12-07 200454"
+    },
     {
       "titulo": "Eduardo Alamos: Vamos a tener buenos refuerzos para la temporada 2027",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/eduardo-alamos-vamos-a-tener-buenos-refuerzos-para-la-temporada-2027/2026-12-07/193902.html",
       "fecha_publicacion": "2026-12-07 193902"
+    },
+    {
+      "titulo": "¿La Liga de Primera 2027 ya tiene fecha de inicio?",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-liga-de-primera-2027-ya-tiene-fecha-de-inicio/2026-12-07/172709.html",
+      "fecha_publicacion": "2026-12-07 172709"
     },
     {
       "titulo": "Una irá por streaming: así se transmitirán las llaves de semifinales de la Copa Chile",
@@ -48,12 +60,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/penarol-recordo-a-colo-colo-para-burlarse-de-nacional-tras-ser-campeon/2026-12-07/121908.html",
       "fecha_publicacion": "2026-12-07 121908"
-    },
-    {
-      "titulo": "Palestino anunció la partida de su capitán Bryan Carrasco",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/palestino/palestino-anuncio-la-partida-de-su-capitan-bryan-carrasco/2026-12-07/103417.html",
-      "fecha_publicacion": "2026-12-07 103417"
     },
     {
       "titulo": "Gustavo Huerta apuntó contra exarquero de Cobresal por mal año: \"Lo sacamos y arreglamos todo\"",
