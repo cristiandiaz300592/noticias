@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T00:00:32.832101+00:00",
+  "actualizado": "2026-12-07T00:24:19.142224+00:00",
   "noticias": [
     {
       "titulo": "O'Higgins superó a Coquimbo Unido y dejó atrás el fantasma del descenso",
@@ -62,6 +62,12 @@
       "fecha_publicacion": "2026-12-06 15:42"
     },
     {
+      "titulo": "Gabriel Maureira y Christian Bravo lideran ranking de los arqueros más jóvenes de Sudamérica",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/gabriel-maureira-y-christian-bravo-lideran-ranking-de-los-arqueros-mas/2026-12-06/152808.html",
+      "fecha_publicacion": "2026-12-06 152808"
+    },
+    {
       "titulo": "La UC goleó a la descendida U. de Conce y sumó confianza para el duelo por el \"Chile 4\"",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-uc-goleo-a-la-descendida-u-de-conce-y-sumo-confianza-para-el-duelo/2026-12-06/140100.html",
@@ -78,12 +84,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/alcalde-de-lampa-ofrecio-su-comuna-para-el-estadio-de-la-u-estamos/2026-12-06/104301.html",
       "fecha_publicacion": "2026-12-06 104301"
-    },
-    {
-      "titulo": "Deportes La Serena celebró una inédita clasificación a Sudamericana junto a su hinchada",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/deportes-la-serena-celebro-una-inedita-clasificacion-a-sudamericana/2026-12-05/213912.html",
-      "fecha_publicacion": "2026-12-05 213912"
     },
     {
       "titulo": "Everton venció con autoridad a Palestino y aseguró pasajes a la Copa Sudamericana",
