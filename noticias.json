@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-07T20:00:32.977354+00:00",
+  "actualizado": "2026-12-07T20:30:28.774878+00:00",
   "noticias": [
+    {
+      "titulo": "Una irá por streaming: así se transmitirán las llaves de semifinales de la Copa Chile",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/servicios/toma-nota/2026/12/07/una-ira-por-streaming-asi-se-transmitiran-las-llaves-de-semifinales-de-la-copa-chile.shtml",
+      "fecha_publicacion": "2026-12-07 17:03"
+    },
+    {
+      "titulo": "Copa Chile: Las claves para ver la vuelta de Colo Colo y O'Higgins por HBO Max",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/copa-chile-las-claves-para-ver-la-vuelta-de-colo-colo-y-o-higgins-por/2026-12-07/164248.html",
+      "fecha_publicacion": "2026-12-07 164248"
+    },
     {
       "titulo": "¿Cuándo y dónde ver la revancha entre la U y Coquimbo en la Copa Chile?",
       "fuente": "Cooperativa",
@@ -30,12 +42,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/medio-paraguayo-garnero-arreglo-su-regreso-a-libertad/2026-12-07/144950.html",
       "fecha_publicacion": "2026-12-07 144950"
-    },
-    {
-      "titulo": "Así se definieron los cupos internacionales tras la Liga de Primera 2026",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/asi-se-definieron-los-cupos-internacionales-tras-la-liga-de-primera-2026/2026-12-07/134228.html",
-      "fecha_publicacion": "2026-12-07 134228"
     },
     {
       "titulo": "ANFP programa definición de Liguilla de Ascenso: así se jugarán finales entre San Luis y Antofagasta",
@@ -78,12 +84,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/07/liga-de-primera-asi-se-cerro-la-tabla-del-torneo.shtml",
       "fecha_publicacion": "2026-12-07 07:33"
-    },
-    {
-      "titulo": "Liguilla de Ascenso: San Luis y Antofagasta mantuvieron sus ventajas y avanzaron a la gran final",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/06/liguilla-de-ascenso-san-luis-y-antofagasta-mantuvieron-sus-ventajas-y-avanzaron-a-la-gran-final.shtml",
-      "fecha_publicacion": "2026-12-06 22:40"
     }
   ]
 }
