@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-07T00:30:25.587570+00:00",
+  "actualizado": "2026-12-07T01:00:31.576575+00:00",
   "noticias": [
+    {
+      "titulo": "Ortiz disparó contra el arbitraje de Diego Flores: Se manifestó contra mis jugadores",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/ortiz-disparo-contra-el-arbitraje-de-diego-flores-se-manifesto-contra/2026-12-06/211006.html",
+      "fecha_publicacion": "2026-12-06 211006"
+    },
     {
       "titulo": "O'Higgins superó a Coquimbo Unido y dejó atrás el fantasma del descenso",
       "fuente": "Cooperativa",
@@ -80,22 +86,10 @@
       "fecha_publicacion": "2026-12-06 11:45"
     },
     {
-      "titulo": "Alcalde de Lampa ofreció su comuna para el estadio de la U: \"Estamos disponibles\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/alcalde-de-lampa-ofrecio-su-comuna-para-el-estadio-de-la-u-estamos/2026-12-06/104301.html",
-      "fecha_publicacion": "2026-12-06 104301"
-    },
-    {
       "titulo": "Everton venció con autoridad a Palestino y aseguró pasajes a la Copa Sudamericana",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/everton-vencio-con-autoridad-a-palestino-y-aseguro-pasajes-a-la-copa/2026-12-05/201059.html",
       "fecha_publicacion": "2026-12-05 201059"
-    },
-    {
-      "titulo": "Deportes Limache venció a Concepción y selló su primera clasificación internacional",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/deportes-limache-vencio-a-concepcion-y-sello-su-primera-clasificacion/2026-12-05/200539.html",
-      "fecha_publicacion": "2026-12-05 200539"
     }
   ]
 }
