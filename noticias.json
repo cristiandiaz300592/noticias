@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-07T16:00:32.487822+00:00",
+  "actualizado": "2026-12-07T16:30:32.419410+00:00",
   "noticias": [
+    {
+      "titulo": "ANFP programa definición de Liguilla de Ascenso: así se jugarán finales entre San Luis y Antofagasta",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/07/liga-de-ascenso-programacion-final-liguilla-san-luis-antofagasta.shtml",
+      "fecha_publicacion": "2026-12-07 13:14"
+    },
     {
       "titulo": "Informe de Dione Rissios detalló expulsión de Mathías Contreras en su debut por la UC",
       "fuente": "Cooperativa",
@@ -60,12 +66,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/resumen-union-la-calera-descendio-y-limache-con-la-serena-hicieron/2026-12-06/214717.html",
       "fecha_publicacion": "2026-12-06 214717"
-    },
-    {
-      "titulo": "Ortiz disparó contra el arbitraje de Diego Flores: Se manifestó contra mis jugadores",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/ortiz-disparo-contra-el-arbitraje-de-diego-flores-se-manifesto-contra/2026-12-06/211006.html",
-      "fecha_publicacion": "2026-12-06 211006"
     },
     {
       "titulo": "Unión La Calera venció a La U pero no hubo milagro: cuadro ’cementero’ descendió en cancha en Talca",
