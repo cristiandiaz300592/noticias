@@ -1,11 +1,23 @@
 {
-  "actualizado": "2026-12-07T18:00:33.364196+00:00",
+  "actualizado": "2026-12-07T18:30:26.332060+00:00",
   "noticias": [
+    {
+      "titulo": "El torneo en La Paz que bate un increíble récord y que jugará Nicolás Jarry desde este martes",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/07/1219302/nicolasjarry-challenger-lapaz-record.html",
+      "fecha_publicacion": "2026-12-07 15:27"
+    },
     {
       "titulo": "Comisión de Arbitros entregó explicación a la expulsión de Javier Méndez",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/comision-de-arbitros-entrego-explicacion-a-la-expulsion-de-javier/2026-12-07/145336.html",
       "fecha_publicacion": "2026-12-07 145336"
+    },
+    {
+      "titulo": "Medio paraguayo: Garnero arregló su regreso a Libertad",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/medio-paraguayo-garnero-arreglo-su-regreso-a-libertad/2026-12-07/144950.html",
+      "fecha_publicacion": "2026-12-07 144950"
     },
     {
       "titulo": "Así se definieron los cupos internacionales tras la Liga de Primera 2026",
@@ -50,16 +62,16 @@
       "fecha_publicacion": "2026-12-07 09:25"
     },
     {
+      "titulo": "\"Fuiste a pasear a Brasil\": Javier Méndez acusó a Diego Flores de burlarse de Iván Román",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/fuiste-a-pasear-a-brasil-javier-mendez-acuso-a-diego-flores-de/2026-12-07/084210.html",
+      "fecha_publicacion": "2026-12-07 084210"
+    },
+    {
       "titulo": "Con Calera descendiendo y los clasificados a Sudamericana: así terminó la tabla de la Liga de Primera",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/07/liga-de-primera-asi-se-cerro-la-tabla-del-torneo.shtml",
       "fecha_publicacion": "2026-12-07 07:33"
-    },
-    {
-      "titulo": "La grave denuncia en Colo Colo contra el árbitro, el desahogo de Gustavo Huerta en Cobresal y el \"icónico\" beso con su esposa",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/07/1219265/denuncia-colocolo-diegoflores-gustavohuerta-cobresal.html",
-      "fecha_publicacion": "2026-12-07 07:10"
     },
     {
       "titulo": "Liguilla de Ascenso: San Luis y Antofagasta mantuvieron sus ventajas y avanzaron a la gran final",
@@ -68,22 +80,10 @@
       "fecha_publicacion": "2026-12-06 22:40"
     },
     {
-      "titulo": "Resumen: Unión La Calera descendió y Limache con La Serena hicieron historia",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/resumen-union-la-calera-descendio-y-limache-con-la-serena-hicieron/2026-12-06/214717.html",
-      "fecha_publicacion": "2026-12-06 214717"
-    },
-    {
       "titulo": "Unión La Calera venció a La U pero no hubo milagro: cuadro ’cementero’ descendió en cancha en Talca",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/06/union-la-calera-vencio-a-la-u-pero-no-hubo-milagro-cuadro-cementero-descendio-en-cancha-en-talca.shtml",
       "fecha_publicacion": "2026-12-06 20:03"
-    },
-    {
-      "titulo": "Cobresal superó con sufrimiento a Colo Colo y aseguró su permanencia en La Liga de Primera",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/06/cobresal-supero-con-sufrimiento-a-colo-colo-y-aseguro-su-permanencia-en-la-liga-de-primera.shtml",
-      "fecha_publicacion": "2026-12-06 20:02"
     }
   ]
 }
