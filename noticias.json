@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T03:00:30.325996+00:00",
+  "actualizado": "2026-12-08T03:30:26.893507+00:00",
   "noticias": [
     {
       "titulo": "Fernando Zampedri fue elegido el \"Jugador Crack 2026\" en la Gala del fútbol chileno",
@@ -12,6 +12,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/fernando-zampedri-fue-condecorado-como-el-jugador-crack-del-2026/2026-12-07/233213.html",
       "fecha_publicacion": "2026-12-07 233213"
+    },
+    {
+      "titulo": "Tras salvarse del descenso, Audax Italiano anunció la salida del DT Patricio Graff",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/07/1219367/patricio-graff-audax-italiano.html",
+      "fecha_publicacion": "2026-12-07 22:50"
     },
     {
       "titulo": "Milad enumera logros en ANFP y admite que \"en fútbol si no se gana es difícil valorar positivamente\"",
@@ -36,6 +42,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/audax-italiano/patricio-graff-dejo-de-ser-director-tecnico-de-audax-italiano/2026-12-07/213316.html",
       "fecha_publicacion": "2026-12-07 213316"
+    },
+    {
+      "titulo": "Duro portazo a Colo Colo: Conmebol rechazó la apelación del elenco albo por castigo para Copa Libertadores",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/07/1219364/colocolo-conmebol-castigo-copa-libertadores.html",
+      "fecha_publicacion": "2026-12-07 20:45"
     },
     {
       "titulo": "Matías Claro y el futuro de Garnero: evaluaciones, cuando termine el campeonato",
@@ -72,12 +84,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/mosa-se-sumo-a-las-criticas-contra-el-arbitro-diego-flores-me/2026-12-07/153614.html",
       "fecha_publicacion": "2026-12-07 153614"
-    },
-    {
-      "titulo": "El torneo en La Paz que bate un increíble récord y que jugará Nicolás Jarry desde este martes",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/07/1219302/nicolasjarry-challenger-lapaz-record.html",
-      "fecha_publicacion": "2026-12-07 15:27"
     },
     {
       "titulo": "Medio paraguayo: Garnero arregló su regreso a Libertad",
