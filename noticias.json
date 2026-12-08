@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-08T14:00:34.949341+00:00",
+  "actualizado": "2026-12-08T14:30:30.128799+00:00",
   "noticias": [
+    {
+      "titulo": "¿Qué dice el informe de Diego Flores sobre la roja a Javier Méndez?",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/que-dice-el-informe-de-diego-flores-sobre-la-roja-a-javier-mendez/2026-12-08/111751.html",
+      "fecha_publicacion": "2026-12-08 111751"
+    },
     {
       "titulo": "Aníbal Mosa arremete contra Conmebol por rechazo a apelación: \"Triste. No nos dieron la confianza\"",
       "fuente": "BioBioChile",
@@ -66,12 +72,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/07/pablo-milad-y-su-gestion-en-la-anfp-en-el-futbol-si-no-se-gana-es-dificil-valorar-positivamente.shtml",
       "fecha_publicacion": "2026-12-07 22:49"
-    },
-    {
-      "titulo": "Fernando Ortiz fue elegido como mejor técnico del año en la Gala Crack 2026",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/fernando-ortiz-fue-elegido-como-mejor-tecnico-del-ano-en-la-gala-crack/2026-12-07/224839.html",
-      "fecha_publicacion": "2026-12-07 224839"
     },
     {
       "titulo": "Tras terminar un punto sobre el descenso: Audax oficializa salida del DT Patricio Graff y su staff",
