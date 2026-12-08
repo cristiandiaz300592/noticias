@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-08T12:00:31.042208+00:00",
+  "actualizado": "2026-12-08T12:30:27.885950+00:00",
   "noticias": [
+    {
+      "titulo": "Vozinha ganó el premio a la mejor atajada del año",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/vozinha-gano-el-premio-a-la-mejor-atajada-del-ano/2026-12-08/092113.html",
+      "fecha_publicacion": "2026-12-08 092113"
+    },
+    {
+      "titulo": "Colo Colo arrasó y Zampedri hizo historia: estos son todos los premiados de la Gala del fútbol chileno",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/08/colo-colo-arraso-y-zampedri-hizo-historia-estos-son-todos-los-premiados-de-la-gala-del-futbol-chileno.shtml",
+      "fecha_publicacion": "2026-12-08 09:15"
+    },
+    {
+      "titulo": "Javier Correa se quedó con el premio al mejor gol del año en la Gala Crack",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/javier-correa-se-quedo-con-el-premio-al-mejor-gol-del-ano-en-la-gala/2026-12-08/090930.html",
+      "fecha_publicacion": "2026-12-08 090930"
+    },
     {
       "titulo": "Gala del fútbol chileno: jugadores de solo cuatro clubes integran el Once Ideal de la Liga de Primera",
       "fuente": "BioBioChile",
@@ -44,10 +62,10 @@
       "fecha_publicacion": "2026-12-07 21:38"
     },
     {
-      "titulo": "Patricio Graff dejó de ser director técnico de Audax Italiano",
+      "titulo": "Agustín Arce fue galardonado como el Mejor Jugador Joven de 2026",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/audax-italiano/patricio-graff-dejo-de-ser-director-tecnico-de-audax-italiano/2026-12-07/213316.html",
-      "fecha_publicacion": "2026-12-07 213316"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/agustin-arce-fue-galardonado-como-el-mejor-jugador-joven-de-2026/2026-12-07/212322.html",
+      "fecha_publicacion": "2026-12-07 212322"
     },
     {
       "titulo": "Duro portazo a Colo Colo: Conmebol rechazó la apelación del elenco albo por castigo para Copa Libertadores",
@@ -56,7 +74,7 @@
       "fecha_publicacion": "2026-12-07 20:45"
     },
     {
-      "titulo": "Matías Claro y el futuro de Garnero: evaluaciones, cuando termine el campeonato",
+      "titulo": "Matías Claro y el futuro de Garnero: Evaluaciones, cuando termine el campeonato",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/matias-claro-y-el-futuro-de-garnero-evaluaciones-cuando-termine-el/2026-12-07/200454.html",
       "fecha_publicacion": "2026-12-07 200454"
@@ -66,12 +84,6 @@
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/07/1219358/diego-flores-javier-mendez-colocolo.html",
       "fecha_publicacion": "2026-12-07 18:36"
-    },
-    {
-      "titulo": "¿La Liga de Primera 2027 ya tiene fecha de inicio?",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-liga-de-primera-2027-ya-tiene-fecha-de-inicio/2026-12-07/172709.html",
-      "fecha_publicacion": "2026-12-07 172709"
     },
     {
       "titulo": "Una irá por streaming: así se transmitirán las llaves de semifinales de la Copa Chile",
@@ -90,18 +102,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/mosa-se-sumo-a-las-criticas-contra-el-arbitro-diego-flores-me/2026-12-07/153614.html",
       "fecha_publicacion": "2026-12-07 153614"
-    },
-    {
-      "titulo": "Medio paraguayo: Garnero arregló su regreso a Libertad",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/medio-paraguayo-garnero-arreglo-su-regreso-a-libertad/2026-12-07/144950.html",
-      "fecha_publicacion": "2026-12-07 144950"
-    },
-    {
-      "titulo": "ANFP programa definición de Liguilla de Ascenso: así se jugarán finales entre San Luis y Antofagasta",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/07/liga-de-ascenso-programacion-final-liguilla-san-luis-antofagasta.shtml",
-      "fecha_publicacion": "2026-12-07 13:14"
     },
     {
       "titulo": "\"Fuiste a pasear a Brasil\": Javier Méndez acusó a Diego Flores de burlarse de Iván Román",
