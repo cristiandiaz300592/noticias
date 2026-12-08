@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-08T01:30:30.068950+00:00",
+  "actualizado": "2026-12-08T02:00:30.343993+00:00",
   "noticias": [
+    {
+      "titulo": "Milad enumera logros en ANFP y admite que \"en fútbol si no se gana es difícil valorar positivamente\"",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/07/pablo-milad-y-su-gestion-en-la-anfp-en-el-futbol-si-no-se-gana-es-dificil-valorar-positivamente.shtml",
+      "fecha_publicacion": "2026-12-07 22:49"
+    },
+    {
+      "titulo": "Fernando Ortiz fue elegido como mejor técnico del año en la Gala Crack 2026",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/fernando-ortiz-fue-elegido-como-mejor-tecnico-del-ano-en-la-gala-crack/2026-12-07/224839.html",
+      "fecha_publicacion": "2026-12-07 224839"
+    },
     {
       "titulo": "Tras terminar un punto sobre el descenso: Audax oficializa salida del DT Patricio Graff y su staff",
       "fuente": "BioBioChile",
@@ -20,22 +32,16 @@
       "fecha_publicacion": "2026-12-07 212322"
     },
     {
-      "titulo": "Vidal y su sueño con Colo Colo en la Libertadores: Ojalá levantar la segunda antes de retirarme",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/vidal-y-su-sueno-con-colo-colo-en-la-libertadores-ojala-levantar-la/2026-12-07/202839.html",
-      "fecha_publicacion": "2026-12-07 202839"
-    },
-    {
       "titulo": "Matías Claro y el futuro de Garnero: evaluaciones, cuando termine el campeonato",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/matias-claro-y-el-futuro-de-garnero-evaluaciones-cuando-termine-el/2026-12-07/200454.html",
       "fecha_publicacion": "2026-12-07 200454"
     },
     {
-      "titulo": "Eduardo Alamos: Vamos a tener buenos refuerzos para la temporada 2027",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/eduardo-alamos-vamos-a-tener-buenos-refuerzos-para-la-temporada-2027/2026-12-07/193902.html",
-      "fecha_publicacion": "2026-12-07 193902"
+      "titulo": "Dan a conocer el informe arbitral sobre la expulsión de Javier Méndez en el duelo de Colo Colo con Cobresal",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/07/1219358/diego-flores-javier-mendez-colocolo.html",
+      "fecha_publicacion": "2026-12-07 18:36"
     },
     {
       "titulo": "¿La Liga de Primera 2027 ya tiene fecha de inicio?",
