@@ -1,8 +1,20 @@
 {
-  "actualizado": "2026-12-09T15:30:29.444360+00:00",
+  "actualizado": "2026-12-09T16:00:38.687686+00:00",
   "noticias": [
     {
-      "titulo": "¿Dónde se jugará en definitiva la final de la Copa Chile?",
+      "titulo": "Los detalles del doble contrato de Limache con Montecinos y la denuncia que arrincona a club ante ANFP",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/09/los-detalles-del-doble-contrato-de-limache-con-montecinos-y-la-denuncia-que-urge-al-club-ante-anfp.shtml",
+      "fecha_publicacion": "2026-12-09 12:52"
+    },
+    {
+      "titulo": "Córdova visitó a Gabriel Suazo y le obsequió una camiseta de la Roja al DT de Sevilla",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/cordova-visito-a-gabriel-suazo-y-le-obsequio-una-camiseta-de-la-roja-al/2026-12-09/124016.html",
+      "fecha_publicacion": "2026-12-09 124016"
+    },
+    {
+      "titulo": "Oficial: La final de la Copa Chile 2026 ya tiene estadio, día y hora",
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/09/1219446/final-copachile-estadio-fecha-colocolou.html",
       "fecha_publicacion": "2026-12-09 12:23"
@@ -38,12 +50,6 @@
       "fecha_publicacion": "2026-12-09 09:21"
     },
     {
-      "titulo": "Arturo Vidal y Vozinha causaron furor en masivo concierto urbano en Santiago",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/arturo-vidal-y-vozinha-causaron-furor-en-masivo-concierto-urbano-en/2026-12-09/091923.html",
-      "fecha_publicacion": "2026-12-09 091923"
-    },
-    {
       "titulo": "Anticipan los cambios que tendrá Copa de la Liga en 2027: torneo tendrá más partidos",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/09/copa-de-la-liga-anticipan-cambios-para-edicion-2027.shtml",
@@ -54,6 +60,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/ortiz-y-polemica-con-diego-flores-no-tiene-que-volver-a-suceder/2026-12-08/134454.html",
       "fecha_publicacion": "2026-12-08 134454"
+    },
+    {
+      "titulo": "El Teniente de Rancagua asoma como sede de la final de Copa Chile",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/el-teniente-de-rancagua-asoma-como-sede-de-la-final-de-copa-chile/2026-12-08/132639.html",
+      "fecha_publicacion": "2026-12-08 132639"
     },
     {
       "titulo": "Quinteros admitió que le interesa la posibilidad de asumir en la Roja",
