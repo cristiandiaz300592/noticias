@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-09T13:00:50.239852+00:00",
+  "actualizado": "2026-12-09T13:30:28.090866+00:00",
   "noticias": [
+    {
+      "titulo": "Nuevo revés para final de Copa Chile: alcalde de Rancagua se niega a recibir un eventual Superclásico",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/09/nuevo-reves-para-final-de-copa-chile-alcalde-de-rancagua-se-niega-a-recibir-un-eventual-superclasico.shtml",
+      "fecha_publicacion": "2026-12-09 10:27"
+    },
     {
       "titulo": "\"Quiero dirigir una selección\": Gustavo Quinteros se ofreció para La Roja en su regreso a Chile",
       "fuente": "BioBioChile",
@@ -20,6 +26,12 @@
       "fecha_publicacion": "2026-12-09 091923"
     },
     {
+      "titulo": "¿Dónde se jugará en definitiva la final de la Copa Chile?",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/09/1219446/final-copachile-estadio-fecha-colocolou.html",
+      "fecha_publicacion": "2026-12-09 09:11"
+    },
+    {
       "titulo": "Anticipan los cambios que tendrá Copa de la Liga en 2027: torneo tendrá más partidos",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/09/copa-de-la-liga-anticipan-cambios-para-edicion-2027.shtml",
@@ -30,6 +42,18 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/ortiz-y-polemica-con-diego-flores-no-tiene-que-volver-a-suceder/2026-12-08/134454.html",
       "fecha_publicacion": "2026-12-08 134454"
+    },
+    {
+      "titulo": "El Teniente de Rancagua asoma como sede de la final de Copa Chile",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/el-teniente-de-rancagua-asoma-como-sede-de-la-final-de-copa-chile/2026-12-08/132639.html",
+      "fecha_publicacion": "2026-12-08 132639"
+    },
+    {
+      "titulo": "¿Qué dice el informe de Diego Flores sobre la roja a Javier Méndez?",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/que-dice-el-informe-de-diego-flores-sobre-la-roja-a-javier-mendez/2026-12-08/111751.html",
+      "fecha_publicacion": "2026-12-08 111751"
     },
     {
       "titulo": "Quinteros admitió que le interesa la posibilidad de asumir en la Roja",
