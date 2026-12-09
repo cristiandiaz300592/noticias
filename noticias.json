@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T20:00:30.104996+00:00",
+  "actualizado": "2026-12-09T20:30:29.438602+00:00",
   "noticias": [
     {
       "titulo": "Matías Claro y el Chile 4: \"Por justicia deportiva, ni siquiera se debiera jugar este partido\"",
@@ -26,6 +26,12 @@
       "fecha_publicacion": "2026-12-09 15:00"
     },
     {
+      "titulo": "Reinhart pidió mesura antes de la revancha de la U ante Coquimbo: \"No pensamos en un hipotético\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/reinhart-pidio-mesura-antes-de-la-revancha-de-la-u-ante-coquimbo-no/2026-12-09/141825.html",
+      "fecha_publicacion": "2026-12-09 141825"
+    },
+    {
       "titulo": "Marchant llamó a no confiarse: \"Tenemos que empezar el partido como si estuviéramos 0-0\"",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/marchant-llamo-a-no-confiarse-tenemos-que-empezar-el-partido-como-si/2026-12-09/140230.html",
@@ -36,12 +42,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/09/pese-a-negativa-de-alcalde-milad-ratifica-a-rancagua-como-sede-de-final-de-copa-chile.shtml",
       "fecha_publicacion": "2026-12-09 13:33"
-    },
-    {
-      "titulo": "Zampedri: \"Gary Medel tiene que cerrar su etapa dentro de una cancha y ojalá en la UC\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/zampedri-gary-medel-tiene-que-cerrar-su-etapa-dentro-de-una-cancha-y/2026-12-09/131725.html",
-      "fecha_publicacion": "2026-12-09 131725"
     },
     {
       "titulo": "Los detalles del doble contrato de Limache con Montecinos y la denuncia que arrincona a club ante ANFP",
@@ -62,12 +62,6 @@
       "fecha_publicacion": "2026-12-09 12:23"
     },
     {
-      "titulo": "Rancagua fue confirmada como sede de la final de la Copa Chile",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/rancagua-fue-confirmada-como-sede-de-la-final-de-la-copa-chile/2026-12-09/121808.html",
-      "fecha_publicacion": "2026-12-09 121808"
-    },
-    {
       "titulo": "Preocupación en el fútbol chileno: Luis \"Fifo\" Eyzaguirre se encuentra internado en estado grave",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/preocupacion-en-el-futbol-chileno-luis-fifo-eyzaguirre-se-encuentra/2026-12-09/112715.html",
@@ -78,18 +72,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/09/nuevo-reves-para-final-de-copa-chile-alcalde-de-rancagua-se-niega-a-recibir-un-eventual-superclasico.shtml",
       "fecha_publicacion": "2026-12-09 10:27"
-    },
-    {
-      "titulo": "\"Quiero dirigir una selección\": Gustavo Quinteros se ofreció para La Roja en su regreso a Chile",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/la-roja/2026/12/09/gustavo-quinteros-se-candidatea-para-la-roja.shtml",
-      "fecha_publicacion": "2026-12-09 09:28"
-    },
-    {
-      "titulo": "Destapan detalles de conflicto entre Huerta y arquero en Cobresal: \"Dramas con polola y estar en cana\"",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/09/destapan-detalles-de-conflicto-entre-huerta-y-arquero-en-cobresal-dramas-con-polola-y-estar-en-cana.shtml",
-      "fecha_publicacion": "2026-12-09 09:21"
     },
     {
       "titulo": "Arturo Vidal y Vozinha causaron furor en masivo concierto urbano en Santiago",
