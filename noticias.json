@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T01:30:28.017785+00:00",
+  "actualizado": "2026-12-10T02:00:32.293166+00:00",
   "noticias": [
     {
       "titulo": "San Luis venció de visita a Antofagasta con un gol en los últimos minutos y sacó ventaja en la final de la liguilla de la Primera B",
@@ -20,10 +20,16 @@
       "fecha_publicacion": "2026-12-09 21:19"
     },
     {
-      "titulo": "Haaland, Vozinha y el Mundial marcaron las búsquedas de los chilenos en Google en 2026",
+      "titulo": "La U espera dar ante Coquimbo Unido el último paso hacia la final de la Copa Chile",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/haaland-vozinha-y-el-mundial-marcaron-las-busquedas-de-los-chilenos-en/2026-12-09/195804.html",
-      "fecha_publicacion": "2026-12-09 195804"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/la-u-espera-dar-ante-coquimbo-unido-el-ultimo-paso-hacia-la-final-de-la/2026-12-09/205103.html",
+      "fecha_publicacion": "2026-12-09 205103"
+    },
+    {
+      "titulo": "Colo Colo defenderá su ventaja y buscará sellar ante O'Higgins el pasaje a la final de Copa Chile",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/colo-colo-defendera-su-ventaja-y-buscara-sellar-ante-o-higgins-el-pasaje/2026-12-09/202730.html",
+      "fecha_publicacion": "2026-12-09 202730"
     },
     {
       "titulo": "Medio italiano aseguró que Vozinha renovó automáticamente su contrato con Colo Colo",
@@ -68,12 +74,6 @@
       "fecha_publicacion": "2026-12-09 141825"
     },
     {
-      "titulo": "Marchant llamó a no confiarse: \"Tenemos que empezar el partido como si estuviéramos 0-0\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/marchant-llamo-a-no-confiarse-tenemos-que-empezar-el-partido-como-si/2026-12-09/140230.html",
-      "fecha_publicacion": "2026-12-09 140230"
-    },
-    {
       "titulo": "Pese a negativa de alcalde: Milad ratifica a Rancagua como sede de final de Copa Chile",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/09/pese-a-negativa-de-alcalde-milad-ratifica-a-rancagua-como-sede-de-final-de-copa-chile.shtml",
@@ -92,16 +92,16 @@
       "fecha_publicacion": "2026-12-09 12:52"
     },
     {
+      "titulo": "Córdova visitó a Gabriel Suazo y le obsequió una camiseta de la Roja al DT de Sevilla",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/cordova-visito-a-gabriel-suazo-y-le-obsequio-una-camiseta-de-la-roja-al/2026-12-09/124016.html",
+      "fecha_publicacion": "2026-12-09 124016"
+    },
+    {
       "titulo": "Rancagua fue confirmada como sede de la final de la Copa Chile",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/rancagua-fue-confirmada-como-sede-de-la-final-de-la-copa-chile/2026-12-09/121808.html",
       "fecha_publicacion": "2026-12-09 121808"
-    },
-    {
-      "titulo": "Preocupación en el fútbol chileno: Luis \"Fifo\" Eyzaguirre se encuentra internado en estado grave",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/preocupacion-en-el-futbol-chileno-luis-fifo-eyzaguirre-se-encuentra/2026-12-09/112715.html",
-      "fecha_publicacion": "2026-12-09 112715"
     },
     {
       "titulo": "Arturo Vidal y Vozinha causaron furor en masivo concierto urbano en Santiago",
