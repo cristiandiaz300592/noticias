@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-10T13:30:30.337890+00:00",
+  "actualizado": "2026-12-10T14:00:35.511138+00:00",
   "noticias": [
+    {
+      "titulo": "Palestino confirmó la salida de Ronnie Fernández de cara a la temporada 2027",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/palestino/palestino-confirmo-la-salida-de-ronnie-fernandez-de-cara-a-la-temporada/2026-12-10/103311.html",
+      "fecha_publicacion": "2026-12-10 103311"
+    },
     {
       "titulo": "Los argumentos de la Universidad Católica para pedir el Chile 4 sin jugar una definición y qué dice el reglamento",
       "fuente": "Emol",
@@ -44,18 +50,6 @@
       "fecha_publicacion": "2026-12-09 202730"
     },
     {
-      "titulo": "Haaland, Vozinha y el Mundial marcaron las búsquedas de los chilenos en Google en 2026",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/haaland-vozinha-y-el-mundial-marcaron-las-busquedas-de-los-chilenos-en/2026-12-09/195804.html",
-      "fecha_publicacion": "2026-12-09 195804"
-    },
-    {
-      "titulo": "Medio italiano aseguró que Vozinha renovó automáticamente su contrato con Colo Colo",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/medio-italiano-aseguro-que-vozinha-renovo-automaticamente-su-contrato/2026-12-09/184535.html",
-      "fecha_publicacion": "2026-12-09 184535"
-    },
-    {
       "titulo": "’Kike’ Acuña lapida desahogo de Waterman: \"Si no estás acostumbrado, dedícate a otra cosa\"",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/09/kike-acuna-lapida-desahogo-de-waterman-si-no-estas-acostumbrado-dedicate-a-otra-cosa.shtml",
@@ -68,16 +62,16 @@
       "fecha_publicacion": "2026-12-09 161629"
     },
     {
-      "titulo": "FIFA pone bajo la lupa traspaso en Cobresal y complica a ’mineros’: UdeC y La Calera en alerta",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/09/fifa-pone-bajo-la-lupa-traspaso-en-cobresal-y-complica-a-mineros-udec-y-la-calera-en-alerta.shtml",
-      "fecha_publicacion": "2026-12-09 16:16"
-    },
-    {
       "titulo": "Reinhart pidió mesura antes de la revancha de la U ante Coquimbo: \"No pensamos en un hipotético\"",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/reinhart-pidio-mesura-antes-de-la-revancha-de-la-u-ante-coquimbo-no/2026-12-09/141825.html",
       "fecha_publicacion": "2026-12-09 141825"
+    },
+    {
+      "titulo": "Marchant llamó a no confiarse: \"Tenemos que empezar el partido como si estuviéramos 0-0\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/marchant-llamo-a-no-confiarse-tenemos-que-empezar-el-partido-como-si/2026-12-09/140230.html",
+      "fecha_publicacion": "2026-12-09 140230"
     },
     {
       "titulo": "Córdova visitó a Gabriel Suazo y le obsequió una camiseta de la Roja al DT de Sevilla",
@@ -96,6 +90,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/preocupacion-en-el-futbol-chileno-luis-fifo-eyzaguirre-se-encuentra/2026-12-09/112715.html",
       "fecha_publicacion": "2026-12-09 112715"
+    },
+    {
+      "titulo": "El campeón Colo Colo también dominó en los minutos Sub 21: Conoce el ranking de los que más jugaron en la liga",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/09/1219465/tabla-sub21-futbol-chileno-jugadores.html",
+      "fecha_publicacion": "2026-12-09 10:44"
     },
     {
       "titulo": "Arturo Vidal y Vozinha causaron furor en masivo concierto urbano en Santiago",
