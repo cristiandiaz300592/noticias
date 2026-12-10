@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-10T20:00:31.319137+00:00",
+  "actualizado": "2026-12-10T20:30:31.017260+00:00",
   "noticias": [
+    {
+      "titulo": "Cobreloa responde por el posible fichaje de Charles Aránguiz en medio de las dudas en la U",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/10/1219631/charles-aranguiz-u-cobreloa.html",
+      "fecha_publicacion": "2026-12-10 16:43"
+    },
     {
       "titulo": "Hija de Carlos Caszely actualizó estado de su padre: ídolo del fútbol chileno sufrió descompensación",
       "fuente": "BioBioChile",
@@ -38,12 +44,6 @@
       "fecha_publicacion": "2026-12-10 11:22"
     },
     {
-      "titulo": "¿Víctor Dávila es opción nuevamente en Colo Colo?",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/victor-davila-es-opcion-nuevamente-en-colo-colo/2026-12-10/112018.html",
-      "fecha_publicacion": "2026-12-10 112018"
-    },
-    {
       "titulo": "Palestino confirmó la salida de Ronnie Fernández de cara a la temporada 2027",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/palestino/palestino-confirmo-la-salida-de-ronnie-fernandez-de-cara-a-la-temporada/2026-12-10/103311.html",
@@ -66,18 +66,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/cordova-visito-a-gabriel-suazo-y-le-obsequio-una-camiseta-de-la-roja-al/2026-12-09/124016.html",
       "fecha_publicacion": "2026-12-09 124016"
-    },
-    {
-      "titulo": "El campeón Colo Colo también dominó en los minutos Sub 21: Conoce el ranking de los que más jugaron en la liga",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/09/1219465/tabla-sub21-futbol-chileno-jugadores.html",
-      "fecha_publicacion": "2026-12-09 10:44"
-    },
-    {
-      "titulo": "Arturo Vidal y Vozinha causaron furor en masivo concierto urbano en Santiago",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/arturo-vidal-y-vozinha-causaron-furor-en-masivo-concierto-urbano-en/2026-12-09/091923.html",
-      "fecha_publicacion": "2026-12-09 091923"
     }
   ]
 }
