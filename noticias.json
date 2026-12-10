@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-10T17:00:33.561843+00:00",
+  "actualizado": "2026-12-10T17:30:29.358928+00:00",
   "noticias": [
+    {
+      "titulo": "U de Chile vs Coquimbo Unido por semis de Copa Chile: a qué hora juegan y dónde verlo en vivo",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/servicios/toma-nota/2026/12/10/u-de-chile-vs-coquimbo-unido-por-semis-de-copa-chile-a-que-hora-juegan-y-donde-verlo-en-vivo.shtml",
+      "fecha_publicacion": "2026-12-10 14:01"
+    },
     {
       "titulo": "Los resultados de las revanchas en semifinales de la Copa Chile 2026",
       "fuente": "Cooperativa",
@@ -72,12 +78,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/haaland-vozinha-y-el-mundial-marcaron-las-busquedas-de-los-chilenos-en/2026-12-09/195804.html",
       "fecha_publicacion": "2026-12-09 195804"
-    },
-    {
-      "titulo": "Matías Claro y el Chile 4: \"Por justicia deportiva, ni siquiera se debiera jugar este partido\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/matias-claro-y-el-chile-4-por-justicia-deportiva-ni-siquiera-se/2026-12-09/161629.html",
-      "fecha_publicacion": "2026-12-09 161629"
     },
     {
       "titulo": "Córdova visitó a Gabriel Suazo y le obsequió una camiseta de la Roja al DT de Sevilla",
