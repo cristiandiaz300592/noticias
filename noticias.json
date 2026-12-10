@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-10T01:00:34.452372+00:00",
+  "actualizado": "2026-12-10T01:30:28.017785+00:00",
   "noticias": [
+    {
+      "titulo": "San Luis venció de visita a Antofagasta con un gol en los últimos minutos y sacó ventaja en la final de la liguilla de la Primera B",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/09/1219539/san-luis-antofagasta-liguilla-primerab.html",
+      "fecha_publicacion": "2026-12-09 22:22"
+    },
+    {
+      "titulo": "’Canarios’ pegaron en el norte: San Luis ganó a Antofagasta por Liguilla y quedó a un paso de ascender",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/09/liguilla-de-ascenso-antogasta-san-luis-duelo-ida.shtml",
+      "fecha_publicacion": "2026-12-09 22:01"
+    },
+    {
+      "titulo": "\"Las molestias han ido aumentando...\": Nicolás Jarry habla de la lesión que le puso fin a su temporada",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/09/1219538/nicolas-jarry-lesion-codo-tenis.html",
+      "fecha_publicacion": "2026-12-09 21:19"
+    },
     {
       "titulo": "Haaland, Vozinha y el Mundial marcaron las búsquedas de los chilenos en Google en 2026",
       "fuente": "Cooperativa",
@@ -72,12 +90,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/09/los-detalles-del-doble-contrato-de-limache-con-montecinos-y-la-denuncia-que-urge-al-club-ante-anfp.shtml",
       "fecha_publicacion": "2026-12-09 12:52"
-    },
-    {
-      "titulo": "Oficial: La final de la Copa Chile 2026 ya tiene estadio, día y hora",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/09/1219446/final-copachile-estadio-fecha-colocolou.html",
-      "fecha_publicacion": "2026-12-09 12:23"
     },
     {
       "titulo": "Rancagua fue confirmada como sede de la final de la Copa Chile",
