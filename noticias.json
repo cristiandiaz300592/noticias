@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-11T14:00:29.779744+00:00",
+  "actualizado": "2026-12-11T14:30:30.359305+00:00",
   "noticias": [
+    {
+      "titulo": "Informe arbitral detalló la expulsión de Igor Lichnovsky",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/informe-arbitral-detallo-la-expulsion-de-igor-lichnovsky/2026-12-11/112014.html",
+      "fecha_publicacion": "2026-12-11 112014"
+    },
     {
       "titulo": "Pellegrini: No es el técnico de Chile el que me tiene que convencer",
       "fuente": "Cooperativa",
@@ -32,18 +38,6 @@
       "fecha_publicacion": "2026-12-10 222459"
     },
     {
-      "titulo": "Charles Aránguiz se sincera y responde claro sobre la posibilidad de fichar por Cobreloa",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/10/1219658/charles-aranguiz-cobreloa-udechile.html",
-      "fecha_publicacion": "2026-12-10 21:26"
-    },
-    {
-      "titulo": "La U le pasó por encima a Coquimbo y se citó con Colo Colo en la final de la Copa Chile",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/la-u-le-paso-por-encima-a-coquimbo-y-se-cito-con-colo-colo-en-la-final/2026-12-10/200006.html",
-      "fecha_publicacion": "2026-12-10 200006"
-    },
-    {
       "titulo": "Final de Superclásico por Copa Chile es una realidad: Colo Colo y La U golean y definirán campeón",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/10/final-de-superclasico-por-copa-chile-es-una-realidad-colo-colo-y-la-u-golean-y-definiran-campeon.shtml",
@@ -66,12 +60,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/asi-se-definieron-los-cupos-internacionales-del-futbol-chileno-para-la/2026-12-10/191853.html",
       "fecha_publicacion": "2026-12-10 191853"
-    },
-    {
-      "titulo": "Ñublense se quedó con el cupo \"Chile 3\" para la Copa Sudamericana 2027",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/nublense/nublense-se-quedo-con-el-cupo-chile-3-para-la-copa-sudamericana-2027/2026-12-10/191127.html",
-      "fecha_publicacion": "2026-12-10 191127"
     },
     {
       "titulo": "Haaland, Vozinha y el Mundial marcaron las búsquedas de los chilenos en Google en 2026",
