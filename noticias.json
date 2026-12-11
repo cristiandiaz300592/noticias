@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-11T20:00:30.933354+00:00",
+  "actualizado": "2026-12-11T20:30:35.699083+00:00",
   "noticias": [
+    {
+      "titulo": "Palestino oficializó a Francisco Meneghini como su nuevo DT para 2027",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/palestino/palestino-oficializo-a-francisco-meneghini-como-su-nuevo-dt-para-2027/2026-12-11/162729.html",
+      "fecha_publicacion": "2026-12-11 162729"
+    },
     {
       "titulo": "En la UC hay indignación por falta de programación para el duelo con Everton por el \"Chile 4\"",
       "fuente": "Cooperativa",
@@ -62,28 +68,10 @@
       "fecha_publicacion": "2026-12-11 085638"
     },
     {
-      "titulo": "La Calera exige desafiliación de Cobresal y Limache \"por incumplir las normas\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/union-la-calera/la-calera-exige-desafiliacion-de-cobresal-y-limache-por-incumplir-las/2026-12-11/085104.html",
-      "fecha_publicacion": "2026-12-11 085104"
-    },
-    {
       "titulo": "Desde el ’cachacascán’ a Vaquer: lanzan libro de lucha libre que repasa el impacto de WWE en Chile",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/mas-deportes/2026/12/10/desde-el-cachacascan-a-vaquer-lanzan-libro-de-lucha-libre-que-repasa-el-impacto-de-wwe-en-chile.shtml",
       "fecha_publicacion": "2026-12-10 23:38"
-    },
-    {
-      "titulo": "Superclásico por el título: ¿Cuándo y dónde ver la final entre Colo Colo y la U en la Copa Chile?",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/superclasico-por-el-titulo-cuando-y-donde-ver-la-final-entre-colo-colo/2026-12-10/222459.html",
-      "fecha_publicacion": "2026-12-10 222459"
-    },
-    {
-      "titulo": "Final de Superclásico por Copa Chile es una realidad: Colo Colo y La U golean y definirán campeón",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/10/final-de-superclasico-por-copa-chile-es-una-realidad-colo-colo-y-la-u-golean-y-definiran-campeon.shtml",
-      "fecha_publicacion": "2026-12-10 19:57"
     },
     {
       "titulo": "Así se definieron los cupos internacionales del fútbol chileno para la temporada 2027",
