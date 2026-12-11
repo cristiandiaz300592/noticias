@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T19:30:38.525937+00:00",
+  "actualizado": "2026-12-11T20:00:30.933354+00:00",
   "noticias": [
     {
       "titulo": "En la UC hay indignación por falta de programación para el duelo con Everton por el \"Chile 4\"",
@@ -56,6 +56,12 @@
       "fecha_publicacion": "2026-12-11 112014"
     },
     {
+      "titulo": "Pellegrini: No es el técnico de Chile el que me tiene que convencer",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/pellegrini-no-es-el-tecnico-de-chile-el-que-me-tiene-que-convencer/2026-12-11/085638.html",
+      "fecha_publicacion": "2026-12-11 085638"
+    },
+    {
       "titulo": "La Calera exige desafiliación de Cobresal y Limache \"por incumplir las normas\"",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/union-la-calera/la-calera-exige-desafiliacion-de-cobresal-y-limache-por-incumplir-las/2026-12-11/085104.html",
@@ -80,22 +86,10 @@
       "fecha_publicacion": "2026-12-10 19:57"
     },
     {
-      "titulo": "\"Chile viene a por Pellegrini\": diario Marca detalla el plan en marcha de La Roja para seducir al DT",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/la-roja/2026/12/10/chile-viene-a-por-pellegrini-diario-marca-detalla-el-plan-en-marcha-de-la-roja-para-seducir-al-dt.shtml",
-      "fecha_publicacion": "2026-12-10 19:56"
-    },
-    {
       "titulo": "Así se definieron los cupos internacionales del fútbol chileno para la temporada 2027",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/asi-se-definieron-los-cupos-internacionales-del-futbol-chileno-para-la/2026-12-10/191853.html",
       "fecha_publicacion": "2026-12-10 191853"
-    },
-    {
-      "titulo": "Haaland, Vozinha y el Mundial marcaron las búsquedas de los chilenos en Google en 2026",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/haaland-vozinha-y-el-mundial-marcaron-las-busquedas-de-los-chilenos-en/2026-12-09/195804.html",
-      "fecha_publicacion": "2026-12-09 195804"
     }
   ]
 }
