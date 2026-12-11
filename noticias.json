@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-11T12:00:34.569315+00:00",
+  "actualizado": "2026-12-11T12:30:31.159455+00:00",
   "noticias": [
+    {
+      "titulo": "Pellegrini: No es el técnico de Chile el que me tiene que convencer",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/pellegrini-no-es-el-tecnico-de-chile-el-que-me-tiene-que-convencer/2026-12-11/085638.html",
+      "fecha_publicacion": "2026-12-11 085638"
+    },
     {
       "titulo": "La Calera exige desafiliación de Cobresal y Limache \"por incumplir las normas\"",
       "fuente": "Cooperativa",
@@ -50,6 +56,12 @@
       "fecha_publicacion": "2026-12-10 205055"
     },
     {
+      "titulo": "La U le pasó por encima a Coquimbo y se citó con Colo Colo en la final de la Copa Chile",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/la-u-le-paso-por-encima-a-coquimbo-y-se-cito-con-colo-colo-en-la-final/2026-12-10/200006.html",
+      "fecha_publicacion": "2026-12-10 200006"
+    },
+    {
       "titulo": "Final de Superclásico por Copa Chile es una realidad: Colo Colo y La U golean y definirán campeón",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/10/final-de-superclasico-por-copa-chile-es-una-realidad-colo-colo-y-la-u-golean-y-definiran-campeon.shtml",
@@ -68,12 +80,6 @@
       "fecha_publicacion": "2026-12-10 195539"
     },
     {
-      "titulo": "Colo Colo volvió a tumbar a O'Higgins y jugará un superclásico ante la U por la Copa Chile",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/colo-colo-volvio-a-tumbar-a-o-higgins-y-jugara-un-superclasico-ante-la-u/2026-12-10/195245.html",
-      "fecha_publicacion": "2026-12-10 195245"
-    },
-    {
       "titulo": "Así se definieron los cupos internacionales del fútbol chileno para la temporada 2027",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/asi-se-definieron-los-cupos-internacionales-del-futbol-chileno-para-la/2026-12-10/191853.html",
@@ -90,12 +96,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/10/hija-de-carlos-caszely-actualizo-estado-de-su-padre-idolo-del-futbol-chileno-sufrio-descompensacion.shtml",
       "fecha_publicacion": "2026-12-10 16:24"
-    },
-    {
-      "titulo": "Bruno Barticciotto volvió a aparecer en la órbita de Colo Colo",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/bruno-barticciotto-volvio-a-aparecer-en-la-orbita-de-colo-colo/2026-12-10/145926.html",
-      "fecha_publicacion": "2026-12-10 145926"
     },
     {
       "titulo": "Haaland, Vozinha y el Mundial marcaron las búsquedas de los chilenos en Google en 2026",
