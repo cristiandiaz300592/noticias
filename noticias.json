@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-11T15:00:35.283910+00:00",
+  "actualizado": "2026-12-11T15:30:33.081963+00:00",
   "noticias": [
+    {
+      "titulo": "\"Tomatín\" Rojas acusó agresión del jefe de seguridad de la U en el partido con La Calera",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/tomatin-rojas-acuso-agresion-del-jefe-de-seguridad-de-la-u-en-el/2026-12-11/122131.html",
+      "fecha_publicacion": "2026-12-11 122131"
+    },
+    {
+      "titulo": "Gedeón Díaz, la figura de 18 años que se consolida en Colo Colo y la importante decisión que debe tomar",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/11/1219689/gedeondiaz-colocolo-decision.html",
+      "fecha_publicacion": "2026-12-11 12:00"
+    },
     {
       "titulo": "Informe arbitral detalló la expulsión de Igor Lichnovsky",
       "fuente": "Cooperativa",
@@ -20,22 +32,10 @@
       "fecha_publicacion": "2026-12-11 085104"
     },
     {
-      "titulo": "Del mensaje de Vozinha al enojo de Herrera con Lichnovsky: Las frases que dejó el paso de Colo Colo y la U a la final de la Copa Chile",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/11/1219668/colocolo-udechile-copa-chile.html",
-      "fecha_publicacion": "2026-12-11 06:30"
-    },
-    {
       "titulo": "Desde el ’cachacascán’ a Vaquer: lanzan libro de lucha libre que repasa el impacto de WWE en Chile",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/mas-deportes/2026/12/10/desde-el-cachacascan-a-vaquer-lanzan-libro-de-lucha-libre-que-repasa-el-impacto-de-wwe-en-chile.shtml",
       "fecha_publicacion": "2026-12-10 23:38"
-    },
-    {
-      "titulo": "Superclásico por el título: ¿Cuándo y dónde ver la final entre Colo Colo y la U en la Copa Chile?",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/superclasico-por-el-titulo-cuando-y-donde-ver-la-final-entre-colo-colo/2026-12-10/222459.html",
-      "fecha_publicacion": "2026-12-10 222459"
     },
     {
       "titulo": "Final de Superclásico por Copa Chile es una realidad: Colo Colo y La U golean y definirán campeón",
@@ -48,12 +48,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/la-roja/2026/12/10/chile-viene-a-por-pellegrini-diario-marca-detalla-el-plan-en-marcha-de-la-roja-para-seducir-al-dt.shtml",
       "fecha_publicacion": "2026-12-10 19:56"
-    },
-    {
-      "titulo": "¡Insólito! Lichnovsky fue expulsado por taparse la boca y se perderá la final ante Colo Colo",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/insolito-lichnovsky-fue-expulsado-por-taparse-la-boca-y-se-perdera-la/2026-12-10/195539.html",
-      "fecha_publicacion": "2026-12-10 195539"
     },
     {
       "titulo": "Así se definieron los cupos internacionales del fútbol chileno para la temporada 2027",
