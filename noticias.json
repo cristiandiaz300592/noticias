@@ -1,11 +1,23 @@
 {
-  "actualizado": "2026-12-11T21:30:32.242979+00:00",
+  "actualizado": "2026-12-11T22:00:31.540675+00:00",
   "noticias": [
+    {
+      "titulo": "Paqui Meneghini es presentado como DT de Palestino y va por ’revancha’ tras amargo paso por La U",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/11/paqui-meneghini-es-presentado-como-dt-de-palestino-y-va-por-revancha-tras-amargo-paso-por-la-u.shtml",
+      "fecha_publicacion": "2026-12-11 18:52"
+    },
     {
       "titulo": "La Universidad de Chile se empieza a mover en el mercado: El \"9\" que estaría listo, el jugador de Boca que interesa y más",
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/11/1219730/universidad-de-chile-mercado.html",
       "fecha_publicacion": "2026-12-11 18:00"
+    },
+    {
+      "titulo": "¿Lautaro Pastrán despertó el interés de Universidad Católica?",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/lautaro-pastran-desperto-el-interes-de-universidad-catolica/2026-12-11/173920.html",
+      "fecha_publicacion": "2026-12-11 173920"
     },
     {
       "titulo": "Palestino oficializó a Francisco Meneghini como su nuevo DT para 2027",
@@ -50,12 +62,6 @@
       "fecha_publicacion": "2026-12-11 14:04"
     },
     {
-      "titulo": "\"Tomatín\" Rojas acusó agresión del jefe de seguridad de la U en el partido con La Calera",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/tomatin-rojas-acuso-agresion-del-jefe-de-seguridad-de-la-u-en-el/2026-12-11/122131.html",
-      "fecha_publicacion": "2026-12-11 122131"
-    },
-    {
       "titulo": "Gedeón Díaz, la figura de 18 años que se consolida en Colo Colo y la importante decisión que debe tomar",
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/11/1219689/gedeondiaz-colocolo-decision.html",
@@ -72,6 +78,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/pellegrini-no-es-el-tecnico-de-chile-el-que-me-tiene-que-convencer/2026-12-11/085638.html",
       "fecha_publicacion": "2026-12-11 085638"
+    },
+    {
+      "titulo": "La Calera exige desafiliación de Cobresal y Limache \"por incumplir las normas\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/union-la-calera/la-calera-exige-desafiliacion-de-cobresal-y-limache-por-incumplir-las/2026-12-11/085104.html",
+      "fecha_publicacion": "2026-12-11 085104"
     },
     {
       "titulo": "Desde el ’cachacascán’ a Vaquer: lanzan libro de lucha libre que repasa el impacto de WWE en Chile",
