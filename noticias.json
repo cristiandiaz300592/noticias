@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-11T11:30:29.057016+00:00",
+  "actualizado": "2026-12-11T12:00:34.569315+00:00",
   "noticias": [
+    {
+      "titulo": "La Calera exige desafiliación de Cobresal y Limache \"por incumplir las normas\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/union-la-calera/la-calera-exige-desafiliacion-de-cobresal-y-limache-por-incumplir-las/2026-12-11/085104.html",
+      "fecha_publicacion": "2026-12-11 085104"
+    },
     {
       "titulo": "Del mensaje de Vozinha al enojo de Herrera con Lichnovsky: Las frases que dejó el paso de Colo Colo y la U a la final de la Copa Chile",
       "fuente": "Emol",
@@ -14,9 +20,9 @@
       "fecha_publicacion": "2026-12-10 23:38"
     },
     {
-      "titulo": "Herrera y la expulsión de Lichnovsky: Echas abajo todo el sistema defensivo por una pelotudez",
+      "titulo": "Herrera y expulsión de Lichnovsky: echas abajo toda la defensa por una pelotudez",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/herrera-y-la-expulsion-de-lichnovsky-echas-abajo-todo-el-sistema/2026-12-10/225253.html",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/herrera-y-expulsion-de-lichnovsky-echas-abajo-toda-la-defensa-por-una/2026-12-10/225253.html",
       "fecha_publicacion": "2026-12-10 225253"
     },
     {
@@ -24,12 +30,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/superclasico-por-el-titulo-cuando-y-donde-ver-la-final-entre-colo-colo/2026-12-10/222459.html",
       "fecha_publicacion": "2026-12-10 222459"
-    },
-    {
-      "titulo": "Ortiz: Más allá de la contextura de una final, los clásicos se ganan",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/ortiz-mas-alla-de-la-contextura-de-una-final-los-clasicos-se-ganan/2026-12-10/214434.html",
-      "fecha_publicacion": "2026-12-10 214434"
     },
     {
       "titulo": "Charles Aránguiz se sincera y responde claro sobre la posibilidad de fichar por Cobreloa",
@@ -50,12 +50,6 @@
       "fecha_publicacion": "2026-12-10 205055"
     },
     {
-      "titulo": "La U le pasó por encima a Coquimbo y se citó con Colo Colo en la final de la Copa Chile",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/la-u-le-paso-por-encima-a-coquimbo-y-se-cito-con-colo-colo-en-la-final/2026-12-10/200006.html",
-      "fecha_publicacion": "2026-12-10 200006"
-    },
-    {
       "titulo": "Final de Superclásico por Copa Chile es una realidad: Colo Colo y La U golean y definirán campeón",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/10/final-de-superclasico-por-copa-chile-es-una-realidad-colo-colo-y-la-u-golean-y-definiran-campeon.shtml",
@@ -74,7 +68,7 @@
       "fecha_publicacion": "2026-12-10 195539"
     },
     {
-      "titulo": "Colo Colo volvió a tumbar a O'Higgins y jugará un Superclásico ante la U en la final de Copa...",
+      "titulo": "Colo Colo volvió a tumbar a O'Higgins y jugará un superclásico ante la U por la Copa Chile",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/colo-colo-volvio-a-tumbar-a-o-higgins-y-jugara-un-superclasico-ante-la-u/2026-12-10/195245.html",
       "fecha_publicacion": "2026-12-10 195245"
