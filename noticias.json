@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T02:30:26.105373+00:00",
+  "actualizado": "2026-12-11T03:00:31.205255+00:00",
   "noticias": [
     {
       "titulo": "Herrera y la expulsión de Lichnovsky: Echas abajo todo el sistema defensivo por una pelotudez",
@@ -24,12 +24,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/la-anfp-designo-a-los-arbitros-para-la-final-de-la-copa-chile-entre-colo/2026-12-10/213933.html",
       "fecha_publicacion": "2026-12-10 213933"
-    },
-    {
-      "titulo": "Vozinha y su futuro en Colo Colo: Vamos a jugar una final, después habrá tiempo para hablar",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/vozinha-y-su-futuro-en-colo-colo-vamos-a-jugar-una-final-despues-habra/2026-12-10/212133.html",
-      "fecha_publicacion": "2026-12-10 212133"
     },
     {
       "titulo": "Vidal y el Superclásico en la final de Copa Chile: Tenemos todo para salir victoriosos",
@@ -86,6 +80,12 @@
       "fecha_publicacion": "2026-12-10 195245"
     },
     {
+      "titulo": "Así se definieron los cupos internacionales del fútbol chileno para la temporada 2027",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/asi-se-definieron-los-cupos-internacionales-del-futbol-chileno-para-la/2026-12-10/191853.html",
+      "fecha_publicacion": "2026-12-10 191853"
+    },
+    {
       "titulo": "Ñublense se quedó con el cupo \"Chile 3\" para la Copa Sudamericana 2027",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/nublense/nublense-se-quedo-con-el-cupo-chile-3-para-la-copa-sudamericana-2027/2026-12-10/191127.html",
@@ -110,16 +110,16 @@
       "fecha_publicacion": "2026-12-10 145926"
     },
     {
-      "titulo": "U de Chile vs Coquimbo Unido por semis de Copa Chile: a qué hora juegan y dónde verlo en vivo",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/servicios/toma-nota/2026/12/10/u-de-chile-vs-coquimbo-unido-por-semis-de-copa-chile-a-que-hora-juegan-y-donde-verlo-en-vivo.shtml",
-      "fecha_publicacion": "2026-12-10 14:01"
-    },
-    {
       "titulo": "Haaland, Vozinha y el Mundial marcaron las búsquedas de los chilenos en Google en 2026",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/haaland-vozinha-y-el-mundial-marcaron-las-busquedas-de-los-chilenos-en/2026-12-09/195804.html",
       "fecha_publicacion": "2026-12-09 195804"
+    },
+    {
+      "titulo": "Córdova visitó a Gabriel Suazo y le obsequió una camiseta de la Roja al DT de Sevilla",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/cordova-visito-a-gabriel-suazo-y-le-obsequio-una-camiseta-de-la-roja-al/2026-12-09/124016.html",
+      "fecha_publicacion": "2026-12-09 124016"
     }
   ]
 }
