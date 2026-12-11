@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-11T17:30:28.227923+00:00",
+  "actualizado": "2026-12-11T18:00:30.511939+00:00",
   "noticias": [
+    {
+      "titulo": "Gago planifica la final tras roja a Lichnovsky: No cambiará lo que queremos ser",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/gago-planifica-la-final-tras-roja-a-lichnovsky-no-cambiara-lo-que/2026-12-11/144400.html",
+      "fecha_publicacion": "2026-12-11 144400"
+    },
     {
       "titulo": "Ortiz confirmó baja ofensiva para la final de Copa Chile con la U",
       "fuente": "Cooperativa",
@@ -26,16 +32,16 @@
       "fecha_publicacion": "2026-12-11 12:00"
     },
     {
-      "titulo": "Informe arbitral detalló la expulsión de Igor Lichnovsky",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/informe-arbitral-detallo-la-expulsion-de-igor-lichnovsky/2026-12-11/112014.html",
-      "fecha_publicacion": "2026-12-11 112014"
-    },
-    {
       "titulo": "Pellegrini: No es el técnico de Chile el que me tiene que convencer",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/pellegrini-no-es-el-tecnico-de-chile-el-que-me-tiene-que-convencer/2026-12-11/085638.html",
       "fecha_publicacion": "2026-12-11 085638"
+    },
+    {
+      "titulo": "La Calera exige desafiliación de Cobresal y Limache \"por incumplir las normas\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/union-la-calera/la-calera-exige-desafiliacion-de-cobresal-y-limache-por-incumplir-las/2026-12-11/085104.html",
+      "fecha_publicacion": "2026-12-11 085104"
     },
     {
       "titulo": "Desde el ’cachacascán’ a Vaquer: lanzan libro de lucha libre que repasa el impacto de WWE en Chile",
