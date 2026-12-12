@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-12T16:00:31.553865+00:00",
+  "actualizado": "2026-12-12T16:30:31.123620+00:00",
   "noticias": [
+    {
+      "titulo": "\"Di mi OK\": Presidente de Nacional de Paraguay aprobó fichaje de Santiago Rojas por la U",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/di-mi-ok-presidente-de-nacional-de-paraguay-aprobo-fichaje-de/2026-12-12/130146.html",
+      "fecha_publicacion": "2026-12-12 130146"
+    },
     {
       "titulo": "Palestino anunció la renovación del volante Nicolás Meza",
       "fuente": "Cooperativa",
@@ -24,12 +30,6 @@
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/11/1219712/copa-chile-final.html",
       "fecha_publicacion": "2026-12-11 22:22"
-    },
-    {
-      "titulo": "Se va a jugar en el Claro Arena: Dan a conocer la programación del partido en que la UC y Everton definirán el Chile 4",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/11/1219765/universidad-catolica-everton-chile4-claroarena.html",
-      "fecha_publicacion": "2026-12-11 21:18"
     },
     {
       "titulo": "Everton expresó descontento por jugar en el Claro Arena el Chile 4 y apuntó contra la ANFP",
@@ -84,12 +84,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/informe-arbitral-detallo-la-expulsion-de-igor-lichnovsky/2026-12-11/112014.html",
       "fecha_publicacion": "2026-12-11 112014"
-    },
-    {
-      "titulo": "Pellegrini: No es el técnico de Chile el que me tiene que convencer",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/pellegrini-no-es-el-tecnico-de-chile-el-que-me-tiene-que-convencer/2026-12-11/085638.html",
-      "fecha_publicacion": "2026-12-11 085638"
     },
     {
       "titulo": "La Calera exige desafiliación de Cobresal y Limache \"por incumplir las normas\"",
