@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-12T01:00:28.572394+00:00",
+  "actualizado": "2026-12-12T01:30:27.614468+00:00",
   "noticias": [
+    {
+      "titulo": "Más allá del título de este domingo: Lo otro que hay en juego en la final de la Copa Chile entre Colo Colo y la U",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/11/1219712/copa-chile-final.html",
+      "fecha_publicacion": "2026-12-11 22:22"
+    },
+    {
+      "titulo": "Se va a jugar en el Claro Arena: Dan a conocer la programación del partido en que la UC y Everton definirán el Chile 4",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/11/1219765/universidad-catolica-everton-chile4-claroarena.html",
+      "fecha_publicacion": "2026-12-11 21:18"
+    },
     {
       "titulo": "Everton expresó descontento por jugar en el Claro Arena el Chile 4 y apuntó contra la ANFP",
       "fuente": "Cooperativa",
@@ -66,12 +78,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/11/nuevo-mazazo-para-rangers-club-debera-pagar-mas-de-44-millones-a-exjugador-por-despido-injustificado.shtml",
       "fecha_publicacion": "2026-12-11 14:04"
-    },
-    {
-      "titulo": "Gedeón Díaz, la figura de 18 años que se consolida en Colo Colo y la importante decisión que debe tomar",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/11/1219689/gedeondiaz-colocolo-decision.html",
-      "fecha_publicacion": "2026-12-11 12:00"
     },
     {
       "titulo": "Informe arbitral detalló la expulsión de Igor Lichnovsky",
