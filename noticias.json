@@ -1,17 +1,23 @@
 {
-  "actualizado": "2026-12-12T18:30:29.194743+00:00",
+  "actualizado": "2026-12-12T19:00:29.798270+00:00",
   "noticias": [
+    {
+      "titulo": "La final de Copa Chile entre Colo Colo y la U contará con un fiscal exclusivo en Rancagua",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/la-final-de-copa-chile-entre-colo-colo-y-la-u-contara-con-un-fiscal/2026-12-12/153605.html",
+      "fecha_publicacion": "2026-12-12 153605"
+    },
+    {
+      "titulo": "Movidas: Reflota interés de Colo Colo por Barticciotto, la U prepara fichaje internacional y el DT que asoma para La Serena",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/12/1219797/movidas-brunobarticciotto-santiagorojas-felipegutierrez-guidovadala.html",
+      "fecha_publicacion": "2026-12-12 15:31"
+    },
     {
       "titulo": "\"Di mi OK\": Presidente de Nacional de Paraguay aprobó fichaje de Santiago Rojas por la U",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/di-mi-ok-presidente-de-nacional-de-paraguay-aprobo-fichaje-de/2026-12-12/130146.html",
       "fecha_publicacion": "2026-12-12 130146"
-    },
-    {
-      "titulo": "Palestino anunció la renovación del volante Nicolás Meza",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/palestino/palestino-anuncio-la-renovacion-del-volante-nicolas-meza/2026-12-12/122405.html",
-      "fecha_publicacion": "2026-12-12 122405"
     },
     {
       "titulo": "Beccacece contó lo cerca que estuvo de llegar a La Roja: quería un ’Último Baile’ de Generación Dorada",
@@ -38,22 +44,10 @@
       "fecha_publicacion": "2026-12-11 19:55"
     },
     {
-      "titulo": "Paqui Meneghini es presentado como DT de Palestino y va por ’revancha’ tras amargo paso por La U",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/11/paqui-meneghini-es-presentado-como-dt-de-palestino-y-va-por-revancha-tras-amargo-paso-por-la-u.shtml",
-      "fecha_publicacion": "2026-12-11 18:52"
-    },
-    {
       "titulo": "Palestino oficializó a Francisco Meneghini como su nuevo DT para 2027",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/palestino/palestino-oficializo-a-francisco-meneghini-como-su-nuevo-dt-para-2027/2026-12-11/162729.html",
       "fecha_publicacion": "2026-12-11 162729"
-    },
-    {
-      "titulo": "Gago planifica la final tras roja a Lichnovsky: No cambiará lo que queremos ser",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/gago-planifica-la-final-tras-roja-a-lichnovsky-no-cambiara-lo-que/2026-12-11/144400.html",
-      "fecha_publicacion": "2026-12-11 144400"
     },
     {
       "titulo": "Ortiz y la historiada programación de la Copa Chile: Si llego a decir lo que pienso puede que me multen",
@@ -78,12 +72,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/union-la-calera/la-calera-exige-desafiliacion-de-cobresal-y-limache-por-incumplir-las/2026-12-11/085104.html",
       "fecha_publicacion": "2026-12-11 085104"
-    },
-    {
-      "titulo": "Superclásico por el título: ¿Cuándo y dónde ver la final entre Colo Colo y la U en la Copa Chile?",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/superclasico-por-el-titulo-cuando-y-donde-ver-la-final-entre-colo-colo/2026-12-10/222459.html",
-      "fecha_publicacion": "2026-12-10 222459"
     },
     {
       "titulo": "Así se definieron los cupos internacionales del fútbol chileno para la temporada 2027",
