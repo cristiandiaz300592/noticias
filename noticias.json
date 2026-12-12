@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-12T14:00:30.262334+00:00",
+  "actualizado": "2026-12-12T14:30:25.730159+00:00",
   "noticias": [
+    {
+      "titulo": "Beccacece contó lo cerca que estuvo de llegar a La Roja: quería un ’Último Baile’ de Generación Dorada",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/la-roja/2026/12/12/sebastian-beccacece-detalla-cuando-casi-llego-a-la-roja-ultimo-baile.shtml",
+      "fecha_publicacion": "2026-12-12 11:27"
+    },
     {
       "titulo": "Remezón en La Serena: Felipe Gutiérrez no continuará como DT y su sucesor llegaría desde Catar",
       "fuente": "BioBioChile",
@@ -50,12 +56,6 @@
       "fecha_publicacion": "2026-12-11 162729"
     },
     {
-      "titulo": "Salida de Lucero será clave: La U inició diálogos para el regreso de Felipe Mora",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/salida-de-lucero-sera-clave-la-u-inicio-dialogos-para-el-regreso-de/2026-12-11/151748.html",
-      "fecha_publicacion": "2026-12-11 151748"
-    },
-    {
       "titulo": "Gago planifica la final tras roja a Lichnovsky: No cambiará lo que queremos ser",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/gago-planifica-la-final-tras-roja-a-lichnovsky-no-cambiara-lo-que/2026-12-11/144400.html",
@@ -84,6 +84,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/pellegrini-no-es-el-tecnico-de-chile-el-que-me-tiene-que-convencer/2026-12-11/085638.html",
       "fecha_publicacion": "2026-12-11 085638"
+    },
+    {
+      "titulo": "La Calera exige desafiliación de Cobresal y Limache \"por incumplir las normas\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/union-la-calera/la-calera-exige-desafiliacion-de-cobresal-y-limache-por-incumplir-las/2026-12-11/085104.html",
+      "fecha_publicacion": "2026-12-11 085104"
     },
     {
       "titulo": "Superclásico por el título: ¿Cuándo y dónde ver la final entre Colo Colo y la U en la Copa Chile?",
