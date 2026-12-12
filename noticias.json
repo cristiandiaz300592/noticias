@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-12T20:00:29.278170+00:00",
+  "actualizado": "2026-12-12T20:30:25.564700+00:00",
   "noticias": [
+    {
+      "titulo": "\"Entrenadores Top\": Córdova compartió registros de sus encuentros con Pellegrini y Simeone",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/entrenadores-top-cordova-compartio-registros-de-sus-encuentros-con/2026-12-12/172422.html",
+      "fecha_publicacion": "2026-12-12 172422"
+    },
+    {
+      "titulo": "Hinchas de Colo Colo y la U tendrán horarios diferenciados para entrar a El Teniente para la final",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/hinchas-de-colo-colo-y-la-u-tendran-horarios-diferenciados-para-entrar-a/2026-12-12/170210.html",
+      "fecha_publicacion": "2026-12-12 170210"
+    },
     {
       "titulo": "[VIDEO] Everton presentó su nueva camiseta local para la temporada 2027",
       "fuente": "Cooperativa",
@@ -44,28 +56,28 @@
       "fecha_publicacion": "2026-12-11 211506"
     },
     {
+      "titulo": "¿Lautaro Pastrán despertó el interés de Universidad Católica?",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/lautaro-pastran-desperto-el-interes-de-universidad-catolica/2026-12-11/173920.html",
+      "fecha_publicacion": "2026-12-11 173920"
+    },
+    {
       "titulo": "Palestino oficializó a Francisco Meneghini como su nuevo DT para 2027",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/palestino/palestino-oficializo-a-francisco-meneghini-como-su-nuevo-dt-para-2027/2026-12-11/162729.html",
       "fecha_publicacion": "2026-12-11 162729"
     },
     {
-      "titulo": "Ortiz confirmó baja ofensiva para la final de Copa Chile con la U",
+      "titulo": "Salida de Lucero será clave: La U inició diálogos para el regreso de Felipe Mora",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/ortiz-confirmo-baja-ofensiva-para-la-final-de-copa-chile-con-la-u/2026-12-11/142021.html",
-      "fecha_publicacion": "2026-12-11 142021"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/salida-de-lucero-sera-clave-la-u-inicio-dialogos-para-el-regreso-de/2026-12-11/151748.html",
+      "fecha_publicacion": "2026-12-11 151748"
     },
     {
       "titulo": "Pellegrini: No es el técnico de Chile el que me tiene que convencer",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/pellegrini-no-es-el-tecnico-de-chile-el-que-me-tiene-que-convencer/2026-12-11/085638.html",
       "fecha_publicacion": "2026-12-11 085638"
-    },
-    {
-      "titulo": "La Calera exige desafiliación de Cobresal y Limache \"por incumplir las normas\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/union-la-calera/la-calera-exige-desafiliacion-de-cobresal-y-limache-por-incumplir-las/2026-12-11/085104.html",
-      "fecha_publicacion": "2026-12-11 085104"
     }
   ]
 }
