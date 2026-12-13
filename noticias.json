@@ -1,11 +1,17 @@
 {
-  "actualizado": "2026-12-13T17:00:28.575741+00:00",
+  "actualizado": "2026-12-13T17:30:27.548042+00:00",
   "noticias": [
     {
       "titulo": "Colo Colo vs. U. de Chile: ¿Quién lidera el historial de finales en el Superclásico?",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/colo-colo-vs-u-de-chile-quien-lidera-el-historial-de-finales-en-el/2026-12-13/133725.html",
       "fecha_publicacion": "2026-12-13 133725"
+    },
+    {
+      "titulo": "Colo Colo hace oficial la renovación de Arturo Vidal a horas del clásico ante la U por la final de la Copa Chile",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/13/1219846/colocolo-arturovidal-renovacion.html",
+      "fecha_publicacion": "2026-12-13 13:02"
     },
     {
       "titulo": "Colo Colo vs U de Chile por la final de la Copa Chile: a qué hora juegan y dónde verlo en vivo",
@@ -48,12 +54,6 @@
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/12/1219816/sanluis-antofagasta-primerab-liguilla-horario.html",
       "fecha_publicacion": "2026-12-12 08:47"
-    },
-    {
-      "titulo": "A qué hora es la final de la Copa Chile entre Colo Colo y la U, posibles formaciones y quién transmite el partido",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/12/1219814/colocolo-udechile-copachile-final-horario.html",
-      "fecha_publicacion": "2026-12-12 07:34"
     }
   ]
 }
