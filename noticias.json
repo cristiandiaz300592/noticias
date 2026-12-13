@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T10:30:26.246215+00:00",
+  "actualizado": "2026-12-13T11:00:28.890854+00:00",
   "noticias": [
     {
       "titulo": "Pelea de jugadores y agresiones a Carabineros: escándalo en Copa de Campeones juvenil en Panquehue",
@@ -32,12 +32,6 @@
       "fecha_publicacion": "2026-12-12 153605"
     },
     {
-      "titulo": "Movidas: Reflota interés de Colo Colo por Barticciotto, la U prepara fichaje internacional y el DT que asoma para La Serena",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/12/1219797/movidas-brunobarticciotto-santiagorojas-felipegutierrez-guidovadala.html",
-      "fecha_publicacion": "2026-12-12 15:31"
-    },
-    {
       "titulo": "\"Di mi OK\": Presidente de Nacional de Paraguay aprobó fichaje de Santiago Rojas por la U",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/di-mi-ok-presidente-de-nacional-de-paraguay-aprobo-fichaje-de/2026-12-12/130146.html",
@@ -48,6 +42,12 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/la-roja/2026/12/12/sebastian-beccacece-detalla-cuando-casi-llego-a-la-roja-ultimo-baile.shtml",
       "fecha_publicacion": "2026-12-12 11:27"
+    },
+    {
+      "titulo": "A qué hora es la final de la Copa Chile entre Colo Colo y la U, posibles formaciones y quién transmite el partido",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/12/1219814/colocolo-udechile-copachile-final-horario.html",
+      "fecha_publicacion": "2026-12-12 07:34"
     }
   ]
 }
