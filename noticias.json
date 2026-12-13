@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-13T21:00:29.241252+00:00",
+  "actualizado": "2026-12-13T21:30:28.294949+00:00",
   "noticias": [
+    {
+      "titulo": "Revisa el gol con que la U le está ganando a Colo Colo en la final de la Copa Chile",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/13/1219859/goles-colocolo-universidaddechile-copachile.html",
+      "fecha_publicacion": "2026-12-13 18:25"
+    },
+    {
+      "titulo": "Copa Chile: Gabriel Castellón se agigantó y le tapó penal a Maxi Romero en el arranque de la final",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/copa-chile-gabriel-castellon-se-agiganto-y-le-tapo-penal-a-maxi-romero-en-el-arranque-de-la-final.shtml",
+      "fecha_publicacion": "2026-12-13 18:19"
+    },
+    {
+      "titulo": "Mira la falta de Aránguiz a Vidal en el área y el penal que le atajó Castellón a Romero en el Colo Colo-U por la final de la Copa Chile",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/13/1219861/penal-gabriel-castellon-maximilianoromero-copachile.html",
+      "fecha_publicacion": "2026-12-13 18:17"
+    },
+    {
+      "titulo": "[VIDEO] Castellón le tapó un penal a Romero y evitó el tempranero gol de Colo Colo a la U en la final",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/video-castellon-le-tapo-un-penal-a-romero-y-evito-el-tempranero-gol-de/2026-12-13/181602.html",
+      "fecha_publicacion": "2026-12-13 181602"
+    },
     {
       "titulo": "Carabineros incautó pirotecnia y un arma de fuego a barristas antes de la final entre Colo Colo y la U",
       "fuente": "Cooperativa",
@@ -32,22 +56,10 @@
       "fecha_publicacion": "2026-12-13 145914"
     },
     {
-      "titulo": "Fue hace 20 años en un 13 de diciembre: La final que jugaron Ortiz y Gago en el fútbol argentino",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/fue-hace-20-anos-en-un-13-de-diciembre-la-final-que-jugaron-ortiz-y/2026-12-13/135508.html",
-      "fecha_publicacion": "2026-12-13 135508"
-    },
-    {
       "titulo": "Colo Colo vs. U. de Chile: ¿Quién lidera el historial de finales en el Superclásico?",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/colo-colo-vs-u-de-chile-quien-lidera-el-historial-de-finales-en-el/2026-12-13/133725.html",
       "fecha_publicacion": "2026-12-13 133725"
-    },
-    {
-      "titulo": "Colo Colo hace oficial la renovación de Arturo Vidal a horas del clásico ante la U por la final de la Copa Chile",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/13/1219846/colocolo-arturovidal-renovacion.html",
-      "fecha_publicacion": "2026-12-13 13:02"
     },
     {
       "titulo": "Colo Colo vs U de Chile por la final de la Copa Chile: a qué hora juegan y dónde verlo en vivo",
@@ -62,16 +74,10 @@
       "fecha_publicacion": "2026-12-13 10:09"
     },
     {
-      "titulo": "[Radio en vivo🎙] Colo Colo y la U juegan la final de la Copa Chile en Rancagua",
+      "titulo": "[Radio en vivo🎙] La U vence a Colo Colo en la final de la Copa Chile en Rancagua",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/radio-en-vivo-colo-colo-y-la-u-juegan-la-final-de-la-copa-chile-en/2026-12-13/092017.html",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/radio-en-vivo-la-u-vence-a-colo-colo-en-la-final-de-la-copa-chile-en/2026-12-13/092017.html",
       "fecha_publicacion": "2026-12-13 092017"
-    },
-    {
-      "titulo": "Pelea de jugadores y agresiones a Carabineros: escándalo en Copa de Campeones juvenil en Panquehue",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/12/pelea-de-jugadores-y-agresiones-a-carabineros-escandalo-en-copa-de-campeones-juvenil-en-panquehue.shtml",
-      "fecha_publicacion": "2026-12-12 20:59"
     },
     {
       "titulo": "\"Entrenadores Top\": Córdova compartió registros de sus encuentros con Pellegrini y Simeone",
