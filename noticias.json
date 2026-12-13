@@ -1,11 +1,35 @@
 {
-  "actualizado": "2026-12-13T23:00:31.540162+00:00",
+  "actualizado": "2026-12-13T23:30:26.391006+00:00",
   "noticias": [
+    {
+      "titulo": "Fiesta azul en Rancagua: La U vence a Colo Colo con un Castellón gigante y es campeón de la Copa Chile",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/fiesta-azul-en-rancagua-la-u-vence-a-colo-colo-con-un-castellon-gigante-y-es-campeon-de-la-copa-chile.shtml",
+      "fecha_publicacion": "2026-12-13 20:26"
+    },
+    {
+      "titulo": "[VIDEO] Colo Colo lo igualó en la última ante la U en la final con un polémico penal ejecutado por Vidal",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/video-colo-colo-lo-igualo-en-la-ultima-ante-la-u-en-la-final-con-un/2026-12-13/201252.html",
+      "fecha_publicacion": "2026-12-13 201252"
+    },
+    {
+      "titulo": "Revisa los goles del Colo Colo-U en la final de la Copa Chile",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/13/1219859/goles-colocolo-universidaddechile-copachile.html",
+      "fecha_publicacion": "2026-12-13 20:10"
+    },
     {
       "titulo": "Mira la falta de Aránguiz a Vidal en el área y el penal que le atajó Castellón a Romero en el Colo Colo-U por la final de la Copa Chile",
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/13/1219861/penal-gabriel-castellon-maximilianoromero-copachile.html",
       "fecha_publicacion": "2026-12-13 19:57"
+    },
+    {
+      "titulo": "[VIDEO] Estuvo 6 minutos en cancha: Alarcón fue expulsado en la final por agresión a Barrera",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/video-estuvo-6-minutos-en-cancha-alarcon-fue-expulsado-en-la-final/2026-12-13/195443.html",
+      "fecha_publicacion": "2026-12-13 195443"
     },
     {
       "titulo": "Cobreloa alza la voz por su clausurado estadio: jugadores se unen para defender la localía en Calama",
@@ -26,12 +50,6 @@
       "fecha_publicacion": "2026-12-13 182854"
     },
     {
-      "titulo": "Revisa el gol con que la U le está ganando a Colo Colo en la final de la Copa Chile",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/13/1219859/goles-colocolo-universidaddechile-copachile.html",
-      "fecha_publicacion": "2026-12-13 18:25"
-    },
-    {
       "titulo": "Copa Chile: Gabriel Castellón se agigantó y le tapó penal a Maxi Romero en el arranque de la final",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/copa-chile-gabriel-castellon-se-agiganto-y-le-tapo-penal-a-maxi-romero-en-el-arranque-de-la-final.shtml",
@@ -48,12 +66,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/carabineros-incauto-pirotecnia-y-un-arma-de-fuego-a-barristas-antes-de/2026-12-13/170642.html",
       "fecha_publicacion": "2026-12-13 170642"
-    },
-    {
-      "titulo": "Se cumplieron 20 años de la amarga derrota de Colo Colo ante Pachuca en la final de la Sudamericana",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/se-cumplieron-20-anos-de-la-amarga-derrota-de-colo-colo-ante-pachuca-en/2026-12-13/164318.html",
-      "fecha_publicacion": "2026-12-13 164318"
     },
     {
       "titulo": "Tras batalla campal en estadio de Panquehue: desafiliaron de ANFA al club ’28 de Marzo’ de Llay Llay",
@@ -74,12 +86,6 @@
       "fecha_publicacion": "2026-12-13 145914"
     },
     {
-      "titulo": "Colo Colo vs. U. de Chile: ¿Quién lidera el historial de finales en el Superclásico?",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/colo-colo-vs-u-de-chile-quien-lidera-el-historial-de-finales-en-el/2026-12-13/133725.html",
-      "fecha_publicacion": "2026-12-13 133725"
-    },
-    {
       "titulo": "Colo Colo vs U de Chile por la final de la Copa Chile: a qué hora juegan y dónde verlo en vivo",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/servicios/toma-nota/2026/12/13/colo-colo-vs-u-de-chile-por-la-final-de-la-copa-chile-a-que-hora-juegan-y-donde-verlo-en-vivo.shtml",
@@ -92,9 +98,9 @@
       "fecha_publicacion": "2026-12-13 10:09"
     },
     {
-      "titulo": "[Radio en vivo🎙] La U vence a Colo Colo en la final de la Copa Chile en Rancagua",
+      "titulo": "[Radio en vivo🎙] La U ganó los penales a Colo Colo y se quedó con la Copa Chile",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/radio-en-vivo-la-u-vence-a-colo-colo-en-la-final-de-la-copa-chile-en/2026-12-13/092017.html",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/radio-en-vivo-la-u-gano-los-penales-a-colo-colo-y-se-quedo-con-la/2026-12-13/092017.html",
       "fecha_publicacion": "2026-12-13 092017"
     },
     {
