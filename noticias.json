@@ -1,10 +1,22 @@
 {
-  "actualizado": "2026-12-14T13:00:45.545607+00:00",
+  "actualizado": "2026-12-14T13:30:29.806023+00:00",
   "noticias": [
     {
-      "titulo": "Marcelo Díaz lanzó potente dardo: \"Fue un broche de oro, aunque quisieron cagarnos\"",
+      "titulo": "Arturo Vidal tras caer en la Copa Chile ante la U: \"No empaña el año que tuvimos\"",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/marcelo-diaz-lanzo-potente-dardo-fue-un-broche-de-oro-aunque/2026-12-14/094252.html",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/arturo-vidal-tras-caer-en-la-copa-chile-ante-la-u-no-empana-el-ano-que/2026-12-14/101811.html",
+      "fecha_publicacion": "2026-12-14 101811"
+    },
+    {
+      "titulo": "Castellón tras brillar en la final de la Copa Chile ante Colo Colo: \"Siempre el trabajo premia\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/castellon-tras-brillar-en-la-final-de-la-copa-chile-ante-colo-colo/2026-12-14/100105.html",
+      "fecha_publicacion": "2026-12-14 100105"
+    },
+    {
+      "titulo": "Díaz: \"Fue un broche de oro, aunque quisieron cagarnos\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/diaz-fue-un-broche-de-oro-aunque-quisieron-cagarnos/2026-12-14/094252.html",
       "fecha_publicacion": "2026-12-14 094252"
     },
     {
@@ -14,9 +26,9 @@
       "fecha_publicacion": "2026-12-14 09:23"
     },
     {
-      "titulo": "Marcelo Díaz lanzó desafiante dedicatoria a Colo Colo: hijos de Piñera y nietos del general",
+      "titulo": "Marcelo Díaz dedicó cántico a Colo Colo: Hijos de Piñera y nietos del general",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/marcelo-diaz-lanzo-desafiante-dedicatoria-a-colo-colo-hijos-de-pinera-y/2026-12-14/084618.html",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/marcelo-diaz-dedico-cantico-a-colo-colo-hijos-de-pinera-y-nietos-del/2026-12-14/084618.html",
       "fecha_publicacion": "2026-12-14 084618"
     },
     {
@@ -108,18 +120,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/copa-chile-gabriel-castellon-se-agiganto-y-le-tapo-penal-a-maxi-romero-en-el-arranque-de-la-final.shtml",
       "fecha_publicacion": "2026-12-13 18:19"
-    },
-    {
-      "titulo": "Tras batalla campal en estadio de Panquehue: desafiliaron de ANFA al club ’28 de Marzo’ de Llay Llay",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/tras-batalla-campal-en-estadio-de-panquehue-desafiliaron-de-anfa-al-club-28-de-marzo-de-llay-llay.shtml",
-      "fecha_publicacion": "2026-12-13 16:42"
-    },
-    {
-      "titulo": "La UC y Everton cierran la temporada buscando el anhelado \"Chile 4\" para la Libertadores",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-uc-y-everton-cierran-la-temporada-buscando-el-anhelado-chile-4-para/2026-12-13/144239.html",
-      "fecha_publicacion": "2026-12-13 144239"
     }
   ]
 }
