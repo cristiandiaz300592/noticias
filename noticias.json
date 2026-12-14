@@ -1,11 +1,41 @@
 {
-  "actualizado": "2026-12-13T23:30:26.391006+00:00",
+  "actualizado": "2026-12-14T00:00:31.127454+00:00",
   "noticias": [
+    {
+      "titulo": "En una final de infarto: así fue el penal decisivo que le dio a La U el título de la Copa Chile 2026",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/en-una-final-de-infarto-asi-fue-el-penal-decisivo-que-le-dio-a-la-u-el-titulo-de-la-copa-chile-2026.shtml",
+      "fecha_publicacion": "2026-12-13 20:56"
+    },
+    {
+      "titulo": "Gabriel Castellón alza la voz tras ser el héroe de la U y se descarga contra sus críticos luego del título en la Copa Chile",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/13/1219866/gabrielcastellon-u-titulo-copachile.html",
+      "fecha_publicacion": "2026-12-13 20:48"
+    },
+    {
+      "titulo": "La U vence por penales a Colo Colo y grita campeón en la Copa Chile tras dramática final",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/13/1219864/udechile-campeon-copachile-penales-colocolo.html",
+      "fecha_publicacion": "2026-12-13 20:32"
+    },
+    {
+      "titulo": "Repasa el penal decisivo que le dio a la U el título de la Copa Chile ante Colo Colo",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/13/1219865/penal-castellon-pastran-titulo-universidaddechile.html",
+      "fecha_publicacion": "2026-12-13 20:28"
+    },
     {
       "titulo": "Fiesta azul en Rancagua: La U vence a Colo Colo con un Castellón gigante y es campeón de la Copa Chile",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/fiesta-azul-en-rancagua-la-u-vence-a-colo-colo-con-un-castellon-gigante-y-es-campeon-de-la-copa-chile.shtml",
       "fecha_publicacion": "2026-12-13 20:26"
+    },
+    {
+      "titulo": "En una batalla hasta los penales: La U derribó a Colo Colo y levantó la Copa Chile",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/en-una-batalla-hasta-los-penales-la-u-derribo-a-colo-colo-y-levanto-la/2026-12-13/201314.html",
+      "fecha_publicacion": "2026-12-13 201314"
     },
     {
       "titulo": "[VIDEO] Colo Colo lo igualó en la última ante la U en la final con un polémico penal ejecutado por Vidal",
@@ -18,12 +48,6 @@
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/13/1219859/goles-colocolo-universidaddechile-copachile.html",
       "fecha_publicacion": "2026-12-13 20:10"
-    },
-    {
-      "titulo": "Mira la falta de Aránguiz a Vidal en el área y el penal que le atajó Castellón a Romero en el Colo Colo-U por la final de la Copa Chile",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/13/1219861/penal-gabriel-castellon-maximilianoromero-copachile.html",
-      "fecha_publicacion": "2026-12-13 19:57"
     },
     {
       "titulo": "[VIDEO] Estuvo 6 minutos en cancha: Alarcón fue expulsado en la final por agresión a Barrera",
@@ -56,16 +80,16 @@
       "fecha_publicacion": "2026-12-13 18:19"
     },
     {
-      "titulo": "[VIDEO] Castellón le tapó un penal a Romero y evitó el tempranero gol de Colo Colo a la U en la final",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/video-castellon-le-tapo-un-penal-a-romero-y-evito-el-tempranero-gol-de/2026-12-13/181602.html",
-      "fecha_publicacion": "2026-12-13 181602"
-    },
-    {
       "titulo": "Carabineros incautó pirotecnia y un arma de fuego a barristas antes de la final entre Colo Colo y la U",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/carabineros-incauto-pirotecnia-y-un-arma-de-fuego-a-barristas-antes-de/2026-12-13/170642.html",
       "fecha_publicacion": "2026-12-13 170642"
+    },
+    {
+      "titulo": "Se cumplieron 20 años de la amarga derrota de Colo Colo ante Pachuca en la final de la Sudamericana",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/se-cumplieron-20-anos-de-la-amarga-derrota-de-colo-colo-ante-pachuca-en/2026-12-13/164318.html",
+      "fecha_publicacion": "2026-12-13 164318"
     },
     {
       "titulo": "Tras batalla campal en estadio de Panquehue: desafiliaron de ANFA al club ’28 de Marzo’ de Llay Llay",
@@ -74,16 +98,16 @@
       "fecha_publicacion": "2026-12-13 16:42"
     },
     {
-      "titulo": "La formación de Universidad Católica para el duelo contra Everton por el \"Chile 4\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/la-formacion-de-universidad-catolica-para-el-duelo-contra-everton-por-el/2026-12-13/151641.html",
-      "fecha_publicacion": "2026-12-13 151641"
-    },
-    {
       "titulo": "Luis Pérez y sus golazos para Colo Colo en la final de la Libertadores: Fue creatividad e improvisación",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/luis-perez-y-sus-golazos-para-colo-colo-en-la-final-de-la-libertadores/2026-12-13/145914.html",
       "fecha_publicacion": "2026-12-13 145914"
+    },
+    {
+      "titulo": "Palmarés de la Copa Chile: La U conquistó su séptimo título tras ganar la final a Colo Colo",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/palmares-de-la-copa-chile-la-u-conquisto-su-septimo-titulo-tras-ganar/2026-12-13/140254.html",
+      "fecha_publicacion": "2026-12-13 140254"
     },
     {
       "titulo": "Colo Colo vs U de Chile por la final de la Copa Chile: a qué hora juegan y dónde verlo en vivo",
@@ -96,18 +120,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/para-tener-en-cuenta-la-medida-de-seguridad-para-final-de-copa-chile-entre-colo-colo-y-la-u.shtml",
       "fecha_publicacion": "2026-12-13 10:09"
-    },
-    {
-      "titulo": "[Radio en vivo🎙] La U ganó los penales a Colo Colo y se quedó con la Copa Chile",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/radio-en-vivo-la-u-gano-los-penales-a-colo-colo-y-se-quedo-con-la/2026-12-13/092017.html",
-      "fecha_publicacion": "2026-12-13 092017"
-    },
-    {
-      "titulo": "\"Entrenadores Top\": Córdova compartió registros de sus encuentros con Pellegrini y Simeone",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/entrenadores-top-cordova-compartio-registros-de-sus-encuentros-con/2026-12-12/172422.html",
-      "fecha_publicacion": "2026-12-12 172422"
     }
   ]
 }
