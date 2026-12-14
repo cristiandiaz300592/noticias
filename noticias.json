@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-14T00:30:25.906749+00:00",
+  "actualizado": "2026-12-14T01:00:30.702750+00:00",
   "noticias": [
+    {
+      "titulo": "Apareció Castrilli: exjefe de árbitros de la ANFP cuestionó autoridad de Garay en final de Copa Chile",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/aparecio-castrilli-exjefe-de-arbitros-de-la-anfp-cuestiono-autoridad-de-garay-en-final-de-copa-chile.shtml",
+      "fecha_publicacion": "2026-12-13 21:50"
+    },
     {
       "titulo": "De las críticas a la gloria: el desahogo de Castellón tras ser el héroe de La U campeón de Copa Chile",
       "fuente": "BioBioChile",
@@ -114,12 +120,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/servicios/toma-nota/2026/12/13/colo-colo-vs-u-de-chile-por-la-final-de-la-copa-chile-a-que-hora-juegan-y-donde-verlo-en-vivo.shtml",
       "fecha_publicacion": "2026-12-13 10:30"
-    },
-    {
-      "titulo": "Para tener en cuenta: las medidas de seguridad para final de Copa Chile entre Colo Colo y La U",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/para-tener-en-cuenta-la-medida-de-seguridad-para-final-de-copa-chile-entre-colo-colo-y-la-u.shtml",
-      "fecha_publicacion": "2026-12-13 10:09"
     }
   ]
 }
