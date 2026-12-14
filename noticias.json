@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T09:30:33.031769+00:00",
+  "actualizado": "2026-12-14T10:00:32.331310+00:00",
   "noticias": [
     {
       "titulo": "Gago celebró con La U su primer título en el extranjero y lanzó tajante frase por polémico penal",
@@ -56,18 +56,6 @@
       "fecha_publicacion": "2026-12-13 20:56"
     },
     {
-      "titulo": "Gabriel Castellón alza la voz tras ser el héroe de la U y se descarga contra sus críticos luego del título en la Copa Chile",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/13/1219866/gabrielcastellon-u-titulo-copachile.html",
-      "fecha_publicacion": "2026-12-13 20:48"
-    },
-    {
-      "titulo": "La U vence por penales a Colo Colo y grita campeón en la Copa Chile tras dramática final",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/13/1219864/udechile-campeon-copachile-penales-colocolo.html",
-      "fecha_publicacion": "2026-12-13 20:32"
-    },
-    {
       "titulo": "Repasa el penal decisivo que le dio a la U el título de la Copa Chile ante Colo Colo",
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/13/1219865/penal-castellon-pastran-titulo-universidaddechile.html",
@@ -120,6 +108,18 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/tras-batalla-campal-en-estadio-de-panquehue-desafiliaron-de-anfa-al-club-28-de-marzo-de-llay-llay.shtml",
       "fecha_publicacion": "2026-12-13 16:42"
+    },
+    {
+      "titulo": "La UC y Everton cierran la temporada buscando el anhelado \"Chile 4\" para la Libertadores",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-uc-y-everton-cierran-la-temporada-buscando-el-anhelado-chile-4-para/2026-12-13/144239.html",
+      "fecha_publicacion": "2026-12-13 144239"
+    },
+    {
+      "titulo": "Palmarés de la Copa Chile: La U conquistó su séptimo título tras ganar la final a Colo Colo",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/palmares-de-la-copa-chile-la-u-conquisto-su-septimo-titulo-tras-ganar/2026-12-13/140254.html",
+      "fecha_publicacion": "2026-12-13 140254"
     }
   ]
 }
