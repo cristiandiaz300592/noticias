@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-14T19:00:30.894687+00:00",
+  "actualizado": "2026-12-14T19:30:28.457031+00:00",
   "noticias": [
+    {
+      "titulo": "César Bravo inició su nuevo ciclo en Unión Española con evaluación de juveniles",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/union-espanola/cesar-bravo-inicio-su-nuevo-ciclo-en-union-espanola-con-evaluacion-de/2026-12-14/161440.html",
+      "fecha_publicacion": "2026-12-14 161440"
+    },
+    {
+      "titulo": "Universidad Católica y Everton definen el \"Chile 4\" para la Copa Libertadores",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/universidad-catolica-y-everton-definen-el-chile-4-para-la-copa/2026-12-14/160751.html",
+      "fecha_publicacion": "2026-12-14 160751"
+    },
     {
       "titulo": "Universidad Católica vs Everton por el \"Chile 4\" a Libertadores: a qué hora juegan y dónde verlo",
       "fuente": "BioBioChile",
@@ -108,18 +120,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/san-luis-es-de-primera-canarios-logran-el-ascenso-a-la-serie-de-honor-de-la-mano-del-chupete-suazo.shtml",
       "fecha_publicacion": "2026-12-13 22:28"
-    },
-    {
-      "titulo": "Apareció Castrilli: exjefe de árbitros de la ANFP cuestionó autoridad de Garay en final de Copa Chile",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/aparecio-castrilli-exjefe-de-arbitros-de-la-anfp-cuestiono-autoridad-de-garay-en-final-de-copa-chile.shtml",
-      "fecha_publicacion": "2026-12-13 21:50"
-    },
-    {
-      "titulo": "Garay fue protagonista de los memes tras el triunfo de la U sobre Colo Colo en la final de Copa Chile",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/garay-fue-protagonista-de-los-memes-tras-el-triunfo-de-la-u-sobre-colo/2026-12-13/213243.html",
-      "fecha_publicacion": "2026-12-13 213243"
     }
   ]
 }
