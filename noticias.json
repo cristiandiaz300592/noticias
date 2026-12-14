@@ -1,11 +1,47 @@
 {
-  "actualizado": "2026-12-14T01:00:30.702750+00:00",
+  "actualizado": "2026-12-14T01:30:26.516249+00:00",
   "noticias": [
+    {
+      "titulo": "San Luis es de Primera: ’Canarios’ logran el ascenso a la serie de honor de la mano del Chupete Suazo",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/san-luis-es-de-primera-canarios-logran-el-ascenso-a-la-serie-de-honor-de-la-mano-del-chupete-suazo.shtml",
+      "fecha_publicacion": "2026-12-13 22:28"
+    },
+    {
+      "titulo": "[VIDEO] Castellón fue el héroe de la U en la tanda de penales ante Colo Colo en la final de Copa Chile",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/video-castellon-fue-el-heroe-de-la-u-en-la-tanda-de-penales-ante-colo/2026-12-13/222417.html",
+      "fecha_publicacion": "2026-12-13 222417"
+    },
+    {
+      "titulo": "Ortiz y la derrota con la U: En los 90 minutos fuimos superiores, así es el fútbol",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/ortiz-y-la-derrota-con-la-u-en-los-90-minutos-fuimos-superiores-asi-es/2026-12-13/220612.html",
+      "fecha_publicacion": "2026-12-13 220612"
+    },
+    {
+      "titulo": "Fernando Gago tras alzar la Copa Chile: Las finales se ganan",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/fernando-gago-tras-alzar-la-copa-chile-las-finales-se-ganan/2026-12-13/215151.html",
+      "fecha_publicacion": "2026-12-13 215151"
+    },
     {
       "titulo": "Apareció Castrilli: exjefe de árbitros de la ANFP cuestionó autoridad de Garay en final de Copa Chile",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/aparecio-castrilli-exjefe-de-arbitros-de-la-anfp-cuestiono-autoridad-de-garay-en-final-de-copa-chile.shtml",
       "fecha_publicacion": "2026-12-13 21:50"
+    },
+    {
+      "titulo": "[VIDEO] El emotivo abrazo de Díaz con Vargas y Aránguiz tras ganar la Copa Chile",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/video-el-emotivo-abrazo-de-diaz-con-vargas-y-aranguiz-tras-ganar-la/2026-12-13/214700.html",
+      "fecha_publicacion": "2026-12-13 214700"
+    },
+    {
+      "titulo": "Garay fue protagonista de los memes tras el triunfo de la U sobre Colo Colo en la final de Copa Chile",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/garay-fue-protagonista-de-los-memes-tras-el-triunfo-de-la-u-sobre-colo/2026-12-13/213243.html",
+      "fecha_publicacion": "2026-12-13 213243"
     },
     {
       "titulo": "De las críticas a la gloria: el desahogo de Castellón tras ser el héroe de La U campeón de Copa Chile",
@@ -50,22 +86,10 @@
       "fecha_publicacion": "2026-12-13 201314"
     },
     {
-      "titulo": "[VIDEO] Colo Colo lo igualó en la última ante la U en la final con un polémico penal ejecutado por Vidal",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/video-colo-colo-lo-igualo-en-la-ultima-ante-la-u-en-la-final-con-un/2026-12-13/201252.html",
-      "fecha_publicacion": "2026-12-13 201252"
-    },
-    {
       "titulo": "Revisa los goles del Colo Colo-U en la final de la Copa Chile",
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/13/1219859/goles-colocolo-universidaddechile-copachile.html",
       "fecha_publicacion": "2026-12-13 20:10"
-    },
-    {
-      "titulo": "[VIDEO] Estuvo 6 minutos en cancha: Alarcón fue expulsado en la final por agresión a Barrera",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/video-estuvo-6-minutos-en-cancha-alarcon-fue-expulsado-en-la-final/2026-12-13/195443.html",
-      "fecha_publicacion": "2026-12-13 195443"
     },
     {
       "titulo": "Cobreloa alza la voz por su clausurado estadio: jugadores se unen para defender la localía en Calama",
@@ -96,30 +120,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/se-cumplieron-20-anos-de-la-amarga-derrota-de-colo-colo-ante-pachuca-en/2026-12-13/164318.html",
       "fecha_publicacion": "2026-12-13 164318"
-    },
-    {
-      "titulo": "Tras batalla campal en estadio de Panquehue: desafiliaron de ANFA al club ’28 de Marzo’ de Llay Llay",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/tras-batalla-campal-en-estadio-de-panquehue-desafiliaron-de-anfa-al-club-28-de-marzo-de-llay-llay.shtml",
-      "fecha_publicacion": "2026-12-13 16:42"
-    },
-    {
-      "titulo": "Luis Pérez y sus golazos para Colo Colo en la final de la Libertadores: Fue creatividad e improvisación",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/luis-perez-y-sus-golazos-para-colo-colo-en-la-final-de-la-libertadores/2026-12-13/145914.html",
-      "fecha_publicacion": "2026-12-13 145914"
-    },
-    {
-      "titulo": "Palmarés de la Copa Chile: La U conquistó su séptimo título tras ganar la final a Colo Colo",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/palmares-de-la-copa-chile-la-u-conquisto-su-septimo-titulo-tras-ganar/2026-12-13/140254.html",
-      "fecha_publicacion": "2026-12-13 140254"
-    },
-    {
-      "titulo": "Colo Colo vs U de Chile por la final de la Copa Chile: a qué hora juegan y dónde verlo en vivo",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/servicios/toma-nota/2026/12/13/colo-colo-vs-u-de-chile-por-la-final-de-la-copa-chile-a-que-hora-juegan-y-donde-verlo-en-vivo.shtml",
-      "fecha_publicacion": "2026-12-13 10:30"
     }
   ]
 }
