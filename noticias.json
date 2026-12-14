@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T22:30:28.609553+00:00",
+  "actualizado": "2026-12-14T23:00:32.650100+00:00",
   "noticias": [
     {
       "titulo": "\"Ofertas vergonzosas\": Facundo Velazco dispara fuerte contra la dirigencia de Cobreloa tras no renovar",
@@ -26,6 +26,18 @@
       "fecha_publicacion": "2026-12-14 17:55"
     },
     {
+      "titulo": "César Bravo inició su nuevo ciclo en Unión Española con evaluación de juveniles",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/union-espanola/cesar-bravo-inicio-su-nuevo-ciclo-en-union-espanola-con-evaluacion-de/2026-12-14/161440.html",
+      "fecha_publicacion": "2026-12-14 161440"
+    },
+    {
+      "titulo": "[Radio en vivo🎙] U. Católica y Everton definen el \"Chile 4\" para la Copa Libertadores",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/radio-en-vivo-u-catolica-y-everton-definen-el-chile-4-para-la-copa/2026-12-14/160751.html",
+      "fecha_publicacion": "2026-12-14 160751"
+    },
+    {
       "titulo": "Universidad Católica vs Everton por el \"Chile 4\" a Libertadores: a qué hora juegan y dónde verlo",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/servicios/toma-nota/2026/12/14/universidad-catolica-vs-everton-por-el-chile-4-a-libertadores-a-que-hora-juegan-y-donde-verlo.shtml",
@@ -38,12 +50,6 @@
       "fecha_publicacion": "2026-12-14 15:39"
     },
     {
-      "titulo": "Jugadora de Colo Colo Isidora Olave lanzó fuerte respuesta a Marcelo Díaz",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/jugadora-de-colo-colo-isidora-olave-lanzo-fuerte-respuesta-a-marcelo-diaz/2026-12-14/152759.html",
-      "fecha_publicacion": "2026-12-14 152759"
-    },
-    {
       "titulo": "De Tezanos lapidó a Marcelo Díaz por video burlándose de Colo Colo y pide sanción: \"Esto es gravísimo\"",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/14/de-tezanos-lapido-a-marcelo-diaz-por-video-burlandose-de-colo-colo-y-pide-sancion-esto-es-gravisimo.shtml",
@@ -54,6 +60,12 @@
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/14/1219900/ascensos-descensos-primera-chile-historial.html",
       "fecha_publicacion": "2026-12-14 14:55"
+    },
+    {
+      "titulo": "Mosa por penales fallados ante la U: Maradona, Messi y Ronaldo han errado y no pasa nada",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/mosa-por-penales-fallados-ante-la-u-maradona-messi-y-ronaldo-han/2026-12-14/132537.html",
+      "fecha_publicacion": "2026-12-14 132537"
     },
     {
       "titulo": "Javier Correa respondió a las burlas desde la U",
@@ -72,12 +84,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-despidio-la-temporada-tras-derrota-ante-la-u-con-mensaje-a-sus/2026-12-14/112801.html",
       "fecha_publicacion": "2026-12-14 112801"
-    },
-    {
-      "titulo": "Universidad de Chile cumple 15 años de su histórica consagración invicta en la Copa Sudamericana",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/universidad-de-chile-cumple-15-anos-de-su-historica-consagracion-invicta/2026-12-14/111347.html",
-      "fecha_publicacion": "2026-12-14 111347"
     },
     {
       "titulo": "Arturo Vidal tras caer en la Copa Chile ante la U: \"No empaña el año que tuvimos\"",
@@ -108,12 +114,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/garay-fue-protagonista-de-los-memes-tras-el-triunfo-de-la-u-sobre-colo/2026-12-13/213243.html",
       "fecha_publicacion": "2026-12-13 213243"
-    },
-    {
-      "titulo": "La UC y Everton cierran la temporada buscando el anhelado \"Chile 4\" para la Libertadores",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-uc-y-everton-cierran-la-temporada-buscando-el-anhelado-chile-4-para/2026-12-13/144239.html",
-      "fecha_publicacion": "2026-12-13 144239"
     }
   ]
 }
