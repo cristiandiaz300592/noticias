@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T02:30:26.949675+00:00",
+  "actualizado": "2026-12-14T03:00:30.365635+00:00",
   "noticias": [
     {
       "titulo": "Gago celebró con La U su primer título en el extranjero y lanzó tajante frase por polémico penal",
@@ -18,12 +18,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/san-luis-es-de-primera-canarios-logran-el-ascenso-a-la-serie-de-honor-de-la-mano-del-chupete-suazo.shtml",
       "fecha_publicacion": "2026-12-13 22:28"
-    },
-    {
-      "titulo": "[VIDEO] Castellón fue el héroe de la U en la tanda de penales ante Colo Colo en la final de Copa Chile",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/video-castellon-fue-el-heroe-de-la-u-en-la-tanda-de-penales-ante-colo/2026-12-13/222417.html",
-      "fecha_publicacion": "2026-12-13 222417"
     },
     {
       "titulo": "Ortiz y la derrota con la U: En los 90 minutos fuimos superiores, así es el fútbol",
@@ -120,6 +114,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/se-cumplieron-20-anos-de-la-amarga-derrota-de-colo-colo-ante-pachuca-en/2026-12-13/164318.html",
       "fecha_publicacion": "2026-12-13 164318"
+    },
+    {
+      "titulo": "Tras batalla campal en estadio de Panquehue: desafiliaron de ANFA al club ’28 de Marzo’ de Llay Llay",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/tras-batalla-campal-en-estadio-de-panquehue-desafiliaron-de-anfa-al-club-28-de-marzo-de-llay-llay.shtml",
+      "fecha_publicacion": "2026-12-13 16:42"
     }
   ]
 }
