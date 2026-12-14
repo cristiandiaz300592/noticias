@@ -1,11 +1,29 @@
 {
-  "actualizado": "2026-12-14T12:30:31.991059+00:00",
+  "actualizado": "2026-12-14T13:00:45.545607+00:00",
   "noticias": [
+    {
+      "titulo": "Marcelo Díaz lanzó potente dardo: \"Fue un broche de oro, aunque quisieron cagarnos\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/marcelo-diaz-lanzo-potente-dardo-fue-un-broche-de-oro-aunque/2026-12-14/094252.html",
+      "fecha_publicacion": "2026-12-14 094252"
+    },
+    {
+      "titulo": "Católica y Everton van hoy por el \"Chile 4\" a la Libertadores: A qué hora y la explicación de la bullada elección del Claro Arena",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/14/1219889/catolica-everton-libertadores-claroarena.html",
+      "fecha_publicacion": "2026-12-14 09:23"
+    },
     {
       "titulo": "Marcelo Díaz lanzó desafiante dedicatoria a Colo Colo: hijos de Piñera y nietos del general",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/marcelo-diaz-lanzo-desafiante-dedicatoria-a-colo-colo-hijos-de-pinera-y/2026-12-14/084618.html",
       "fecha_publicacion": "2026-12-14 084618"
+    },
+    {
+      "titulo": "Marcelo Díaz publica incendiario video contra Colo Colo tras título de la U en Copa Chile",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/14/1219883/marcelo-diaz.html",
+      "fecha_publicacion": "2026-12-14 07:40"
     },
     {
       "titulo": "\"Me miraron en menos\": la emoción de Chupete Suazo tras ascenso de San Luis y el abrazo con Marcoleta",
@@ -20,16 +38,16 @@
       "fecha_publicacion": "2026-12-13 23:11"
     },
     {
-      "titulo": "San Luis de Humberto Suazo concreta el sueño: Vuelve a Primera División tras vencer en la final de la liguilla a Antofagasta",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/13/1219872/san-luis-ascenso-primera-division.html",
-      "fecha_publicacion": "2026-12-13 22:41"
-    },
-    {
       "titulo": "San Luis es de Primera: ’Canarios’ logran el ascenso a la serie de honor de la mano del Chupete Suazo",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/san-luis-es-de-primera-canarios-logran-el-ascenso-a-la-serie-de-honor-de-la-mano-del-chupete-suazo.shtml",
       "fecha_publicacion": "2026-12-13 22:28"
+    },
+    {
+      "titulo": "Ortiz y la derrota con la U: En los 90 minutos fuimos superiores, así es el fútbol",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/ortiz-y-la-derrota-con-la-u-en-los-90-minutos-fuimos-superiores-asi-es/2026-12-13/220612.html",
+      "fecha_publicacion": "2026-12-13 220612"
     },
     {
       "titulo": "Fernando Gago tras alzar la Copa Chile: Las finales se ganan",
@@ -62,22 +80,16 @@
       "fecha_publicacion": "2026-12-13 20:56"
     },
     {
-      "titulo": "Repasa el penal decisivo que le dio a la U el título de la Copa Chile ante Colo Colo",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/13/1219865/penal-castellon-pastran-titulo-universidaddechile.html",
-      "fecha_publicacion": "2026-12-13 20:28"
-    },
-    {
       "titulo": "Fiesta azul en Rancagua: La U vence a Colo Colo con un Castellón gigante y es campeón de la Copa Chile",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/fiesta-azul-en-rancagua-la-u-vence-a-colo-colo-con-un-castellon-gigante-y-es-campeon-de-la-copa-chile.shtml",
       "fecha_publicacion": "2026-12-13 20:26"
     },
     {
-      "titulo": "Mira el penal que le atajó Castellón a Romero en el Colo Colo-U y la expulsión de Alarcón en la final de la Copa Chile",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/13/1219861/penal-gabriel-castellon-maximilianoromero-copachile.html",
-      "fecha_publicacion": "2026-12-13 19:57"
+      "titulo": "En una batalla hasta los penales: La U derribó a Colo Colo y levantó la Copa Chile",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/en-una-batalla-hasta-los-penales-la-u-derribo-a-colo-colo-y-levanto-la/2026-12-13/201314.html",
+      "fecha_publicacion": "2026-12-13 201314"
     },
     {
       "titulo": "Cobreloa alza la voz por su clausurado estadio: jugadores se unen para defender la localía en Calama",
@@ -98,12 +110,6 @@
       "fecha_publicacion": "2026-12-13 18:19"
     },
     {
-      "titulo": "Se cumplieron 20 años de la amarga derrota de Colo Colo ante Pachuca en la final de la Sudamericana",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/se-cumplieron-20-anos-de-la-amarga-derrota-de-colo-colo-ante-pachuca-en/2026-12-13/164318.html",
-      "fecha_publicacion": "2026-12-13 164318"
-    },
-    {
       "titulo": "Tras batalla campal en estadio de Panquehue: desafiliaron de ANFA al club ’28 de Marzo’ de Llay Llay",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/tras-batalla-campal-en-estadio-de-panquehue-desafiliaron-de-anfa-al-club-28-de-marzo-de-llay-llay.shtml",
@@ -114,12 +120,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-uc-y-everton-cierran-la-temporada-buscando-el-anhelado-chile-4-para/2026-12-13/144239.html",
       "fecha_publicacion": "2026-12-13 144239"
-    },
-    {
-      "titulo": "Palmarés de la Copa Chile: La U conquistó su séptimo título tras ganar la final a Colo Colo",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/palmares-de-la-copa-chile-la-u-conquisto-su-septimo-titulo-tras-ganar/2026-12-13/140254.html",
-      "fecha_publicacion": "2026-12-13 140254"
     }
   ]
 }
