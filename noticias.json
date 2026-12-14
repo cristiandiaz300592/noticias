@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-14T18:30:30.564450+00:00",
+  "actualizado": "2026-12-14T19:00:30.894687+00:00",
   "noticias": [
+    {
+      "titulo": "Universidad Católica vs Everton por el \"Chile 4\" a Libertadores: a qué hora juegan y dónde verlo",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/servicios/toma-nota/2026/12/14/universidad-catolica-vs-everton-por-el-chile-4-a-libertadores-a-que-hora-juegan-y-donde-verlo.shtml",
+      "fecha_publicacion": "2026-12-14 15:58"
+    },
+    {
+      "titulo": "Chile 4: las razones de U. Católica y Everton para quedarse con último boleto a Copa Libertadores",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/14/chile-4-las-razones-de-u-catolica-y-everton-para-quedarse-con-ultimo-boleto-a-copa-libertadores.shtml",
+      "fecha_publicacion": "2026-12-14 15:39"
+    },
+    {
+      "titulo": "Jugadora de Colo Colo Isidora Olave lanzó fuerte respuesta a Marcelo Díaz",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/jugadora-de-colo-colo-isidora-olave-lanzo-fuerte-respuesta-a-marcelo-diaz/2026-12-14/152759.html",
+      "fecha_publicacion": "2026-12-14 152759"
+    },
     {
       "titulo": "[VIDEO] La furia de Vidal por el pase que no le dio Pastrán",
       "fuente": "Cooperativa",
@@ -20,12 +38,6 @@
       "fecha_publicacion": "2026-12-14 14:55"
     },
     {
-      "titulo": "Mosa por penales fallados ante la U: Maradona, Messi y Ronaldo han errado y no pasa nada",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/mosa-por-penales-fallados-ante-la-u-maradona-messi-y-ronaldo-han/2026-12-14/132537.html",
-      "fecha_publicacion": "2026-12-14 132537"
-    },
-    {
       "titulo": "Javier Correa respondió a las burlas desde la U",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/javier-correa-respondio-a-las-burlas-desde-la-u/2026-12-14/113701.html",
@@ -42,12 +54,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/universidad-de-chile-cumple-15-anos-de-su-historica-consagracion-invicta/2026-12-14/111347.html",
       "fecha_publicacion": "2026-12-14 111347"
-    },
-    {
-      "titulo": "Eduardo Álamos anunció queja contra el arbitraje de Garay pese al título de la U",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/eduardo-alamos-anuncio-queja-contra-el-arbitraje-de-garay-pese-al-titulo/2026-12-14/104644.html",
-      "fecha_publicacion": "2026-12-14 104644"
     },
     {
       "titulo": "Arturo Vidal tras caer en la Copa Chile ante la U: \"No empaña el año que tuvimos\"",
@@ -114,12 +120,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/garay-fue-protagonista-de-los-memes-tras-el-triunfo-de-la-u-sobre-colo/2026-12-13/213243.html",
       "fecha_publicacion": "2026-12-13 213243"
-    },
-    {
-      "titulo": "De las críticas a la gloria: el desahogo de Castellón tras ser el héroe de La U campeón de Copa Chile",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/de-las-criticas-a-la-gloria-el-desahogo-de-castellon-tras-ser-el-heroe-de-la-u-campeon-de-copa-chile.shtml",
-      "fecha_publicacion": "2026-12-13 21:20"
     }
   ]
 }
