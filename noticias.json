@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-14T11:30:34.023081+00:00",
+  "actualizado": "2026-12-14T12:00:32.104458+00:00",
   "noticias": [
+    {
+      "titulo": "Marcelo Díaz lanzó desafiante dedicatoria a Colo Colo: Son hijos de Piñera y nieto del general",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/marcelo-diaz-lanzo-desafiante-dedicatoria-a-colo-colo-son-hijos-de/2026-12-14/084618.html",
+      "fecha_publicacion": "2026-12-14 084618"
+    },
     {
       "titulo": "\"Me miraron en menos\": la emoción de Chupete Suazo tras ascenso de San Luis y el abrazo con Marcoleta",
       "fuente": "BioBioChile",
@@ -24,12 +30,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/san-luis-es-de-primera-canarios-logran-el-ascenso-a-la-serie-de-honor-de-la-mano-del-chupete-suazo.shtml",
       "fecha_publicacion": "2026-12-13 22:28"
-    },
-    {
-      "titulo": "Ortiz y la derrota con la U: En los 90 minutos fuimos superiores, así es el fútbol",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/ortiz-y-la-derrota-con-la-u-en-los-90-minutos-fuimos-superiores-asi-es/2026-12-13/220612.html",
-      "fecha_publicacion": "2026-12-13 220612"
     },
     {
       "titulo": "Fernando Gago tras alzar la Copa Chile: Las finales se ganan",
@@ -74,12 +74,6 @@
       "fecha_publicacion": "2026-12-13 20:26"
     },
     {
-      "titulo": "En una batalla hasta los penales: La U derribó a Colo Colo y levantó la Copa Chile",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/en-una-batalla-hasta-los-penales-la-u-derribo-a-colo-colo-y-levanto-la/2026-12-13/201314.html",
-      "fecha_publicacion": "2026-12-13 201314"
-    },
-    {
       "titulo": "Mira el penal que le atajó Castellón a Romero en el Colo Colo-U y la expulsión de Alarcón en la final de la Copa Chile",
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/13/1219861/penal-gabriel-castellon-maximilianoromero-copachile.html",
@@ -120,6 +114,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-uc-y-everton-cierran-la-temporada-buscando-el-anhelado-chile-4-para/2026-12-13/144239.html",
       "fecha_publicacion": "2026-12-13 144239"
+    },
+    {
+      "titulo": "Palmarés de la Copa Chile: La U conquistó su séptimo título tras ganar la final a Colo Colo",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/palmares-de-la-copa-chile-la-u-conquisto-su-septimo-titulo-tras-ganar/2026-12-13/140254.html",
+      "fecha_publicacion": "2026-12-13 140254"
     }
   ]
 }
