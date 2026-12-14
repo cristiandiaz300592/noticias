@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-14T13:30:29.806023+00:00",
+  "actualizado": "2026-12-14T14:00:36.425524+00:00",
   "noticias": [
+    {
+      "titulo": "Eduardo Álamos anunció queja contra el arbitraje de Garay pese al título de la U",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/eduardo-alamos-anuncio-queja-contra-el-arbitraje-de-garay-pese-al-titulo/2026-12-14/104644.html",
+      "fecha_publicacion": "2026-12-14 104644"
+    },
     {
       "titulo": "Arturo Vidal tras caer en la Copa Chile ante la U: \"No empaña el año que tuvimos\"",
       "fuente": "Cooperativa",
@@ -114,12 +120,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/la-u-golpea-a-colo-colo-y-toma-ventaja-en-la-final-de-copa-chile-asi-fue-el-golazo-de-agustin-arce.shtml",
       "fecha_publicacion": "2026-12-13 18:38"
-    },
-    {
-      "titulo": "Copa Chile: Gabriel Castellón se agigantó y le tapó penal a Maxi Romero en el arranque de la final",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/copa-chile-gabriel-castellon-se-agiganto-y-le-tapo-penal-a-maxi-romero-en-el-arranque-de-la-final.shtml",
-      "fecha_publicacion": "2026-12-13 18:19"
     }
   ]
 }
