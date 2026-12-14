@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-14T18:00:41.619351+00:00",
+  "actualizado": "2026-12-14T18:30:30.564450+00:00",
   "noticias": [
+    {
+      "titulo": "[VIDEO] La furia de Vidal por el pase que no le dio Pastrán",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/video-la-furia-de-vidal-por-el-pase-que-no-le-dio-pastran/2026-12-14/151934.html",
+      "fecha_publicacion": "2026-12-14 151934"
+    },
+    {
+      "titulo": "De Tezanos lapidó a Marcelo Díaz por video burlándose de Colo Colo y pide sanción: \"Esto es gravísimo\"",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/14/de-tezanos-lapido-a-marcelo-diaz-por-video-burlandose-de-colo-colo-y-pide-sancion-esto-es-gravisimo.shtml",
+      "fecha_publicacion": "2026-12-14 15:01"
+    },
+    {
+      "titulo": "San Luis es de Primera: Revisa todos los ascensos y descensos de la máxima categoría del fútbol chileno",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/14/1219900/ascensos-descensos-primera-chile-historial.html",
+      "fecha_publicacion": "2026-12-14 14:55"
+    },
     {
       "titulo": "Mosa por penales fallados ante la U: Maradona, Messi y Ronaldo han errado y no pasa nada",
       "fuente": "Cooperativa",
@@ -102,24 +120,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/de-las-criticas-a-la-gloria-el-desahogo-de-castellon-tras-ser-el-heroe-de-la-u-campeon-de-copa-chile.shtml",
       "fecha_publicacion": "2026-12-13 21:20"
-    },
-    {
-      "titulo": "En una final de infarto: así fue el penal decisivo que le dio a La U el título de la Copa Chile 2026",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/en-una-final-de-infarto-asi-fue-el-penal-decisivo-que-le-dio-a-la-u-el-titulo-de-la-copa-chile-2026.shtml",
-      "fecha_publicacion": "2026-12-13 20:56"
-    },
-    {
-      "titulo": "Fiesta azul en Rancagua: La U vence a Colo Colo con un Castellón gigante y es campeón de la Copa Chile",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/fiesta-azul-en-rancagua-la-u-vence-a-colo-colo-con-un-castellon-gigante-y-es-campeon-de-la-copa-chile.shtml",
-      "fecha_publicacion": "2026-12-13 20:26"
-    },
-    {
-      "titulo": "Cobreloa alza la voz por su clausurado estadio: jugadores se unen para defender la localía en Calama",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/cobreloa-alza-la-voz-por-su-clausurado-estadio-jugadores-se-unen-para-defender-la-localia-en-calama.shtml",
-      "fecha_publicacion": "2026-12-13 19:10"
     }
   ]
 }
