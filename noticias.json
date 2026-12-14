@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-14T15:00:37.343853+00:00",
+  "actualizado": "2026-12-14T15:30:30.362017+00:00",
   "noticias": [
+    {
+      "titulo": "\"En finales mandamos nosotros\": La camiseta de la U tras derrotar a Colo Colo",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/en-finales-mandamos-nosotros-la-camiseta-de-la-u-tras-derrotar-a-colo/2026-12-14/120032.html",
+      "fecha_publicacion": "2026-12-14 120032"
+    },
     {
       "titulo": "[VIDEO] El contragolpe que desperdició Pastrán en el último minuto de la Copa Chile",
       "fuente": "Cooperativa",
@@ -26,22 +32,16 @@
       "fecha_publicacion": "2026-12-14 112801"
     },
     {
-      "titulo": "Universidad de Chile cumple 15 años de su histórica consagración invicta en la Copa Sudamericana",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/universidad-de-chile-cumple-15-anos-de-su-historica-consagracion-invicta/2026-12-14/111347.html",
-      "fecha_publicacion": "2026-12-14 111347"
-    },
-    {
       "titulo": "Eduardo Álamos anunció queja contra el arbitraje de Garay pese al título de la U",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/eduardo-alamos-anuncio-queja-contra-el-arbitraje-de-garay-pese-al-titulo/2026-12-14/104644.html",
       "fecha_publicacion": "2026-12-14 104644"
     },
     {
-      "titulo": "Castellón tras brillar en la final de la Copa Chile ante Colo Colo: \"Siempre el trabajo premia\"",
+      "titulo": "Arturo Vidal tras caer en la Copa Chile ante la U: \"No empaña el año que tuvimos\"",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/castellon-tras-brillar-en-la-final-de-la-copa-chile-ante-colo-colo/2026-12-14/100105.html",
-      "fecha_publicacion": "2026-12-14 100105"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/arturo-vidal-tras-caer-en-la-copa-chile-ante-la-u-no-empana-el-ano-que/2026-12-14/101811.html",
+      "fecha_publicacion": "2026-12-14 101811"
     },
     {
       "titulo": "Díaz: \"Fue un broche de oro, aunque quisieron cagarnos\"",
@@ -92,12 +92,6 @@
       "fecha_publicacion": "2026-12-13 220612"
     },
     {
-      "titulo": "Fernando Gago tras alzar la Copa Chile: Las finales se ganan",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/fernando-gago-tras-alzar-la-copa-chile-las-finales-se-ganan/2026-12-13/215151.html",
-      "fecha_publicacion": "2026-12-13 215151"
-    },
-    {
       "titulo": "Apareció Castrilli: exjefe de árbitros de la ANFP cuestionó autoridad de Garay en final de Copa Chile",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/aparecio-castrilli-exjefe-de-arbitros-de-la-anfp-cuestiono-autoridad-de-garay-en-final-de-copa-chile.shtml",
@@ -120,6 +114,12 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/en-una-final-de-infarto-asi-fue-el-penal-decisivo-que-le-dio-a-la-u-el-titulo-de-la-copa-chile-2026.shtml",
       "fecha_publicacion": "2026-12-13 20:56"
+    },
+    {
+      "titulo": "Fiesta azul en Rancagua: La U vence a Colo Colo con un Castellón gigante y es campeón de la Copa Chile",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/fiesta-azul-en-rancagua-la-u-vence-a-colo-colo-con-un-castellon-gigante-y-es-campeon-de-la-copa-chile.shtml",
+      "fecha_publicacion": "2026-12-13 20:26"
     }
   ]
 }
