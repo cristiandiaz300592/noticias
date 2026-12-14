@@ -1,17 +1,11 @@
 {
-  "actualizado": "2026-12-14T17:00:32.161204+00:00",
+  "actualizado": "2026-12-14T17:30:41.422138+00:00",
   "noticias": [
     {
       "titulo": "Mosa por penales fallados ante la U: Maradona, Messi y Ronaldo han errado y no pasa nada",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/mosa-por-penales-fallados-ante-la-u-maradona-messi-y-ronaldo-han/2026-12-14/132537.html",
       "fecha_publicacion": "2026-12-14 132537"
-    },
-    {
-      "titulo": "\"En finales mandamos nosotros\": La camiseta de la U tras derrotar a Colo Colo",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/en-finales-mandamos-nosotros-la-camiseta-de-la-u-tras-derrotar-a-colo/2026-12-14/120032.html",
-      "fecha_publicacion": "2026-12-14 120032"
     },
     {
       "titulo": "Javier Correa respondió a las burlas desde la U",
@@ -120,6 +114,12 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/fiesta-azul-en-rancagua-la-u-vence-a-colo-colo-con-un-castellon-gigante-y-es-campeon-de-la-copa-chile.shtml",
       "fecha_publicacion": "2026-12-13 20:26"
+    },
+    {
+      "titulo": "Cobreloa alza la voz por su clausurado estadio: jugadores se unen para defender la localía en Calama",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/13/cobreloa-alza-la-voz-por-su-clausurado-estadio-jugadores-se-unen-para-defender-la-localia-en-calama.shtml",
+      "fecha_publicacion": "2026-12-13 19:10"
     }
   ]
 }
