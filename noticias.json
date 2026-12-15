@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-15T21:30:31.921947+00:00",
+  "actualizado": "2026-12-15T22:00:30.763314+00:00",
   "noticias": [
+    {
+      "titulo": "Azul Azul sostuvo reunión sobre anhelo del estadio para la U con alcalde de Lampa",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/azul-azul-sostuvo-reunion-sobre-anhelo-del-estadio-para-la-u-con-alcalde/2026-12-15/182655.html",
+      "fecha_publicacion": "2026-12-15 182655"
+    },
     {
       "titulo": "Tras dejar La Serena: Felipe Gutiérrez llega al puerto y dirigirá a Wanderers en el Ascenso",
       "fuente": "BioBioChile",
@@ -96,12 +102,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/15/el-round-de-barticciotto-con-rivarola-por-clasico-se-quejan-hasta-cuando-ganan-son-increibles.shtml",
       "fecha_publicacion": "2026-12-15 09:17"
-    },
-    {
-      "titulo": "Vozinha: Muchas personas y empresas quisieron aprovecharse de mí tras el Mundial",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/vozinha-muchas-personas-y-empresas-quisieron-aprovecharse-de-mi-tras-el/2026-12-15/081744.html",
-      "fecha_publicacion": "2026-12-15 081744"
     }
   ]
 }
