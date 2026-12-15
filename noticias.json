@@ -1,11 +1,29 @@
 {
-  "actualizado": "2026-12-15T12:00:34.509503+00:00",
+  "actualizado": "2026-12-15T12:30:31.267956+00:00",
   "noticias": [
+    {
+      "titulo": "El ’round’ de Barticciotto con Rivarola por clásico: \"¡Se quejan hasta cuando ganan! Son increíbles\"",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/15/el-round-de-barticciotto-con-rivarola-por-clasico-se-quejan-hasta-cuando-ganan-son-increibles.shtml",
+      "fecha_publicacion": "2026-12-15 09:17"
+    },
+    {
+      "titulo": "Formalizaron a sujeto que incendió ciprés centenario con en Puerto Natales durante festejos de la...",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/formalizaron-a-sujeto-que-incendio-cipres-centenario-con-en-puerto/2026-12-15/091512.html",
+      "fecha_publicacion": "2026-12-15 091512"
+    },
     {
       "titulo": "Vozinha: Muchas personas y empresas quisieron aprovecharse de mí tras el Mundial",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/vozinha-muchas-personas-y-empresas-quisieron-aprovecharse-de-mi-tras-el/2026-12-15/081744.html",
       "fecha_publicacion": "2026-12-15 081744"
+    },
+    {
+      "titulo": "El futuro de Humberto Suazo en el aire: Las ofertas que tendría si no sigue en San Luis",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/15/1219989/humberto-suazo-ofertas-sanluis-monterrey.html",
+      "fecha_publicacion": "2026-12-15 07:40"
     },
     {
       "titulo": "Deportes La Serena oficializó la salida del técnico Felipe Gutiérrez",
@@ -44,12 +62,6 @@
       "fecha_publicacion": "2026-12-14 22:37"
     },
     {
-      "titulo": "Everton logró un triunfazo ante la UC y se metió en la Copa Libertadores",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/everton-logro-un-triunfazo-ante-la-uc-y-se-metio-en-la-copa-libertadores/2026-12-14/220752.html",
-      "fecha_publicacion": "2026-12-14 220752"
-    },
-    {
       "titulo": "Everton sorprendió y silenció el Claro Arena: le ganó a Católica con 10 y jugará la Copa Libertadores",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/14/everton-sorprendio-y-silencio-el-claro-arena-le-gano-a-catolica-con-10-y-jugara-la-copa-libertadores.shtml",
@@ -62,28 +74,10 @@
       "fecha_publicacion": "2026-12-14 20:14"
     },
     {
-      "titulo": "\"Ofertas vergonzosas\": Facundo Velazco dispara fuerte contra la dirigencia de Cobreloa tras no renovar",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/14/1219968/facundo-velazco-cobreloa-renovacion.html",
-      "fecha_publicacion": "2026-12-14 19:02"
-    },
-    {
       "titulo": "Marcelo Díaz reaccionó a dura crítica de De Tezanos: lanzó firme defensa de polémica burla a Colo Colo",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/14/marcelo-diaz-reacciono-a-dura-critica-de-de-tezanos-lanzo-firme-defensa-de-polemica-burla-a-colo-colo.shtml",
       "fecha_publicacion": "2026-12-14 18:52"
-    },
-    {
-      "titulo": "Esposa de Claudio Aquino confirmó su salida de Colo Colo: Nos vamos con el corazón destrozado",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/esposa-de-claudio-aquino-confirmo-su-salida-de-colo-colo-nos-vamos-con/2026-12-14/182414.html",
-      "fecha_publicacion": "2026-12-14 182414"
-    },
-    {
-      "titulo": "Colo Colo estaría cerca de sellar el retorno de Claudio Baeza y Claudio Aquino abordó su futuro: \"Nadie habló conmigo\"",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/14/1219960/colocolo-claudio-baeza-aquino.html",
-      "fecha_publicacion": "2026-12-14 17:55"
     },
     {
       "titulo": "Universidad Católica vs Everton por el \"Chile 4\" a Libertadores: a qué hora juegan y dónde verlo",
@@ -110,16 +104,22 @@
       "fecha_publicacion": "2026-12-14 15:01"
     },
     {
+      "titulo": "Assadi festejó Copa Chile de la U y destacó a Charles Aránguiz",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/assadi-festejo-copa-chile-de-la-u-y-destaco-a-charles-aranguiz/2026-12-14/113056.html",
+      "fecha_publicacion": "2026-12-14 113056"
+    },
+    {
       "titulo": "Colo Colo despidió la temporada tras derrota ante la U con mensaje a sus hinchas",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-despidio-la-temporada-tras-derrota-ante-la-u-con-mensaje-a-sus/2026-12-14/112801.html",
       "fecha_publicacion": "2026-12-14 112801"
     },
     {
-      "titulo": "Díaz: \"Fue un broche de oro, aunque quisieron cagarnos\"",
+      "titulo": "Arturo Vidal tras caer en la Copa Chile ante la U: \"No empaña el año que tuvimos\"",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/diaz-fue-un-broche-de-oro-aunque-quisieron-cagarnos/2026-12-14/094252.html",
-      "fecha_publicacion": "2026-12-14 094252"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/arturo-vidal-tras-caer-en-la-copa-chile-ante-la-u-no-empana-el-ano-que/2026-12-14/101811.html",
+      "fecha_publicacion": "2026-12-14 101811"
     }
   ]
 }
