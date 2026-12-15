@@ -1,11 +1,29 @@
 {
-  "actualizado": "2026-12-15T01:00:33.809822+00:00",
+  "actualizado": "2026-12-15T01:30:29.844647+00:00",
   "noticias": [
+    {
+      "titulo": "Everton logró un triunfazo ante la UC y se metió en la Copa Libertadores",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/everton-logro-un-triunfazo-ante-la-uc-y-se-metio-en-la-copa-libertadores/2026-12-14/220752.html",
+      "fecha_publicacion": "2026-12-14 220752"
+    },
     {
       "titulo": "Everton sorprendió y silenció el Claro Arena: le ganó a Católica con 10 y jugará la Copa Libertadores",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/14/everton-sorprendio-y-silencio-el-claro-arena-le-gano-a-catolica-con-10-y-jugara-la-copa-libertadores.shtml",
       "fecha_publicacion": "2026-12-14 21:58"
+    },
+    {
+      "titulo": "[VIDEOS] El empate de la UC duró nada: Everton liquidó con dos golazos de Soto",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/videos-el-empate-de-la-uc-duro-nada-everton-liquido-con-dos-golazos/2026-12-14/214535.html",
+      "fecha_publicacion": "2026-12-14 214535"
+    },
+    {
+      "titulo": "Javier Correa: No tengo nada contra los periodistas, es parte del show",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/javier-correa-no-tengo-nada-contra-los-periodistas-es-parte-del-show/2026-12-14/214008.html",
+      "fecha_publicacion": "2026-12-14 214008"
     },
     {
       "titulo": "[VIDEO] Montiel golpeó a la UC con una \"palomita\" que acercó a Everton hacia la Libertadores",
@@ -50,9 +68,9 @@
       "fecha_publicacion": "2026-12-14 161440"
     },
     {
-      "titulo": "[Radio en vivo🎙] Everton vence a la UC en la definición del \"Chile 4\" para la Copa Libertadores",
+      "titulo": "[Radio en vivo🎙] Everton venció a la UC en la definición del \"Chile 4\" para la Copa Libertadores",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/radio-en-vivo-everton-vence-a-la-uc-en-la-definicion-del-chile-4/2026-12-14/160751.html",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/radio-en-vivo-everton-vencio-a-la-uc-en-la-definicion-del-chile-4/2026-12-14/160751.html",
       "fecha_publicacion": "2026-12-14 160751"
     },
     {
@@ -68,16 +86,16 @@
       "fecha_publicacion": "2026-12-14 15:39"
     },
     {
+      "titulo": "Jugadora de Colo Colo Isidora Olave lanzó fuerte respuesta a Marcelo Díaz",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/jugadora-de-colo-colo-isidora-olave-lanzo-fuerte-respuesta-a-marcelo-diaz/2026-12-14/152759.html",
+      "fecha_publicacion": "2026-12-14 152759"
+    },
+    {
       "titulo": "De Tezanos lapidó a Marcelo Díaz por video burlándose de Colo Colo y pide sanción: \"Esto es gravísimo\"",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/14/de-tezanos-lapido-a-marcelo-diaz-por-video-burlandose-de-colo-colo-y-pide-sancion-esto-es-gravisimo.shtml",
       "fecha_publicacion": "2026-12-14 15:01"
-    },
-    {
-      "titulo": "San Luis es de Primera: Revisa todos los ascensos y descensos de la máxima categoría del fútbol chileno",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/14/1219900/ascensos-descensos-primera-chile-historial.html",
-      "fecha_publicacion": "2026-12-14 14:55"
     },
     {
       "titulo": "Mosa por penales fallados ante la U: Maradona, Messi y Ronaldo han errado y no pasa nada",
@@ -102,24 +120,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-despidio-la-temporada-tras-derrota-ante-la-u-con-mensaje-a-sus/2026-12-14/112801.html",
       "fecha_publicacion": "2026-12-14 112801"
-    },
-    {
-      "titulo": "Arturo Vidal tras caer en la Copa Chile ante la U: \"No empaña el año que tuvimos\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/arturo-vidal-tras-caer-en-la-copa-chile-ante-la-u-no-empana-el-ano-que/2026-12-14/101811.html",
-      "fecha_publicacion": "2026-12-14 101811"
-    },
-    {
-      "titulo": "Castellón tras brillar en la final de la Copa Chile ante Colo Colo: \"Siempre el trabajo premia\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/castellon-tras-brillar-en-la-final-de-la-copa-chile-ante-colo-colo/2026-12-14/100105.html",
-      "fecha_publicacion": "2026-12-14 100105"
-    },
-    {
-      "titulo": "Díaz: \"Fue un broche de oro, aunque quisieron cagarnos\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/diaz-fue-un-broche-de-oro-aunque-quisieron-cagarnos/2026-12-14/094252.html",
-      "fecha_publicacion": "2026-12-14 094252"
     }
   ]
 }
