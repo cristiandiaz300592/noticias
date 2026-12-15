@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-15T19:00:32.049617+00:00",
+  "actualizado": "2026-12-15T19:30:29.569425+00:00",
   "noticias": [
+    {
+      "titulo": "¿Dedicado a la U? El mensaje de Colo Colo en redes que no pasó desapercibido",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/dedicado-a-la-u-el-mensaje-de-colo-colo-en-redes-que-no-paso/2026-12-15/161137.html",
+      "fecha_publicacion": "2026-12-15 161137"
+    },
+    {
+      "titulo": "Mientras la UC vive una poda, Buljubasich asume desafío en el extranjero y tendrá que definir el futuro de un ex Colo Colo",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/15/1220058/buljubasich-catolica-rosario.html",
+      "fecha_publicacion": "2026-12-15 16:02"
+    },
     {
       "titulo": "Colo Colo alcanzó un acuerdo con Arnaldo Castillo",
       "fuente": "Cooperativa",
@@ -86,12 +98,6 @@
       "fecha_publicacion": "2026-12-15 09:17"
     },
     {
-      "titulo": "Formalizaron a sujeto que incendió ciprés centenario con en Puerto Natales durante festejos de la U",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/formalizaron-a-sujeto-que-incendio-cipres-centenario-con-en-puerto/2026-12-15/091512.html",
-      "fecha_publicacion": "2026-12-15 091512"
-    },
-    {
       "titulo": "Vozinha: Muchas personas y empresas quisieron aprovecharse de mí tras el Mundial",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/vozinha-muchas-personas-y-empresas-quisieron-aprovecharse-de-mi-tras-el/2026-12-15/081744.html",
@@ -114,12 +120,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/14/everton-sorprendio-y-silencio-el-claro-arena-le-gano-a-catolica-con-10-y-jugara-la-copa-libertadores.shtml",
       "fecha_publicacion": "2026-12-14 21:58"
-    },
-    {
-      "titulo": "Tras histórico debut de la distancia completa en Chile: Ironman de Valdivia confirma regreso para 2027",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/mas-deportes/2026/12/14/tras-historico-debut-de-la-distancia-completa-en-chile-ironman-de-valdivia-confirma-regreso-para-2027.shtml",
-      "fecha_publicacion": "2026-12-14 20:14"
     }
   ]
 }
