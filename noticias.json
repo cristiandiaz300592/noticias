@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-15T01:30:29.844647+00:00",
+  "actualizado": "2026-12-15T02:00:34.413638+00:00",
   "noticias": [
+    {
+      "titulo": "Crack de Colo Colo femenino le respondió con todo a Marcelo Díaz tras polémico video contra el Cacique",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/14/crack-de-colo-colo-femenino-le-respondio-con-todo-a-marcelo-diaz-tras-polemico-video-contra-el-cacique.shtml",
+      "fecha_publicacion": "2026-12-14 22:37"
+    },
+    {
+      "titulo": "Asta-Buruaga y Montes se pelearon con un hincha tras la caída de la UC por el \"Chile 4\" de Libertadores",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/asta-buruaga-y-montes-se-pelearon-con-un-hincha-tras-la-caida-de-la-uc/2026-12-14/222703.html",
+      "fecha_publicacion": "2026-12-14 222703"
+    },
     {
       "titulo": "Everton logró un triunfazo ante la UC y se metió en la Copa Libertadores",
       "fuente": "Cooperativa",
@@ -24,12 +36,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/javier-correa-no-tengo-nada-contra-los-periodistas-es-parte-del-show/2026-12-14/214008.html",
       "fecha_publicacion": "2026-12-14 214008"
-    },
-    {
-      "titulo": "[VIDEO] Montiel golpeó a la UC con una \"palomita\" que acercó a Everton hacia la Libertadores",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/video-montiel-golpeo-a-la-uc-con-una-palomita-que-acerco-a-everton/2026-12-14/204050.html",
-      "fecha_publicacion": "2026-12-14 204050"
     },
     {
       "titulo": "Tras histórico debut de la distancia completa en Chile: Ironman de Valdivia confirma regreso para 2027",
@@ -114,12 +120,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/assadi-festejo-copa-chile-de-la-u-y-destaco-a-charles-aranguiz/2026-12-14/113056.html",
       "fecha_publicacion": "2026-12-14 113056"
-    },
-    {
-      "titulo": "Colo Colo despidió la temporada tras derrota ante la U con mensaje a sus hinchas",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-despidio-la-temporada-tras-derrota-ante-la-u-con-mensaje-a-sus/2026-12-14/112801.html",
-      "fecha_publicacion": "2026-12-14 112801"
     }
   ]
 }
