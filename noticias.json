@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-14T23:30:28.508533+00:00",
+  "actualizado": "2026-12-15T00:00:34.700578+00:00",
   "noticias": [
+    {
+      "titulo": "[VIDEO] Montiel golpeó a la UC con una \"palomita\" que acercó a Everton hacia la Libertadores",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/video-montiel-golpeo-a-la-uc-con-una-palomita-que-acerco-a-everton/2026-12-14/204050.html",
+      "fecha_publicacion": "2026-12-14 204050"
+    },
+    {
+      "titulo": "Tras histórico debut de la distancia completa en Chile: Ironman de Valdivia confirma regreso para 2027",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/mas-deportes/2026/12/14/tras-historico-debut-de-la-distancia-completa-en-chile-ironman-de-valdivia-confirma-regreso-para-2027.shtml",
+      "fecha_publicacion": "2026-12-14 20:14"
+    },
     {
       "titulo": "\"Ofertas vergonzosas\": Facundo Velazco dispara fuerte contra la dirigencia de Cobreloa tras no renovar",
       "fuente": "Emol",
@@ -32,9 +44,9 @@
       "fecha_publicacion": "2026-12-14 161440"
     },
     {
-      "titulo": "[Radio en vivo🎙] U. Católica y Everton definen el \"Chile 4\" para la Copa Libertadores",
+      "titulo": "[Radio en vivo🎙] Everton vence a la UC en la definición del \"Chile 4\" para la Copa Libertadores",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/radio-en-vivo-u-catolica-y-everton-definen-el-chile-4-para-la-copa/2026-12-14/160751.html",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/radio-en-vivo-everton-vence-a-la-uc-en-la-definicion-del-chile-4/2026-12-14/160751.html",
       "fecha_publicacion": "2026-12-14 160751"
     },
     {
@@ -108,12 +120,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/marcelo-diaz-dedico-cantico-a-colo-colo-hijos-de-pinera-y-nietos-del/2026-12-14/084618.html",
       "fecha_publicacion": "2026-12-14 084618"
-    },
-    {
-      "titulo": "Garay fue protagonista de los memes tras el triunfo de la U sobre Colo Colo en la final de Copa Chile",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/garay-fue-protagonista-de-los-memes-tras-el-triunfo-de-la-u-sobre-colo/2026-12-13/213243.html",
-      "fecha_publicacion": "2026-12-13 213243"
     }
   ]
 }
