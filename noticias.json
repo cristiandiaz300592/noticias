@@ -1,23 +1,11 @@
 {
-  "actualizado": "2026-12-15T14:30:28.390267+00:00",
+  "actualizado": "2026-12-15T15:00:43.621103+00:00",
   "noticias": [
     {
       "titulo": "Garnero explicó su salida de la UC: \"Entendía que no había mucho interés\"",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/garnero-explico-su-salida-de-la-uc-entendia-que-no-habia-mucho/2026-12-15/111700.html",
       "fecha_publicacion": "2026-12-15 111700"
-    },
-    {
-      "titulo": "Universidad Católica oficializó el fin del ciclo de Daniel Garnero",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-oficializo-el-fin-del-ciclo-de-daniel-garnero/2026-12-15/101107.html",
-      "fecha_publicacion": "2026-12-15 101107"
-    },
-    {
-      "titulo": "Rivarola tras la Copa Chile de la U ante Colo Colo: \"Dámela 10 veces antes que ganar un torneo\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/rivarola-tras-la-copa-chile-de-la-u-ante-colo-colo-damela-10-veces/2026-12-15/100507.html",
-      "fecha_publicacion": "2026-12-15 100507"
     },
     {
       "titulo": "Los rivales que pueden tener Coquimbo y Everton en la Libertadores 2027",
@@ -74,12 +62,6 @@
       "fecha_publicacion": "2026-12-14 23:04"
     },
     {
-      "titulo": "Ciclo terminado: Daniel Garnero se despidió del plantel de la UC",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/ciclo-terminado-daniel-garnero-se-despidio-del-plantel-de-la-uc/2026-12-14/225437.html",
-      "fecha_publicacion": "2026-12-14 225437"
-    },
-    {
       "titulo": "Crack de Colo Colo femenino le respondió con todo a Marcelo Díaz tras polémico video contra el Cacique",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/14/crack-de-colo-colo-femenino-le-respondio-con-todo-a-marcelo-diaz-tras-polemico-video-contra-el-cacique.shtml",
@@ -120,6 +102,24 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/14/chile-4-las-razones-de-u-catolica-y-everton-para-quedarse-con-ultimo-boleto-a-copa-libertadores.shtml",
       "fecha_publicacion": "2026-12-14 15:39"
+    },
+    {
+      "titulo": "Jugadora de Colo Colo Isidora Olave lanzó fuerte respuesta a Marcelo Díaz",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/jugadora-de-colo-colo-isidora-olave-lanzo-fuerte-respuesta-a-marcelo-diaz/2026-12-14/152759.html",
+      "fecha_publicacion": "2026-12-14 152759"
+    },
+    {
+      "titulo": "Arturo Vidal tras caer en la Copa Chile ante la U: \"No empaña el año que tuvimos\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/arturo-vidal-tras-caer-en-la-copa-chile-ante-la-u-no-empana-el-ano-que/2026-12-14/101811.html",
+      "fecha_publicacion": "2026-12-14 101811"
+    },
+    {
+      "titulo": "Marcelo Díaz dedicó cántico a Colo Colo: Hijos de Piñera y nietos del general",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/marcelo-diaz-dedico-cantico-a-colo-colo-hijos-de-pinera-y-nietos-del/2026-12-14/084618.html",
+      "fecha_publicacion": "2026-12-14 084618"
     }
   ]
 }
