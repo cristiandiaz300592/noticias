@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T20:00:35.157937+00:00",
+  "actualizado": "2026-12-15T20:30:32.058563+00:00",
   "noticias": [
     {
       "titulo": "Ei dilema de la familia Villegas tras el ascenso de San Luis a Primera",
@@ -44,6 +44,12 @@
       "fecha_publicacion": "2026-12-15 134428"
     },
     {
+      "titulo": "Zampedri: Este año el plantel estuvo al debe",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/zampedri-este-ano-el-plantel-estuvo-al-debe/2026-12-15/130529.html",
+      "fecha_publicacion": "2026-12-15 130529"
+    },
+    {
       "titulo": "Felipe Gutiérrez es anunciado como nuevo DT de Santiago Wanderers",
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/15/1220044/felipe-gutierrez-santiago-wanderers-dt.html",
@@ -74,18 +80,6 @@
       "fecha_publicacion": "2026-12-15 12:03"
     },
     {
-      "titulo": "Garnero explicó su salida de la UC: \"Entendía que no había mucho interés\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/garnero-explico-su-salida-de-la-uc-entendia-que-no-habia-mucho/2026-12-15/111700.html",
-      "fecha_publicacion": "2026-12-15 111700"
-    },
-    {
-      "titulo": "Universidad Católica oficializó el fin del ciclo de Daniel Garnero",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-oficializo-el-fin-del-ciclo-de-daniel-garnero/2026-12-15/101107.html",
-      "fecha_publicacion": "2026-12-15 101107"
-    },
-    {
       "titulo": "Rivarola tras la Copa Chile de la U ante Colo Colo: \"Dámela 10 veces antes que ganar un torneo\"",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/rivarola-tras-la-copa-chile-de-la-u-ante-colo-colo-damela-10-veces/2026-12-15/100507.html",
@@ -114,12 +108,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/14/tension-en-catolica-asta-buruaga-se-descontrola-y-encara-a-hincha-tras-duro-traspie-ante-everton.shtml",
       "fecha_publicacion": "2026-12-14 23:04"
-    },
-    {
-      "titulo": "Crack de Colo Colo femenino le respondió con todo a Marcelo Díaz tras polémico video contra el Cacique",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/14/crack-de-colo-colo-femenino-le-respondio-con-todo-a-marcelo-diaz-tras-polemico-video-contra-el-cacique.shtml",
-      "fecha_publicacion": "2026-12-14 22:37"
     }
   ]
 }
