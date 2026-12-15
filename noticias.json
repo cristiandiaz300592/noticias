@@ -1,11 +1,35 @@
 {
-  "actualizado": "2026-12-15T15:00:43.621103+00:00",
+  "actualizado": "2026-12-15T15:30:27.705109+00:00",
   "noticias": [
+    {
+      "titulo": "La Roja sub 20 logró un meritorio empate en su visita a Uruguay",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/la-roja-sub-20-logro-un-meritorio-empate-en-su-visita-a-uruguay/2026-12-15/122541.html",
+      "fecha_publicacion": "2026-12-15 122541"
+    },
+    {
+      "titulo": "Maximiliano Romero se alzó como goleador de la Copa Chile",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/maximiliano-romero-se-alzo-como-goleador-de-la-copa-chile/2026-12-15/120621.html",
+      "fecha_publicacion": "2026-12-15 120621"
+    },
+    {
+      "titulo": "Arnaldo Castillo, el goleador que tuvo \"pensamientos suicidas\" y que sería el primer refuerzo de Colo Colo para 2027",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/15/1220002/arnaldo-castillo-refuerzo-colocolo.html",
+      "fecha_publicacion": "2026-12-15 12:03"
+    },
     {
       "titulo": "Garnero explicó su salida de la UC: \"Entendía que no había mucho interés\"",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/garnero-explico-su-salida-de-la-uc-entendia-que-no-habia-mucho/2026-12-15/111700.html",
       "fecha_publicacion": "2026-12-15 111700"
+    },
+    {
+      "titulo": "Universidad Católica oficializó el fin del ciclo de Daniel Garnero",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-oficializo-el-fin-del-ciclo-de-daniel-garnero/2026-12-15/101107.html",
+      "fecha_publicacion": "2026-12-15 101107"
     },
     {
       "titulo": "Los rivales que pueden tener Coquimbo y Everton en la Libertadores 2027",
@@ -96,30 +120,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/servicios/toma-nota/2026/12/14/universidad-catolica-vs-everton-por-el-chile-4-a-libertadores-a-que-hora-juegan-y-donde-verlo.shtml",
       "fecha_publicacion": "2026-12-14 15:58"
-    },
-    {
-      "titulo": "Chile 4: las razones de U. Católica y Everton para quedarse con último boleto a Copa Libertadores",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/14/chile-4-las-razones-de-u-catolica-y-everton-para-quedarse-con-ultimo-boleto-a-copa-libertadores.shtml",
-      "fecha_publicacion": "2026-12-14 15:39"
-    },
-    {
-      "titulo": "Jugadora de Colo Colo Isidora Olave lanzó fuerte respuesta a Marcelo Díaz",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/jugadora-de-colo-colo-isidora-olave-lanzo-fuerte-respuesta-a-marcelo-diaz/2026-12-14/152759.html",
-      "fecha_publicacion": "2026-12-14 152759"
-    },
-    {
-      "titulo": "Arturo Vidal tras caer en la Copa Chile ante la U: \"No empaña el año que tuvimos\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/arturo-vidal-tras-caer-en-la-copa-chile-ante-la-u-no-empana-el-ano-que/2026-12-14/101811.html",
-      "fecha_publicacion": "2026-12-14 101811"
-    },
-    {
-      "titulo": "Marcelo Díaz dedicó cántico a Colo Colo: Hijos de Piñera y nietos del general",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/marcelo-diaz-dedico-cantico-a-colo-colo-hijos-de-pinera-y-nietos-del/2026-12-14/084618.html",
-      "fecha_publicacion": "2026-12-14 084618"
     }
   ]
 }
