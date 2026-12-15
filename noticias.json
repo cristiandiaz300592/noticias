@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-15T19:30:29.569425+00:00",
+  "actualizado": "2026-12-15T20:00:35.157937+00:00",
   "noticias": [
+    {
+      "titulo": "Ei dilema de la familia Villegas tras el ascenso de San Luis a Primera",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/15/1220034/dilema-familia-villegas-ascenso-sanluis.html",
+      "fecha_publicacion": "2026-12-15 16:45"
+    },
     {
       "titulo": "¿Dedicado a la U? El mensaje de Colo Colo en redes que no pasó desapercibido",
       "fuente": "Cooperativa",
@@ -114,12 +120,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/14/crack-de-colo-colo-femenino-le-respondio-con-todo-a-marcelo-diaz-tras-polemico-video-contra-el-cacique.shtml",
       "fecha_publicacion": "2026-12-14 22:37"
-    },
-    {
-      "titulo": "Everton sorprendió y silenció el Claro Arena: le ganó a Católica con 10 y jugará la Copa Libertadores",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/14/everton-sorprendio-y-silencio-el-claro-arena-le-gano-a-catolica-con-10-y-jugara-la-copa-libertadores.shtml",
-      "fecha_publicacion": "2026-12-14 21:58"
     }
   ]
 }
