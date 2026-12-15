@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T22:00:30.763314+00:00",
+  "actualizado": "2026-12-15T22:30:27.530093+00:00",
   "noticias": [
     {
       "titulo": "Azul Azul sostuvo reunión sobre anhelo del estadio para la U con alcalde de Lampa",
@@ -62,12 +62,6 @@
       "fecha_publicacion": "2026-12-15 130529"
     },
     {
-      "titulo": "Felipe Gutiérrez es anunciado como nuevo DT de Santiago Wanderers",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/15/1220044/felipe-gutierrez-santiago-wanderers-dt.html",
-      "fecha_publicacion": "2026-12-15 12:45"
-    },
-    {
       "titulo": "Universidad Católica informó que once jugadores no siguen para el 2027",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-informo-que-once-jugadores-no-siguen-para-el-2027/2026-12-15/122949.html",
@@ -86,12 +80,6 @@
       "fecha_publicacion": "2026-12-15 120621"
     },
     {
-      "titulo": "Arnaldo Castillo, el goleador que tuvo \"pensamientos suicidas\" y que sería el primer refuerzo de Colo Colo para 2027",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/15/1220002/arnaldo-castillo-refuerzo-colocolo.html",
-      "fecha_publicacion": "2026-12-15 12:03"
-    },
-    {
       "titulo": "El guiño de Charles Aránguiz a su renovación en la U: Espero verte para el centenario",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/el-guino-de-charles-aranguiz-a-su-renovacion-en-la-u-espero-verte-para/2026-12-15/094353.html",
@@ -102,6 +90,12 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/15/el-round-de-barticciotto-con-rivarola-por-clasico-se-quejan-hasta-cuando-ganan-son-increibles.shtml",
       "fecha_publicacion": "2026-12-15 09:17"
+    },
+    {
+      "titulo": "Vozinha: Muchas personas y empresas quisieron aprovecharse de mí tras el Mundial",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/vozinha-muchas-personas-y-empresas-quisieron-aprovecharse-de-mi-tras-el/2026-12-15/081744.html",
+      "fecha_publicacion": "2026-12-15 081744"
     }
   ]
 }
