@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-15T00:30:26.282560+00:00",
+  "actualizado": "2026-12-15T01:00:33.809822+00:00",
   "noticias": [
+    {
+      "titulo": "Everton sorprendió y silenció el Claro Arena: le ganó a Católica con 10 y jugará la Copa Libertadores",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/14/everton-sorprendio-y-silencio-el-claro-arena-le-gano-a-catolica-con-10-y-jugara-la-copa-libertadores.shtml",
+      "fecha_publicacion": "2026-12-14 21:58"
+    },
     {
       "titulo": "[VIDEO] Montiel golpeó a la UC con una \"palomita\" que acercó a Everton hacia la Libertadores",
       "fuente": "Cooperativa",
@@ -114,12 +120,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/diaz-fue-un-broche-de-oro-aunque-quisieron-cagarnos/2026-12-14/094252.html",
       "fecha_publicacion": "2026-12-14 094252"
-    },
-    {
-      "titulo": "Marcelo Díaz dedicó cántico a Colo Colo: Hijos de Piñera y nietos del general",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/marcelo-diaz-dedico-cantico-a-colo-colo-hijos-de-pinera-y-nietos-del/2026-12-14/084618.html",
-      "fecha_publicacion": "2026-12-14 084618"
     }
   ]
 }
