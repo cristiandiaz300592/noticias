@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-15T12:30:31.267956+00:00",
+  "actualizado": "2026-12-15T13:00:35.673760+00:00",
   "noticias": [
+    {
+      "titulo": "El guiño de Charles Aránguiz a su renovación en la U: Espero verte para el centenario",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/el-guino-de-charles-aranguiz-a-su-renovacion-en-la-u-espero-verte-para/2026-12-15/094353.html",
+      "fecha_publicacion": "2026-12-15 094353"
+    },
     {
       "titulo": "El ’round’ de Barticciotto con Rivarola por clásico: \"¡Se quejan hasta cuando ganan! Son increíbles\"",
       "fuente": "BioBioChile",
@@ -50,16 +56,16 @@
       "fecha_publicacion": "2026-12-14 23:04"
     },
     {
-      "titulo": "Ciclo terminado: Daniel Garnero se despidió del plantel de la UC",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/ciclo-terminado-daniel-garnero-se-despidio-del-plantel-de-la-uc/2026-12-14/225437.html",
-      "fecha_publicacion": "2026-12-14 225437"
-    },
-    {
       "titulo": "Crack de Colo Colo femenino le respondió con todo a Marcelo Díaz tras polémico video contra el Cacique",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/14/crack-de-colo-colo-femenino-le-respondio-con-todo-a-marcelo-diaz-tras-polemico-video-contra-el-cacique.shtml",
       "fecha_publicacion": "2026-12-14 22:37"
+    },
+    {
+      "titulo": "Everton logró un triunfazo ante la UC y se metió en la Copa Libertadores",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/everton-logro-un-triunfazo-ante-la-uc-y-se-metio-en-la-copa-libertadores/2026-12-14/220752.html",
+      "fecha_publicacion": "2026-12-14 220752"
     },
     {
       "titulo": "Everton sorprendió y silenció el Claro Arena: le ganó a Católica con 10 y jugará la Copa Libertadores",
@@ -78,6 +84,12 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/14/marcelo-diaz-reacciono-a-dura-critica-de-de-tezanos-lanzo-firme-defensa-de-polemica-burla-a-colo-colo.shtml",
       "fecha_publicacion": "2026-12-14 18:52"
+    },
+    {
+      "titulo": "Esposa de Claudio Aquino confirmó su salida de Colo Colo: Nos vamos con el corazón destrozado",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/esposa-de-claudio-aquino-confirmo-su-salida-de-colo-colo-nos-vamos-con/2026-12-14/182414.html",
+      "fecha_publicacion": "2026-12-14 182414"
     },
     {
       "titulo": "Universidad Católica vs Everton por el \"Chile 4\" a Libertadores: a qué hora juegan y dónde verlo",
@@ -108,18 +120,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/assadi-festejo-copa-chile-de-la-u-y-destaco-a-charles-aranguiz/2026-12-14/113056.html",
       "fecha_publicacion": "2026-12-14 113056"
-    },
-    {
-      "titulo": "Colo Colo despidió la temporada tras derrota ante la U con mensaje a sus hinchas",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-despidio-la-temporada-tras-derrota-ante-la-u-con-mensaje-a-sus/2026-12-14/112801.html",
-      "fecha_publicacion": "2026-12-14 112801"
-    },
-    {
-      "titulo": "Arturo Vidal tras caer en la Copa Chile ante la U: \"No empaña el año que tuvimos\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/arturo-vidal-tras-caer-en-la-copa-chile-ante-la-u-no-empana-el-ano-que/2026-12-14/101811.html",
-      "fecha_publicacion": "2026-12-14 101811"
     }
   ]
 }
