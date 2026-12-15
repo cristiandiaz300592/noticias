@@ -1,11 +1,17 @@
 {
-  "actualizado": "2026-12-15T03:00:30.688263+00:00",
+  "actualizado": "2026-12-15T03:30:25.998022+00:00",
   "noticias": [
     {
       "titulo": "Deportes La Serena oficializó la salida del técnico Felipe Gutiérrez",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/la-serena/deportes-la-serena-oficializo-la-salida-del-tecnico-felipe-gutierrez/2026-12-14/233445.html",
       "fecha_publicacion": "2026-12-14 233445"
+    },
+    {
+      "titulo": "Ribonetto y la clasificación de Everton ante la UC: Lo afrontamos como una final",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/everton/ribonetto-y-la-clasificacion-de-everton-ante-la-uc-lo-afrontamos-como/2026-12-14/232443.html",
+      "fecha_publicacion": "2026-12-14 232443"
     },
     {
       "titulo": "La dura reflexión de Fernando Zampedri: \"No conseguimos nada importante\"",
@@ -104,22 +110,16 @@
       "fecha_publicacion": "2026-12-14 15:01"
     },
     {
-      "titulo": "Mosa por penales fallados ante la U: Maradona, Messi y Ronaldo han errado y no pasa nada",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/mosa-por-penales-fallados-ante-la-u-maradona-messi-y-ronaldo-han/2026-12-14/132537.html",
-      "fecha_publicacion": "2026-12-14 132537"
-    },
-    {
-      "titulo": "Javier Correa respondió a las burlas desde la U",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/javier-correa-respondio-a-las-burlas-desde-la-u/2026-12-14/113701.html",
-      "fecha_publicacion": "2026-12-14 113701"
-    },
-    {
       "titulo": "Assadi festejó Copa Chile de la U y destacó a Charles Aránguiz",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/assadi-festejo-copa-chile-de-la-u-y-destaco-a-charles-aranguiz/2026-12-14/113056.html",
       "fecha_publicacion": "2026-12-14 113056"
+    },
+    {
+      "titulo": "Arturo Vidal tras caer en la Copa Chile ante la U: \"No empaña el año que tuvimos\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/arturo-vidal-tras-caer-en-la-copa-chile-ante-la-u-no-empana-el-ano-que/2026-12-14/101811.html",
+      "fecha_publicacion": "2026-12-14 101811"
     }
   ]
 }
