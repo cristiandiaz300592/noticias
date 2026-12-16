@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-16T15:00:36.912865+00:00",
+  "actualizado": "2026-12-16T15:30:32.625298+00:00",
   "noticias": [
+    {
+      "titulo": "\"Road to Australia\", el novedoso torneo que jugará Tabilo y su gran particularidad; y la decisión de Jarry para 2027",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/16/1220131/roadtoaustralia-alejandrotabilo-nicolas-jarry.html",
+      "fecha_publicacion": "2026-12-16 12:23"
+    },
+    {
+      "titulo": "El desahogo de Lucero: El fútbol siempre te da la oportunidad de volver a sonreír",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/el-desahogo-de-lucero-el-futbol-siempre-te-da-la-oportunidad-de-volver/2026-12-16/121435.html",
+      "fecha_publicacion": "2026-12-16 121435"
+    },
     {
       "titulo": "Difunden nuevo video de Marcelo Díaz cantando contra Colo Colo junto al plantel",
       "fuente": "Cooperativa",
@@ -18,18 +30,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/video-la-u-aprovecho-jugada-de-vargas-y-se-burlo-de-arturo-vidal/2026-12-16/112328.html",
       "fecha_publicacion": "2026-12-16 112328"
-    },
-    {
-      "titulo": "Deportes La Serena arriesga perder la localía en La Portada para la Copa Sudamericana 2027",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/la-serena/deportes-la-serena-arriesga-perder-la-localia-en-la-portada-para-la-copa/2026-12-16/110843.html",
-      "fecha_publicacion": "2026-12-16 110843"
-    },
-    {
-      "titulo": "[VIDEO] Respondió preguntas de pequeños fanáticos: Vozinha reveló quién es su ídolo",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/video-respondio-preguntas-de-pequenos-fanaticos-vozinha-revelo-quien/2026-12-16/104157.html",
-      "fecha_publicacion": "2026-12-16 104157"
     },
     {
       "titulo": "Deportes Limache y San Luis en venta: Villegas confirmó que se desprenderá de clubes en Primera",
@@ -86,22 +86,10 @@
       "fecha_publicacion": "2026-12-15 205555"
     },
     {
-      "titulo": "Azul Azul sostuvo reunión sobre anhelo del estadio para la U con alcalde de Lampa",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/azul-azul-sostuvo-reunion-sobre-anhelo-del-estadio-para-la-u-con-alcalde/2026-12-15/182655.html",
-      "fecha_publicacion": "2026-12-15 182655"
-    },
-    {
       "titulo": "Tras dejar La Serena: Felipe Gutiérrez llega al puerto y dirigirá a Wanderers en el Ascenso",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/15/felipe-gutierrez-firma-en-el-ascenso-tras-dejar-la-serena.shtml",
       "fecha_publicacion": "2026-12-15 17:58"
-    },
-    {
-      "titulo": "Colo Colo alcanzó un acuerdo con Arnaldo Castillo",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-alcanzo-acuerdo-con-arnaldo-castillo/2026-12-15/145728.html",
-      "fecha_publicacion": "2026-12-15 145728"
     },
     {
       "titulo": "Correa arremetió contra reconocido hincha de la U: \"Que vaya a cuidar a sus nietos\"",
@@ -116,10 +104,22 @@
       "fecha_publicacion": "2026-12-15 134428"
     },
     {
+      "titulo": "Zampedri: Este año el plantel estuvo al debe",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/zampedri-este-ano-el-plantel-estuvo-al-debe/2026-12-15/130529.html",
+      "fecha_publicacion": "2026-12-15 130529"
+    },
+    {
       "titulo": "La Roja sub 20 logró un meritorio empate en su visita a Uruguay",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/la-roja-sub-20-logro-un-meritorio-empate-en-su-visita-a-uruguay/2026-12-15/122541.html",
       "fecha_publicacion": "2026-12-15 122541"
+    },
+    {
+      "titulo": "¿Es Vozinha el meta para la Libertadores? El dilema del arco que otra vez aparece en Colo Colo y dónde podrían ir De Paul y Maureira",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/15/1220007/vozinha-colocolo-libertadores-arqueros.html",
+      "fecha_publicacion": "2026-12-15 11:34"
     }
   ]
 }
