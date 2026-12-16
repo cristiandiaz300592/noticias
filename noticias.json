@@ -1,11 +1,17 @@
 {
-  "actualizado": "2026-12-16T12:00:33.754154+00:00",
+  "actualizado": "2026-12-16T12:30:31.671125+00:00",
   "noticias": [
     {
       "titulo": "La Liga de Primera chilena entró al Top 10 en destacado ranking mundial",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-liga-de-primera-chilena-entro-al-top-10-en-destacado-ranking-mundial/2026-12-16/083712.html",
       "fecha_publicacion": "2026-12-16 083712"
+    },
+    {
+      "titulo": "Aparece nuevo video de Marcelo Díaz cantando contra Colo Colo, ahora junto a compañeros de la U",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/16/1220106/marcelodiaz-canticos-copachile-udechile-colocolo.html",
+      "fecha_publicacion": "2026-12-16 08:19"
     },
     {
       "titulo": "Agente de Salomón Rodríguez: No tiene ningún inconveniente en volver a Colo Colo",
@@ -18,6 +24,12 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/16/chupete-dirigira-en-primera-san-luis-confirma-renovacion-de-humberto-suazo-tras-ascenso.shtml",
       "fecha_publicacion": "2026-12-16 07:45"
+    },
+    {
+      "titulo": "La drástica decisión de César Villegas tras el ascenso de San Luis a Primera",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/16/1220102/decision-familia-villegas-sanluis-limache.html",
+      "fecha_publicacion": "2026-12-16 07:21"
     },
     {
       "titulo": "Oficial: San Luis anuncia la continuidad del DT Humberto Suazo",
@@ -38,12 +50,6 @@
       "fecha_publicacion": "2026-12-15 21:36"
     },
     {
-      "titulo": "La respuesta de Vidal a los polémicos dichos de Díaz contra Colo Colo, el \"palo\" de Sanhueza y la reflexión de Jara",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/15/1220087/arturo-vidal-marcelo-diaz-sanhueza.html",
-      "fecha_publicacion": "2026-12-15 21:09"
-    },
-    {
       "titulo": "El gesto de Arturo Vidal a la hinchada de la U que aplaudió Johnny Herrera",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/el-gesto-de-arturo-vidal-a-la-hinchada-de-la-u-que-aplaudio-johnny-herrera/2026-12-15/205555.html",
@@ -54,12 +60,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/everton/ignacio-gonzalez-sembro-dudas-sobre-su-continuidad-en-everton/2026-12-15/194150.html",
       "fecha_publicacion": "2026-12-15 194150"
-    },
-    {
-      "titulo": "Azul Azul sostuvo reunión sobre anhelo del estadio para la U con alcalde de Lampa",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/azul-azul-sostuvo-reunion-sobre-anhelo-del-estadio-para-la-u-con-alcalde/2026-12-15/182655.html",
-      "fecha_publicacion": "2026-12-15 182655"
     },
     {
       "titulo": "Tras dejar La Serena: Felipe Gutiérrez llega al puerto y dirigirá a Wanderers en el Ascenso",
@@ -74,16 +74,10 @@
       "fecha_publicacion": "2026-12-15 145728"
     },
     {
-      "titulo": "’Chupete’ Suazo, Daúd Gazale y más: Sifup confirma 35 exjugadores beneficiados con Fondo de Retiro",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/15/sifup-confirma-35-exjugadores-beneficiados-con-fondo-retiro.shtml",
-      "fecha_publicacion": "2026-12-15 14:50"
-    },
-    {
-      "titulo": "Correa arremetió contra reconocido hincha de la U: \"Que vaya a cuidar a sus nietos\"",
+      "titulo": "Universidad Católica oficializó la salida de Gary Medel",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/correa-arremetio-contra-reconocido-hincha-de-la-u-que-vaya-a-cuidar-a/2026-12-15/135019.html",
-      "fecha_publicacion": "2026-12-15 135019"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-oficializo-la-salida-de-gary-medel/2026-12-15/134428.html",
+      "fecha_publicacion": "2026-12-15 134428"
     },
     {
       "titulo": "Zampedri: Este año el plantel estuvo al debe",
@@ -108,12 +102,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/garnero-explico-su-salida-de-la-uc-entendia-que-no-habia-mucho/2026-12-15/111700.html",
       "fecha_publicacion": "2026-12-15 111700"
-    },
-    {
-      "titulo": "El guiño de Charles Aránguiz a su renovación en la U: Espero verte para el centenario",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/el-guino-de-charles-aranguiz-a-su-renovacion-en-la-u-espero-verte-para/2026-12-15/094353.html",
-      "fecha_publicacion": "2026-12-15 094353"
     },
     {
       "titulo": "Vozinha: Muchas personas y empresas quisieron aprovecharse de mí tras el Mundial",
