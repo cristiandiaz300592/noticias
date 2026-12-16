@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-16T12:38:51.769241+00:00",
+  "actualizado": "2026-12-16T13:00:33.829332+00:00",
   "noticias": [
+    {
+      "titulo": "Deportes Limache y San Luis en venta: Villegas confirmó que se desprenderá de clubes en Primera",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/16/deportes-limache-y-san-luis-en-venta-villegas-confirmo-que-se-desprendera-de-clubes-en-primera.shtml",
+      "fecha_publicacion": "2026-12-16 09:55"
+    },
+    {
+      "titulo": "Tobar citó a Garay tras final de la Copa Chile: \"Su desempeño estuvo por debajo de lo que...",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/tobar-cito-a-garay-tras-final-de-la-copa-chile-su-desempeno-estuvo-por/2026-12-16/094724.html",
+      "fecha_publicacion": "2026-12-16 094724"
+    },
     {
       "titulo": "La Liga de Primera chilena entró al Top 10 en destacado ranking mundial",
       "fuente": "Cooperativa",
@@ -56,10 +68,10 @@
       "fecha_publicacion": "2026-12-15 205555"
     },
     {
-      "titulo": "Ignacio González sembró dudas sobre su continuidad en Everton",
+      "titulo": "Azul Azul sostuvo reunión sobre anhelo del estadio para la U con alcalde de Lampa",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/everton/ignacio-gonzalez-sembro-dudas-sobre-su-continuidad-en-everton/2026-12-15/194150.html",
-      "fecha_publicacion": "2026-12-15 194150"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/azul-azul-sostuvo-reunion-sobre-anhelo-del-estadio-para-la-u-con-alcalde/2026-12-15/182655.html",
+      "fecha_publicacion": "2026-12-15 182655"
     },
     {
       "titulo": "Tras dejar La Serena: Felipe Gutiérrez llega al puerto y dirigirá a Wanderers en el Ascenso",
@@ -72,6 +84,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-alcanzo-acuerdo-con-arnaldo-castillo/2026-12-15/145728.html",
       "fecha_publicacion": "2026-12-15 145728"
+    },
+    {
+      "titulo": "Correa arremetió contra reconocido hincha de la U: \"Que vaya a cuidar a sus nietos\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/correa-arremetio-contra-reconocido-hincha-de-la-u-que-vaya-a-cuidar-a/2026-12-15/135019.html",
+      "fecha_publicacion": "2026-12-15 135019"
     },
     {
       "titulo": "Universidad Católica oficializó la salida de Gary Medel",
@@ -102,12 +120,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/garnero-explico-su-salida-de-la-uc-entendia-que-no-habia-mucho/2026-12-15/111700.html",
       "fecha_publicacion": "2026-12-15 111700"
-    },
-    {
-      "titulo": "Vozinha: Muchas personas y empresas quisieron aprovecharse de mí tras el Mundial",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/vozinha-muchas-personas-y-empresas-quisieron-aprovecharse-de-mi-tras-el/2026-12-15/081744.html",
-      "fecha_publicacion": "2026-12-15 081744"
     }
   ]
 }
