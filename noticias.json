@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-16T11:30:30.101301+00:00",
+  "actualizado": "2026-12-16T12:00:33.754154+00:00",
   "noticias": [
+    {
+      "titulo": "La Liga de Primera chilena entró al Top 10 en destacado ranking mundial",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-liga-de-primera-chilena-entro-al-top-10-en-destacado-ranking-mundial/2026-12-16/083712.html",
+      "fecha_publicacion": "2026-12-16 083712"
+    },
     {
       "titulo": "Agente de Salomón Rodríguez: No tiene ningún inconveniente en volver a Colo Colo",
       "fuente": "Cooperativa",
@@ -62,6 +68,12 @@
       "fecha_publicacion": "2026-12-15 17:58"
     },
     {
+      "titulo": "Colo Colo alcanzó un acuerdo con Arnaldo Castillo",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-alcanzo-acuerdo-con-arnaldo-castillo/2026-12-15/145728.html",
+      "fecha_publicacion": "2026-12-15 145728"
+    },
+    {
       "titulo": "’Chupete’ Suazo, Daúd Gazale y más: Sifup confirma 35 exjugadores beneficiados con Fondo de Retiro",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/15/sifup-confirma-35-exjugadores-beneficiados-con-fondo-retiro.shtml",
@@ -74,12 +86,6 @@
       "fecha_publicacion": "2026-12-15 135019"
     },
     {
-      "titulo": "Universidad Católica oficializó la salida de Gary Medel",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-oficializo-la-salida-de-gary-medel/2026-12-15/134428.html",
-      "fecha_publicacion": "2026-12-15 134428"
-    },
-    {
       "titulo": "Zampedri: Este año el plantel estuvo al debe",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/zampedri-este-ano-el-plantel-estuvo-al-debe/2026-12-15/130529.html",
@@ -90,6 +96,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/la-roja-sub-20-logro-un-meritorio-empate-en-su-visita-a-uruguay/2026-12-15/122541.html",
       "fecha_publicacion": "2026-12-15 122541"
+    },
+    {
+      "titulo": "Maximiliano Romero se alzó como goleador de la Copa Chile",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/maximiliano-romero-se-alzo-como-goleador-de-la-copa-chile/2026-12-15/120621.html",
+      "fecha_publicacion": "2026-12-15 120621"
     },
     {
       "titulo": "Garnero explicó su salida de la UC: \"Entendía que no había mucho interés\"",
