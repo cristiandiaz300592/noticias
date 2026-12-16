@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-16T13:30:29.331762+00:00",
+  "actualizado": "2026-12-16T14:00:33.472555+00:00",
   "noticias": [
+    {
+      "titulo": "[VIDEO] Respondió preguntas de pequeños fanáticos: Vozinha reveló quién es su ídolo",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/video-respondio-preguntas-de-pequenos-fanaticos-vozinha-revelo-quien/2026-12-16/104157.html",
+      "fecha_publicacion": "2026-12-16 104157"
+    },
     {
       "titulo": "Deportes Limache y San Luis en venta: Villegas confirmó que se desprenderá de clubes en Primera",
       "fuente": "BioBioChile",
@@ -114,12 +120,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/garnero-explico-su-salida-de-la-uc-entendia-que-no-habia-mucho/2026-12-15/111700.html",
       "fecha_publicacion": "2026-12-15 111700"
-    },
-    {
-      "titulo": "El guiño de Charles Aránguiz a su renovación en la U: Espero verte para el centenario",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/el-guino-de-charles-aranguiz-a-su-renovacion-en-la-u-espero-verte-para/2026-12-15/094353.html",
-      "fecha_publicacion": "2026-12-15 094353"
     }
   ]
 }
