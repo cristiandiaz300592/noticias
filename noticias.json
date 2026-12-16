@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-16T20:30:31.223991+00:00",
+  "actualizado": "2026-12-16T21:00:33.108689+00:00",
   "noticias": [
+    {
+      "titulo": "El bloque que tendrá rearmar la Universidad Católica tras la tremenda poda de jugadores",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/16/1220110/bloque-rearmar-universidadcatolica-poda.html",
+      "fecha_publicacion": "2026-12-16 17:30"
+    },
     {
       "titulo": "Jugó en la U y O'Higgins: Rodrigo Rojas anunció su retiro del fútbol profesional",
       "fuente": "Cooperativa",
@@ -80,28 +86,10 @@
       "fecha_publicacion": "2026-12-16 081342"
     },
     {
-      "titulo": "Chupete dirigirá en Primera: San Luis confirma renovación de Humberto Suazo tras ascenso",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/16/chupete-dirigira-en-primera-san-luis-confirma-renovacion-de-humberto-suazo-tras-ascenso.shtml",
-      "fecha_publicacion": "2026-12-16 07:45"
-    },
-    {
       "titulo": "La Roja sub 20 logró un meritorio empate en su visita a Uruguay",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/la-roja-sub-20-logro-un-meritorio-empate-en-su-visita-a-uruguay/2026-12-15/122541.html",
       "fecha_publicacion": "2026-12-15 122541"
-    },
-    {
-      "titulo": "¿Es Vozinha el meta para la Libertadores? El dilema del arco que otra vez aparece en Colo Colo y dónde podrían ir De Paul y Maureira",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/15/1220007/vozinha-colocolo-libertadores-arqueros.html",
-      "fecha_publicacion": "2026-12-15 11:34"
-    },
-    {
-      "titulo": "El guiño de Charles Aránguiz a su renovación en la U: Espero verte para el centenario",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/el-guino-de-charles-aranguiz-a-su-renovacion-en-la-u-espero-verte-para/2026-12-15/094353.html",
-      "fecha_publicacion": "2026-12-15 094353"
     }
   ]
 }
