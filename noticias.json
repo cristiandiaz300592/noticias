@@ -1,17 +1,11 @@
 {
-  "actualizado": "2026-12-16T18:00:36.344435+00:00",
+  "actualizado": "2026-12-16T18:30:29.300639+00:00",
   "noticias": [
     {
       "titulo": "Gedeón Díaz viajó a Venezuela para definir su llegada a la \"Vinotinto\"",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/gedeon-diaz-viajo-a-venezuela-para-definir-su-llegada-a-la-vinotinto/2026-12-16/145228.html",
       "fecha_publicacion": "2026-12-16 145228"
-    },
-    {
-      "titulo": "La UC está cerca de sumar su primer refuerzo: Thiago Servín llegó a Chile para exámenes médicos",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/la-uc-esta-cerca-de-sumar-su-primer-refuerzo-thiago-servin-llego-a/2026-12-16/134920.html",
-      "fecha_publicacion": "2026-12-16 134920"
     },
     {
       "titulo": "Vozinha reveló fórmula para brillar en el Mundial y eligió a su ídolo en el fútbol: \"Jugué contra él\"",
@@ -44,12 +38,6 @@
       "fecha_publicacion": "2026-12-16 121435"
     },
     {
-      "titulo": "Difunden nuevo video de Marcelo Díaz cantando contra Colo Colo junto al plantel",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/difunden-nuevo-video-de-marcelo-diaz-cantando-contra-colo-colo-junto-al/2026-12-16/113250.html",
-      "fecha_publicacion": "2026-12-16 113250"
-    },
-    {
       "titulo": "Tobar, jefe de árbitros, apunta a Garay por polémico cometido en Copa Chile: juez será citado",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/16/tobar-jefe-de-arbitros-apunta-a-garay-por-polemico-cometido-en-copa-chile-juez-sera-citado.shtml",
@@ -78,12 +66,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-liga-de-primera-chilena-entro-al-top-10-en-destacado-ranking-mundial/2026-12-16/083712.html",
       "fecha_publicacion": "2026-12-16 083712"
-    },
-    {
-      "titulo": "Aparece nuevo video de Marcelo Díaz cantando contra Colo Colo, ahora junto a compañeros de la U",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/16/1220106/marcelodiaz-canticos-copachile-udechile-colocolo.html",
-      "fecha_publicacion": "2026-12-16 08:19"
     },
     {
       "titulo": "Agente de Salomón Rodríguez: No tiene ningún inconveniente en volver a Colo Colo",
@@ -120,6 +102,24 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/zampedri-este-ano-el-plantel-estuvo-al-debe/2026-12-15/130529.html",
       "fecha_publicacion": "2026-12-15 130529"
+    },
+    {
+      "titulo": "La Roja sub 20 logró un meritorio empate en su visita a Uruguay",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/la-roja-sub-20-logro-un-meritorio-empate-en-su-visita-a-uruguay/2026-12-15/122541.html",
+      "fecha_publicacion": "2026-12-15 122541"
+    },
+    {
+      "titulo": "¿Es Vozinha el meta para la Libertadores? El dilema del arco que otra vez aparece en Colo Colo y dónde podrían ir De Paul y Maureira",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/15/1220007/vozinha-colocolo-libertadores-arqueros.html",
+      "fecha_publicacion": "2026-12-15 11:34"
+    },
+    {
+      "titulo": "El guiño de Charles Aránguiz a su renovación en la U: Espero verte para el centenario",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/el-guino-de-charles-aranguiz-a-su-renovacion-en-la-u-espero-verte-para/2026-12-15/094353.html",
+      "fecha_publicacion": "2026-12-15 094353"
     }
   ]
 }
