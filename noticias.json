@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-16T14:00:33.472555+00:00",
+  "actualizado": "2026-12-16T14:30:33.659665+00:00",
   "noticias": [
+    {
+      "titulo": "Tobar, jefe de árbitros, apunta a Garay por polémico cometido en Copa Chile: juez será citado",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/16/tobar-jefe-de-arbitros-apunta-a-garay-por-polemico-cometido-en-copa-chile-juez-sera-citado.shtml",
+      "fecha_publicacion": "2026-12-16 11:29"
+    },
+    {
+      "titulo": "[VIDEO] La U aprovechó jugada de Vargas y se burló de Arturo Vidal",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/video-la-u-aprovecho-jugada-de-vargas-y-se-burlo-de-arturo-vidal/2026-12-16/112328.html",
+      "fecha_publicacion": "2026-12-16 112328"
+    },
+    {
+      "titulo": "Deportes La Serena arriesga perder la localía en La Portada para la Copa Sudamericana 2027",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/la-serena/deportes-la-serena-arriesga-perder-la-localia-en-la-portada-para-la-copa/2026-12-16/110843.html",
+      "fecha_publicacion": "2026-12-16 110843"
+    },
     {
       "titulo": "[VIDEO] Respondió preguntas de pequeños fanáticos: Vozinha reveló quién es su ídolo",
       "fuente": "Cooperativa",
@@ -18,12 +36,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/tobar-cito-a-garay-tras-final-de-la-copa-chile-su-desempeno-estuvo-por/2026-12-16/094724.html",
       "fecha_publicacion": "2026-12-16 094724"
-    },
-    {
-      "titulo": "La Liga de Primera chilena entró al Top 10 en destacado ranking mundial",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-liga-de-primera-chilena-entro-al-top-10-en-destacado-ranking-mundial/2026-12-16/083712.html",
-      "fecha_publicacion": "2026-12-16 083712"
     },
     {
       "titulo": "Aparece nuevo video de Marcelo Díaz cantando contra Colo Colo, ahora junto a compañeros de la U",
@@ -98,12 +110,6 @@
       "fecha_publicacion": "2026-12-15 134428"
     },
     {
-      "titulo": "Zampedri: Este año el plantel estuvo al debe",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/zampedri-este-ano-el-plantel-estuvo-al-debe/2026-12-15/130529.html",
-      "fecha_publicacion": "2026-12-15 130529"
-    },
-    {
       "titulo": "La Roja sub 20 logró un meritorio empate en su visita a Uruguay",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/la-roja-sub-20-logro-un-meritorio-empate-en-su-visita-a-uruguay/2026-12-15/122541.html",
@@ -114,12 +120,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/maximiliano-romero-se-alzo-como-goleador-de-la-copa-chile/2026-12-15/120621.html",
       "fecha_publicacion": "2026-12-15 120621"
-    },
-    {
-      "titulo": "Garnero explicó su salida de la UC: \"Entendía que no había mucho interés\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/garnero-explico-su-salida-de-la-uc-entendia-que-no-habia-mucho/2026-12-15/111700.html",
-      "fecha_publicacion": "2026-12-15 111700"
     }
   ]
 }
