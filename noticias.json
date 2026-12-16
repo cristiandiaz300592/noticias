@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-16T15:30:32.625298+00:00",
+  "actualizado": "2026-12-16T16:00:32.412374+00:00",
   "noticias": [
+    {
+      "titulo": "Caszely celebra el 2026 de Colo Colo con indirecta a La U tras ganar la Copa Chile: \"Copitas chicas\"",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/16/caszely-celebra-el-2026-de-colo-colo-con-indirecta-a-la-u-tras-ganar-la-copa-chile-copitas-chicas.shtml",
+      "fecha_publicacion": "2026-12-16 12:53"
+    },
+    {
+      "titulo": "Tras espaldarazo de ANFP a denuncias: Tribunal suspende audiencia por casos de Limache y Cobresal",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/16/tras-espaldarazo-de-anfp-a-denuncias-tribunal-suspende-audiencia-por-casos-de-limache-y-cobresal.shtml",
+      "fecha_publicacion": "2026-12-16 12:47"
+    },
     {
       "titulo": "\"Road to Australia\", el novedoso torneo que jugará Tabilo y su gran particularidad; y la decisión de Jarry para 2027",
       "fuente": "Emol",
@@ -26,16 +38,16 @@
       "fecha_publicacion": "2026-12-16 11:29"
     },
     {
-      "titulo": "[VIDEO] La U aprovechó jugada de Vargas y se burló de Arturo Vidal",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/video-la-u-aprovecho-jugada-de-vargas-y-se-burlo-de-arturo-vidal/2026-12-16/112328.html",
-      "fecha_publicacion": "2026-12-16 112328"
-    },
-    {
       "titulo": "Deportes Limache y San Luis en venta: Villegas confirmó que se desprenderá de clubes en Primera",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/16/deportes-limache-y-san-luis-en-venta-villegas-confirmo-que-se-desprendera-de-clubes-en-primera.shtml",
       "fecha_publicacion": "2026-12-16 09:55"
+    },
+    {
+      "titulo": "Tobar citó a Garay tras final de la Copa Chile: \"Su desempeño estuvo por debajo de lo que esperamos\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/tobar-cito-a-garay-tras-final-de-la-copa-chile-su-desempeno-estuvo-por/2026-12-16/094724.html",
+      "fecha_publicacion": "2026-12-16 094724"
     },
     {
       "titulo": "La Liga de Primera chilena entró al Top 10 en destacado ranking mundial",
@@ -62,12 +74,6 @@
       "fecha_publicacion": "2026-12-16 07:45"
     },
     {
-      "titulo": "La drástica decisión de César Villegas tras el ascenso de San Luis a Primera",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/16/1220102/decision-familia-villegas-sanluis-limache.html",
-      "fecha_publicacion": "2026-12-16 07:21"
-    },
-    {
       "titulo": "Supercopa Chile tiene sede: Coquimbo recibirá el primer torneo de la temporada 2027",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/15/supercopa-chile-tiene-sede-coquimbo-recibira-el-primer-torneo-de-la-temporada-2027.shtml",
@@ -84,12 +90,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/el-gesto-de-arturo-vidal-a-la-hinchada-de-la-u-que-aplaudio-johnny-herrera/2026-12-15/205555.html",
       "fecha_publicacion": "2026-12-15 205555"
-    },
-    {
-      "titulo": "Tras dejar La Serena: Felipe Gutiérrez llega al puerto y dirigirá a Wanderers en el Ascenso",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/15/felipe-gutierrez-firma-en-el-ascenso-tras-dejar-la-serena.shtml",
-      "fecha_publicacion": "2026-12-15 17:58"
     },
     {
       "titulo": "Correa arremetió contra reconocido hincha de la U: \"Que vaya a cuidar a sus nietos\"",
