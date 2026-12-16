@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-16T17:30:54.410824+00:00",
+  "actualizado": "2026-12-16T18:00:36.344435+00:00",
   "noticias": [
+    {
+      "titulo": "Gedeón Díaz viajó a Venezuela para definir su llegada a la \"Vinotinto\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/gedeon-diaz-viajo-a-venezuela-para-definir-su-llegada-a-la-vinotinto/2026-12-16/145228.html",
+      "fecha_publicacion": "2026-12-16 145228"
+    },
     {
       "titulo": "La UC está cerca de sumar su primer refuerzo: Thiago Servín llegó a Chile para exámenes médicos",
       "fuente": "Cooperativa",
@@ -114,12 +120,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/zampedri-este-ano-el-plantel-estuvo-al-debe/2026-12-15/130529.html",
       "fecha_publicacion": "2026-12-15 130529"
-    },
-    {
-      "titulo": "La Roja sub 20 logró un meritorio empate en su visita a Uruguay",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/la-roja-sub-20-logro-un-meritorio-empate-en-su-visita-a-uruguay/2026-12-15/122541.html",
-      "fecha_publicacion": "2026-12-15 122541"
     }
   ]
 }
