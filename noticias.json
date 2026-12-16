@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T17:00:33.301265+00:00",
+  "actualizado": "2026-12-16T17:30:54.410824+00:00",
   "noticias": [
     {
       "titulo": "La UC está cerca de sumar su primer refuerzo: Thiago Servín llegó a Chile para exámenes médicos",
@@ -110,16 +110,16 @@
       "fecha_publicacion": "2026-12-15 205555"
     },
     {
+      "titulo": "Zampedri: Este año el plantel estuvo al debe",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/zampedri-este-ano-el-plantel-estuvo-al-debe/2026-12-15/130529.html",
+      "fecha_publicacion": "2026-12-15 130529"
+    },
+    {
       "titulo": "La Roja sub 20 logró un meritorio empate en su visita a Uruguay",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/la-roja-sub-20-logro-un-meritorio-empate-en-su-visita-a-uruguay/2026-12-15/122541.html",
       "fecha_publicacion": "2026-12-15 122541"
-    },
-    {
-      "titulo": "¿Es Vozinha el meta para la Libertadores? El dilema del arco que otra vez aparece en Colo Colo y dónde podrían ir De Paul y Maureira",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/15/1220007/vozinha-colocolo-libertadores-arqueros.html",
-      "fecha_publicacion": "2026-12-15 11:34"
     }
   ]
 }
