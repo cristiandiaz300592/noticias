@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T23:00:29.579213+00:00",
+  "actualizado": "2026-12-16T23:30:28.032166+00:00",
   "noticias": [
     {
       "titulo": "’Campanil’ bajo la lupa: Sifup acusa graves incumplimientos de Universidad de Concepción con plantel",
@@ -14,6 +14,12 @@
       "fecha_publicacion": "2026-12-16 193406"
     },
     {
+      "titulo": "Todo listo para llegar al Monumental: O'Higgins se despidió de Arnaldo Castillo",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/ohiggins/todo-listo-para-llegar-al-monumental-o-higgins-se-despidio-de-arnaldo/2026-12-16/192545.html",
+      "fecha_publicacion": "2026-12-16 192545"
+    },
+    {
       "titulo": "La UC anunció principio de acuerdo con el zaguero paraguayo Thiago Servín",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/la-uc-anuncio-principio-de-acuerdo-con-el-zaguero-paraguayo-thiago-servin/2026-12-16/190439.html",
@@ -24,12 +30,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/16/liga-de-primera-entra-al-top-10-en-ranking-mundial-cies.shtml",
       "fecha_publicacion": "2026-12-16 18:34"
-    },
-    {
-      "titulo": "El bloque que tendrá rearmar la Universidad Católica tras la tremenda poda de jugadores",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/16/1220110/bloque-rearmar-universidadcatolica-poda.html",
-      "fecha_publicacion": "2026-12-16 17:30"
     },
     {
       "titulo": "Jugó en la U y O'Higgins: Rodrigo Rojas anunció su retiro del fútbol profesional",
@@ -68,12 +68,6 @@
       "fecha_publicacion": "2026-12-16 12:47"
     },
     {
-      "titulo": "\"Road to Australia\", el novedoso torneo que jugará Tabilo y su gran particularidad; y la decisión de Jarry para 2027",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/16/1220131/roadtoaustralia-alejandrotabilo-nicolas-jarry.html",
-      "fecha_publicacion": "2026-12-16 12:23"
-    },
-    {
       "titulo": "El desahogo de Lucero: El fútbol siempre te da la oportunidad de volver a sonreír",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/el-desahogo-de-lucero-el-futbol-siempre-te-da-la-oportunidad-de-volver/2026-12-16/121435.html",
@@ -90,12 +84,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/la-serena/deportes-la-serena-arriesga-perder-la-localia-en-la-portada-para-la-copa/2026-12-16/110843.html",
       "fecha_publicacion": "2026-12-16 110843"
-    },
-    {
-      "titulo": "Deportes Limache y San Luis en venta: Villegas confirmó que se desprenderá de clubes en Primera",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/16/deportes-limache-y-san-luis-en-venta-villegas-confirmo-que-se-desprendera-de-clubes-en-primera.shtml",
-      "fecha_publicacion": "2026-12-16 09:55"
     },
     {
       "titulo": "Tobar citó a Garay tras final de la Copa Chile: \"Su desempeño estuvo por debajo de lo que esperamos\"",
