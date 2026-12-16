@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-16T14:30:33.659665+00:00",
+  "actualizado": "2026-12-16T15:00:36.912865+00:00",
   "noticias": [
+    {
+      "titulo": "Difunden nuevo video de Marcelo Díaz cantando contra Colo Colo junto al plantel",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/difunden-nuevo-video-de-marcelo-diaz-cantando-contra-colo-colo-junto-al/2026-12-16/113250.html",
+      "fecha_publicacion": "2026-12-16 113250"
+    },
     {
       "titulo": "Tobar, jefe de árbitros, apunta a Garay por polémico cometido en Copa Chile: juez será citado",
       "fuente": "BioBioChile",
@@ -32,10 +38,10 @@
       "fecha_publicacion": "2026-12-16 09:55"
     },
     {
-      "titulo": "Tobar citó a Garay tras final de la Copa Chile: \"Su desempeño estuvo por debajo de lo que...",
+      "titulo": "La Liga de Primera chilena entró al Top 10 en destacado ranking mundial",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/tobar-cito-a-garay-tras-final-de-la-copa-chile-su-desempeno-estuvo-por/2026-12-16/094724.html",
-      "fecha_publicacion": "2026-12-16 094724"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-liga-de-primera-chilena-entro-al-top-10-en-destacado-ranking-mundial/2026-12-16/083712.html",
+      "fecha_publicacion": "2026-12-16 083712"
     },
     {
       "titulo": "Aparece nuevo video de Marcelo Díaz cantando contra Colo Colo, ahora junto a compañeros de la U",
@@ -114,12 +120,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/la-roja-sub-20-logro-un-meritorio-empate-en-su-visita-a-uruguay/2026-12-15/122541.html",
       "fecha_publicacion": "2026-12-15 122541"
-    },
-    {
-      "titulo": "Maximiliano Romero se alzó como goleador de la Copa Chile",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/maximiliano-romero-se-alzo-como-goleador-de-la-copa-chile/2026-12-15/120621.html",
-      "fecha_publicacion": "2026-12-15 120621"
     }
   ]
 }
