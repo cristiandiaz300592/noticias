@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-16T16:30:27.608647+00:00",
+  "actualizado": "2026-12-16T17:00:33.301265+00:00",
   "noticias": [
+    {
+      "titulo": "La UC está cerca de sumar su primer refuerzo: Thiago Servín llegó a Chile para exámenes médicos",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/la-uc-esta-cerca-de-sumar-su-primer-refuerzo-thiago-servin-llego-a/2026-12-16/134920.html",
+      "fecha_publicacion": "2026-12-16 134920"
+    },
+    {
+      "titulo": "Vozinha reveló fórmula para brillar en el Mundial y eligió a su ídolo en el fútbol: \"Jugué contra él\"",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/16/vozinha-revelo-formula-para-brillar-en-el-mundial-y-eligio-a-su-idolo-en-el-futbol-jugue-contra-el.shtml",
+      "fecha_publicacion": "2026-12-16 13:44"
+    },
     {
       "titulo": "Caszely celebra el 2026 de Colo Colo con indirecta a La U tras ganar la Copa Chile: \"Copitas chicas\"",
       "fuente": "BioBioChile",
@@ -36,6 +48,12 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/16/tobar-jefe-de-arbitros-apunta-a-garay-por-polemico-cometido-en-copa-chile-juez-sera-citado.shtml",
       "fecha_publicacion": "2026-12-16 11:29"
+    },
+    {
+      "titulo": "Deportes La Serena arriesga perder la localía en La Portada para la Copa Sudamericana 2027",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/la-serena/deportes-la-serena-arriesga-perder-la-localia-en-la-portada-para-la-copa/2026-12-16/110843.html",
+      "fecha_publicacion": "2026-12-16 110843"
     },
     {
       "titulo": "Deportes Limache y San Luis en venta: Villegas confirmó que se desprenderá de clubes en Primera",
@@ -92,18 +110,6 @@
       "fecha_publicacion": "2026-12-15 205555"
     },
     {
-      "titulo": "Correa arremetió contra reconocido hincha de la U: \"Que vaya a cuidar a sus nietos\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/correa-arremetio-contra-reconocido-hincha-de-la-u-que-vaya-a-cuidar-a/2026-12-15/135019.html",
-      "fecha_publicacion": "2026-12-15 135019"
-    },
-    {
-      "titulo": "Zampedri: Este año el plantel estuvo al debe",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/zampedri-este-ano-el-plantel-estuvo-al-debe/2026-12-15/130529.html",
-      "fecha_publicacion": "2026-12-15 130529"
-    },
-    {
       "titulo": "La Roja sub 20 logró un meritorio empate en su visita a Uruguay",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/la-roja-sub-20-logro-un-meritorio-empate-en-su-visita-a-uruguay/2026-12-15/122541.html",
@@ -114,12 +120,6 @@
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/15/1220007/vozinha-colocolo-libertadores-arqueros.html",
       "fecha_publicacion": "2026-12-15 11:34"
-    },
-    {
-      "titulo": "El guiño de Charles Aránguiz a su renovación en la U: Espero verte para el centenario",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/el-guino-de-charles-aranguiz-a-su-renovacion-en-la-u-espero-verte-para/2026-12-15/094353.html",
-      "fecha_publicacion": "2026-12-15 094353"
     }
   ]
 }
