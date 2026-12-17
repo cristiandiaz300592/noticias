@@ -1,11 +1,41 @@
 {
-  "actualizado": "2026-12-17T15:30:27.625360+00:00",
+  "actualizado": "2026-12-17T16:00:32.605228+00:00",
   "noticias": [
+    {
+      "titulo": "ANFA confirma \"desafiliación definitiva\" del Real José María, club de dirigente de sindicato allanado",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/17/anfa-confirma-desafiliacion-definitiva-del-real-jose-maria-club-de-dirigente-de-sindicato-allanado.shtml",
+      "fecha_publicacion": "2026-12-17 12:58"
+    },
+    {
+      "titulo": "Everton jugará frente al Santos de Neymar y Coquimbo con América de Cali... Revisa el cuadro de la fase previa de la Libertadores",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/17/1220274/everton-santos-coquimbo-americacali-libertadores.html",
+      "fecha_publicacion": "2026-12-17 12:50"
+    },
+    {
+      "titulo": "La Roja sub 20 sufrió dura goleada ante Uruguay en gira preparatoria para el Sudamericano",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/la-roja-sub-20-sufrio-dura-goleada-ante-uruguay-en-gira-preparatoria/2026-12-17/123904.html",
+      "fecha_publicacion": "2026-12-17 123904"
+    },
+    {
+      "titulo": "Aquino reveló complejo drama familiar que le afectó durante su paso por Colo Colo",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/aquino-revelo-complejo-drama-familiar-que-le-afecto-durante-su-paso-por/2026-12-17/122718.html",
+      "fecha_publicacion": "2026-12-17 122718"
+    },
     {
       "titulo": "Tras provocador video de Marcelo Díaz: Valladares advierte que \"podemos ser rivales, nunca enemigos\"",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/17/tras-provocador-video-de-marcelo-diaz-valladares-advierte-que-podemos-ser-rivales-nunca-enemigos.shtml",
       "fecha_publicacion": "2026-12-17 12:19"
+    },
+    {
+      "titulo": "Católica, La Serena, Ñublense y Limache ya saben sus cruces para la pre Sudamericana",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/17/1220270/pre-sudamericana-2027-chilenos.html",
+      "fecha_publicacion": "2026-12-17 12:15"
     },
     {
       "titulo": "\"Siempre menosprecian a La U\": Rivarola se enojó con Yáñez por comentario sobre título de Copa Chile",
@@ -60,12 +90,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/16/a-colo-colo-y-otros-tres-clubes-revelan-donde-fue-ofrecido-gary-medel.shtml",
       "fecha_publicacion": "2026-12-16 16:54"
-    },
-    {
-      "titulo": "Gedeón Díaz viajó a Venezuela para definir su llegada a la \"Vinotinto\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/gedeon-diaz-viajo-a-venezuela-para-definir-su-llegada-a-la-vinotinto/2026-12-16/145228.html",
-      "fecha_publicacion": "2026-12-16 145228"
     },
     {
       "titulo": "Tobar citó a Garay tras final de la Copa Chile: \"Su desempeño estuvo por debajo de lo que esperamos\"",
