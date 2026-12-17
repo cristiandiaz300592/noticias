@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-17T16:00:32.605228+00:00",
+  "actualizado": "2026-12-17T16:30:29.200523+00:00",
   "noticias": [
+    {
+      "titulo": "Universidad Católica oficializó el fichaje del paraguayo Thiago Servín",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-oficializo-el-fichaje-del-paraguayo-thiago-servin/2026-12-17/131800.html",
+      "fecha_publicacion": "2026-12-17 131800"
+    },
+    {
+      "titulo": "Al borde de la desafiliación: el lapidario informe de la ANFP que deja a Limache contra las cuerdas",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/17/al-borde-de-la-desafiliacion-el-lapidario-informe-de-la-anfp-que-deja-a-limache-contra-las-cuerdas.shtml",
+      "fecha_publicacion": "2026-12-17 13:05"
+    },
     {
       "titulo": "ANFA confirma \"desafiliación definitiva\" del Real José María, club de dirigente de sindicato allanado",
       "fuente": "BioBioChile",
@@ -84,18 +96,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/jugo-en-la-u-y-o-higgins-rodrigo-rojas-anuncio-su-retiro-del-futbol/2026-12-16/165632.html",
       "fecha_publicacion": "2026-12-16 165632"
-    },
-    {
-      "titulo": "Gary Medel busca club: revelan que fue ofrecido a Colo Colo y a otros tres clubes del país",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/16/a-colo-colo-y-otros-tres-clubes-revelan-donde-fue-ofrecido-gary-medel.shtml",
-      "fecha_publicacion": "2026-12-16 16:54"
-    },
-    {
-      "titulo": "Tobar citó a Garay tras final de la Copa Chile: \"Su desempeño estuvo por debajo de lo que esperamos\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/tobar-cito-a-garay-tras-final-de-la-copa-chile-su-desempeno-estuvo-por/2026-12-16/094724.html",
-      "fecha_publicacion": "2026-12-16 094724"
     }
   ]
 }
