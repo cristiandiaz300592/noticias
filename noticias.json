@@ -1,23 +1,23 @@
 {
-  "actualizado": "2026-12-17T14:30:27.659782+00:00",
+  "actualizado": "2026-12-17T15:00:35.518769+00:00",
   "noticias": [
+    {
+      "titulo": "\"Siempre menosprecian a La U\": Rivarola se enojó con Yáñez por comentario sobre título de Copa Chile",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/17/tenso-cruce-diego-rivarola-y-pato-yanez.shtml",
+      "fecha_publicacion": "2026-12-17 11:58"
+    },
+    {
+      "titulo": "El consejo de Marisela Santibáñez a Marcelo Díaz: \"Lo invito a ser más Charles Aránguiz\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/el-consejo-de-marisela-santibanez-a-marcelo-diaz-lo-invito-a-ser-mas/2026-12-17/114343.html",
+      "fecha_publicacion": "2026-12-17 114343"
+    },
     {
       "titulo": "El panorama de los extranjeros en Colo Colo, la U y la UC y cómo va su mercado",
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/17/1220254/extranjeros-colocolo-u-uc-mercado.html",
       "fecha_publicacion": "2026-12-17 11:06"
-    },
-    {
-      "titulo": "Caszely festejó el año de Colo Colo con recado a la U: \"Las copitas chicas las dejamos de lado\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/caszely-festejo-el-ano-de-colo-colo-con-recado-a-la-u-las-copitas/2026-12-17/101439.html",
-      "fecha_publicacion": "2026-12-17 101439"
-    },
-    {
-      "titulo": "Hoy es el sorteo de la Libertadores y Sudamericana: Los posibles rivales de Everton y Coquimbo y contra quién iría la UC",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/17/1220222/sorteo-libertadoressudamericana-rivales-evertoncoquimbo-uc.html",
-      "fecha_publicacion": "2026-12-17 07:40"
     },
     {
       "titulo": "’Campanil’ bajo la lupa: Sifup acusa graves incumplimientos de Universidad de Concepción con plantel",
@@ -50,10 +50,16 @@
       "fecha_publicacion": "2026-12-16 16:54"
     },
     {
-      "titulo": "Deportes La Serena arriesga perder la localía en La Portada para la Copa Sudamericana 2027",
+      "titulo": "Gedeón Díaz viajó a Venezuela para definir su llegada a la \"Vinotinto\"",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/la-serena/deportes-la-serena-arriesga-perder-la-localia-en-la-portada-para-la-copa/2026-12-16/110843.html",
-      "fecha_publicacion": "2026-12-16 110843"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/gedeon-diaz-viajo-a-venezuela-para-definir-su-llegada-a-la-vinotinto/2026-12-16/145228.html",
+      "fecha_publicacion": "2026-12-16 145228"
+    },
+    {
+      "titulo": "Tobar citó a Garay tras final de la Copa Chile: \"Su desempeño estuvo por debajo de lo que esperamos\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/tobar-cito-a-garay-tras-final-de-la-copa-chile-su-desempeno-estuvo-por/2026-12-16/094724.html",
+      "fecha_publicacion": "2026-12-16 094724"
     }
   ]
 }
