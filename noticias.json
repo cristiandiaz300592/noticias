@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-17T23:00:40.257417+00:00",
+  "actualizado": "2026-12-17T23:30:36.680227+00:00",
   "noticias": [
+    {
+      "titulo": "Luis Pavez se despidió de O’Higgins ante su inminente fichaje por la UC",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/ohiggins/luis-pavez-se-despidio-de-o-higgins-ante-su-inminente-fichaje-por-la-uc/2026-12-17/200014.html",
+      "fecha_publicacion": "2026-12-17 200014"
+    },
     {
       "titulo": "Sebastián Gallegos dejó Palestino tras una temporada",
       "fuente": "Cooperativa",
@@ -80,12 +86,6 @@
       "fecha_publicacion": "2026-12-17 12:58"
     },
     {
-      "titulo": "Everton jugará frente al Santos de Neymar y Coquimbo con América de Cali... Revisa el cuadro de la fase previa de la Libertadores",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/17/1220274/everton-santos-coquimbo-americacali-libertadores.html",
-      "fecha_publicacion": "2026-12-17 12:50"
-    },
-    {
       "titulo": "La Roja sub 20 sufrió dura goleada ante Uruguay en gira preparatoria para el Sudamericano",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/la-roja-sub-20-sufrio-dura-goleada-ante-uruguay-en-gira-preparatoria/2026-12-17/123904.html",
@@ -102,12 +102,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/17/tras-provocador-video-de-marcelo-diaz-valladares-advierte-que-podemos-ser-rivales-nunca-enemigos.shtml",
       "fecha_publicacion": "2026-12-17 12:19"
-    },
-    {
-      "titulo": "Católica, La Serena, Ñublense y Limache ya saben sus cruces para la pre Sudamericana",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/17/1220270/pre-sudamericana-2027-chilenos.html",
-      "fecha_publicacion": "2026-12-17 12:15"
     },
     {
       "titulo": "Caszely festejó el año de Colo Colo con recado a la U: \"Las copitas chicas las dejamos de lado\"",
