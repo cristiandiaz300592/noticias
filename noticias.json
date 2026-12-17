@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-17T18:00:36.734031+00:00",
+  "actualizado": "2026-12-17T18:30:29.082194+00:00",
   "noticias": [
+    {
+      "titulo": "El DT \"guardiolista\" que llama la atención en Universidad Católica",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/el-dt-guardiolista-que-llama-la-atencion-en-universidad-catolica/2026-12-17/151358.html",
+      "fecha_publicacion": "2026-12-17 151358"
+    },
+    {
+      "titulo": "Marisela Santibáñez no perdonó a Marcelo Díaz por polémico video: destacó a otro referente azul",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/17/marisela-santibanez-no-perdono-a-marcelo-diaz-por-polemico-video-destaco-a-otro-referente-azul.shtml",
+      "fecha_publicacion": "2026-12-17 15:04"
+    },
     {
       "titulo": "Mal apronte para Sudamericano: La Roja Sub 20 fue goleada por Uruguay en último amistoso",
       "fuente": "BioBioChile",
@@ -18,12 +30,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/bomba-alexis-sanchez-se-acerca-a-u-de-chile/2026-12-17/133856.html",
       "fecha_publicacion": "2026-12-17 133856"
-    },
-    {
-      "titulo": "Universidad Católica oficializó el fichaje del paraguayo Thiago Servín",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-oficializo-el-fichaje-del-paraguayo-thiago-servin/2026-12-17/131800.html",
-      "fecha_publicacion": "2026-12-17 131800"
     },
     {
       "titulo": "Al borde de la desafiliación: el lapidario informe de la ANFP que deja a Limache contra las cuerdas",
@@ -90,12 +96,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/caszely-festejo-el-ano-de-colo-colo-con-recado-a-la-u-las-copitas/2026-12-17/101439.html",
       "fecha_publicacion": "2026-12-17 101439"
-    },
-    {
-      "titulo": "\"¡Seguimos juntos!\": Colo Colo confirmó la renovación de Vozinha",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/seguimos-juntos-colo-colo-confirmo-la-renovacion-de-vozinha/2026-12-16/193406.html",
-      "fecha_publicacion": "2026-12-16 193406"
     }
   ]
 }
