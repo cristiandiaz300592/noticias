@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-17T17:00:33.052157+00:00",
+  "actualizado": "2026-12-17T17:30:33.780037+00:00",
   "noticias": [
+    {
+      "titulo": "\"Me pilla de sorpresa\": los testimonios de Pinares y Montecinos ante la ANFP que exponen a Limache",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/17/me-pilla-de-sorpresa-los-testimonios-de-pinares-y-montecinos-ante-la-anfp-que-exponen-a-limache.shtml",
+      "fecha_publicacion": "2026-12-17 14:04"
+    },
+    {
+      "titulo": "¡Bomba! Alexis Sánchez se acerca a U. de Chile",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/bomba-alexis-sanchez-se-acerca-a-u-de-chile/2026-12-17/133856.html",
+      "fecha_publicacion": "2026-12-17 133856"
+    },
     {
       "titulo": "Universidad Católica oficializó el fichaje del paraguayo Thiago Servín",
       "fuente": "Cooperativa",
@@ -74,28 +86,10 @@
       "fecha_publicacion": "2026-12-17 101439"
     },
     {
-      "titulo": "’Campanil’ bajo la lupa: Sifup acusa graves incumplimientos de Universidad de Concepción con plantel",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/16/sifup-denuncia-graves-incumplimientos-universidad-de-concepcion-con-su-plantel.shtml",
-      "fecha_publicacion": "2026-12-16 19:39"
-    },
-    {
       "titulo": "\"¡Seguimos juntos!\": Colo Colo confirmó la renovación de Vozinha",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/seguimos-juntos-colo-colo-confirmo-la-renovacion-de-vozinha/2026-12-16/193406.html",
       "fecha_publicacion": "2026-12-16 193406"
-    },
-    {
-      "titulo": "La mejor de América: ranking CIES ubica a la Liga de Primera entre las mejores del mundo",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/16/liga-de-primera-entra-al-top-10-en-ranking-mundial-cies.shtml",
-      "fecha_publicacion": "2026-12-16 18:34"
-    },
-    {
-      "titulo": "Jugó en la U y O'Higgins: Rodrigo Rojas anunció su retiro del fútbol profesional",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/jugo-en-la-u-y-o-higgins-rodrigo-rojas-anuncio-su-retiro-del-futbol/2026-12-16/165632.html",
-      "fecha_publicacion": "2026-12-16 165632"
     }
   ]
 }
