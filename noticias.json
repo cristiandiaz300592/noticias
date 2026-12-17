@@ -1,8 +1,14 @@
 {
-  "actualizado": "2026-12-17T14:00:31.092833+00:00",
+  "actualizado": "2026-12-17T14:30:27.659782+00:00",
   "noticias": [
     {
-      "titulo": "Caszely festejó el año de Colo Colo con recado a la U: \"Las copitas chicas las hemos dejado de lado\"",
+      "titulo": "El panorama de los extranjeros en Colo Colo, la U y la UC y cómo va su mercado",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/17/1220254/extranjeros-colocolo-u-uc-mercado.html",
+      "fecha_publicacion": "2026-12-17 11:06"
+    },
+    {
+      "titulo": "Caszely festejó el año de Colo Colo con recado a la U: \"Las copitas chicas las dejamos de lado\"",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/caszely-festejo-el-ano-de-colo-colo-con-recado-a-la-u-las-copitas/2026-12-17/101439.html",
       "fecha_publicacion": "2026-12-17 101439"
@@ -44,28 +50,10 @@
       "fecha_publicacion": "2026-12-16 16:54"
     },
     {
-      "titulo": "Gedeón Díaz viajó a Venezuela para definir su llegada a la \"Vinotinto\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/gedeon-diaz-viajo-a-venezuela-para-definir-su-llegada-a-la-vinotinto/2026-12-16/145228.html",
-      "fecha_publicacion": "2026-12-16 145228"
-    },
-    {
-      "titulo": "El desahogo de Lucero: El fútbol siempre te da la oportunidad de volver a sonreír",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/el-desahogo-de-lucero-el-futbol-siempre-te-da-la-oportunidad-de-volver/2026-12-16/121435.html",
-      "fecha_publicacion": "2026-12-16 121435"
-    },
-    {
       "titulo": "Deportes La Serena arriesga perder la localía en La Portada para la Copa Sudamericana 2027",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/la-serena/deportes-la-serena-arriesga-perder-la-localia-en-la-portada-para-la-copa/2026-12-16/110843.html",
       "fecha_publicacion": "2026-12-16 110843"
-    },
-    {
-      "titulo": "Tobar citó a Garay tras final de la Copa Chile: \"Su desempeño estuvo por debajo de lo que esperamos\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/tobar-cito-a-garay-tras-final-de-la-copa-chile-su-desempeno-estuvo-por/2026-12-16/094724.html",
-      "fecha_publicacion": "2026-12-16 094724"
     }
   ]
 }
