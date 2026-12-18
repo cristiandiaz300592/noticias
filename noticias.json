@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-18T17:00:38.259903+00:00",
+  "actualizado": "2026-12-18T17:30:31.959370+00:00",
   "noticias": [
+    {
+      "titulo": "La U se ilusiona con Matías Dituro para el 2027",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-u-se-ilusiona-con-matias-dituro-para-el-2027/2026-12-18/141613.html",
+      "fecha_publicacion": "2026-12-18 141613"
+    },
     {
       "titulo": "Felipe Mora confirma regreso a La U tras una década y revela su objetivo: \"Estoy feliz de estar acá\"",
       "fuente": "BioBioChile",
@@ -72,12 +78,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/17/colo-colo-oficializa-primeros-tres-cortados-del-plantel-de-cara-a-una-exigente-temporada-2027.shtml",
       "fecha_publicacion": "2026-12-17 16:43"
-    },
-    {
-      "titulo": "Felipe Mora se realizó los exámenes médicos para su regreso a la U",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/felipe-mora-se-realizo-los-examenes-medicos-para-su-regreso-a-la-u/2026-12-17/162607.html",
-      "fecha_publicacion": "2026-12-17 162607"
     },
     {
       "titulo": "¡Bomba! Alexis Sánchez se acerca a U. de Chile",
