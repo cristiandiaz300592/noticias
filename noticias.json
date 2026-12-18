@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-18T19:30:35.783023+00:00",
+  "actualizado": "2026-12-18T20:30:32.154591+00:00",
   "noticias": [
+    {
+      "titulo": "Matías Catalán: La opción de Colo Colo es muy atractiva, estamos conversando",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/matias-catalan-la-opcion-de-colo-colo-es-muy-atractiva-estamos/2026-12-18/170753.html",
+      "fecha_publicacion": "2026-12-18 170753"
+    },
     {
       "titulo": "\"Bienvenido a los 100 años\": U. de Chile oficializó la renovación de Charles Aránguiz",
       "fuente": "Cooperativa",
@@ -18,12 +24,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/18/barticciotto-perdio-la-paciencia-con-reclamo-de-hincha-azul-por-arbitrajes-la-diferencia-es-abismal.shtml",
       "fecha_publicacion": "2026-12-18 14:49"
-    },
-    {
-      "titulo": "La U se ilusiona con Matías Dituro para el 2027",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-u-se-ilusiona-con-matias-dituro-para-el-2027/2026-12-18/141613.html",
-      "fecha_publicacion": "2026-12-18 141613"
     },
     {
       "titulo": "Felipe Mora confirma regreso a La U tras una década y revela su objetivo: \"Estoy feliz de estar acá\"",
@@ -50,6 +50,12 @@
       "fecha_publicacion": "2026-12-18 130725"
     },
     {
+      "titulo": "Revisa el torneo con el que Alejandro Tabilo abrirá el 2027 en el circuito ATP",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/18/1220382/alejandro-tabilo-atp-auckland-250.html",
+      "fecha_publicacion": "2026-12-18 13:06"
+    },
+    {
       "titulo": "Agustín Arce lidera a los jugadores que más se valorizaron en Liga de Primera",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/agustin-arce-lidera-a-los-jugadores-que-mas-se-valorizaron-en-liga-de/2026-12-18/121134.html",
@@ -74,22 +80,10 @@
       "fecha_publicacion": "2026-12-18 09:23"
     },
     {
-      "titulo": "Manuel Mayo por Alexis Sánchez: \"Quién no quisiera contar con él\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/manuel-mayo-por-alexis-sanchez-quien-no-quisiera-contar-con-el/2026-12-18/083135.html",
-      "fecha_publicacion": "2026-12-18 083135"
-    },
-    {
       "titulo": "\"Esto es más grave\": timonel de UdeC insiste en desafiliación de Cobresal y aclara lío de sueldos",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/18/esto-es-mas-grave-timonel-de-udec-insiste-en-desafiliacion-de-cobresal-y-aclara-lio-de-sueldos.shtml",
       "fecha_publicacion": "2026-12-18 07:46"
-    },
-    {
-      "titulo": "Alamos confirmó acercamientos de la U con Alexis Sánchez",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/alamos-confirmo-acercamientos-de-la-u-con-alexis-sanchez/2026-12-17/165942.html",
-      "fecha_publicacion": "2026-12-17 165942"
     }
   ]
 }
