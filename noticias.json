@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-18T16:00:39.552207+00:00",
+  "actualizado": "2026-12-18T16:30:33.815644+00:00",
   "noticias": [
+    {
+      "titulo": "Filtran la camiseta de Colo Colo para 2027 con Paredes luciéndola y especial tributo a David Arellano",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/18/filtran-la-camiseta-de-colo-colo-para-2027-con-paredes-luciendola-y-especial-tributo-a-david-arellano.shtml",
+      "fecha_publicacion": "2026-12-18 13:08"
+    },
+    {
+      "titulo": "Felipe Mora: Estoy contento de volver al club del que soy hincha",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/felipe-mora-estoy-contento-de-volver-al-club-del-que-soy-hincha/2026-12-18/130725.html",
+      "fecha_publicacion": "2026-12-18 130725"
+    },
     {
       "titulo": "Agustín Arce lidera a los jugadores que más se valorizaron en Liga de Primera",
       "fuente": "Cooperativa",
@@ -38,22 +50,10 @@
       "fecha_publicacion": "2026-12-18 07:46"
     },
     {
-      "titulo": "Luis Pavez se despidió de O’Higgins ante su inminente fichaje por la UC",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/ohiggins/luis-pavez-se-despidio-de-o-higgins-ante-su-inminente-fichaje-por-la-uc/2026-12-17/200014.html",
-      "fecha_publicacion": "2026-12-17 200014"
-    },
-    {
       "titulo": "Tras día de elecciones: así quedaron tribunales de Disciplina, Honor y Asuntos Patrimoniales de ANFP",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/17/elecciones-en-anfp-asi-quedaron-tribunales-disciplina-honor-patrimonio.shtml",
       "fecha_publicacion": "2026-12-17 17:28"
-    },
-    {
-      "titulo": "Alamos confirmó acercamientos de la U con Alexis Sánchez",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/alamos-confirmo-acercamientos-de-la-u-con-alexis-sanchez/2026-12-17/165942.html",
-      "fecha_publicacion": "2026-12-17 165942"
     },
     {
       "titulo": "Colo Colo oficializa primeros tres ’cortados’ del plantel de cara a una exigente temporada 2027",
@@ -68,16 +68,16 @@
       "fecha_publicacion": "2026-12-17 162607"
     },
     {
-      "titulo": "Marisela Santibáñez no perdonó a Marcelo Díaz por polémico video: destacó a otro referente azul",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/17/marisela-santibanez-no-perdono-a-marcelo-diaz-por-polemico-video-destaco-a-otro-referente-azul.shtml",
-      "fecha_publicacion": "2026-12-17 15:04"
-    },
-    {
       "titulo": "¡Bomba! Alexis Sánchez se acerca a U. de Chile",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/bomba-alexis-sanchez-se-acerca-a-u-de-chile/2026-12-17/133856.html",
       "fecha_publicacion": "2026-12-17 133856"
+    },
+    {
+      "titulo": "Universidad Católica oficializó el fichaje del paraguayo Thiago Servín",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-oficializo-el-fichaje-del-paraguayo-thiago-servin/2026-12-17/131800.html",
+      "fecha_publicacion": "2026-12-17 131800"
     }
   ]
 }
