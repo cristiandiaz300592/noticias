@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-18T19:03:02.659465+00:00",
+  "actualizado": "2026-12-18T19:30:35.783023+00:00",
   "noticias": [
+    {
+      "titulo": "\"Bienvenido a los 100 años\": U. de Chile oficializó la renovación de Charles Aránguiz",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/bienvenido-a-los-100-anos-u-de-chile-oficializo-la-renovacion-de/2026-12-18/155700.html",
+      "fecha_publicacion": "2026-12-18 155700"
+    },
+    {
+      "titulo": "¿La UC quiere a Javier Mascherano como DT?",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/la-uc-quiere-a-javier-mascherano-como-dt/2026-12-18/155548.html",
+      "fecha_publicacion": "2026-12-18 155548"
+    },
     {
       "titulo": "Barticciotto perdió la paciencia con reclamo de hincha azul por arbitrajes: \"La diferencia es abismal\"",
       "fuente": "BioBioChile",
@@ -78,12 +90,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/alamos-confirmo-acercamientos-de-la-u-con-alexis-sanchez/2026-12-17/165942.html",
       "fecha_publicacion": "2026-12-17 165942"
-    },
-    {
-      "titulo": "¡Bomba! Alexis Sánchez se acerca a U. de Chile",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/bomba-alexis-sanchez-se-acerca-a-u-de-chile/2026-12-17/133856.html",
-      "fecha_publicacion": "2026-12-17 133856"
     }
   ]
 }
