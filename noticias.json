@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-18T12:00:40.109616+00:00",
+  "actualizado": "2026-12-18T12:30:33.820187+00:00",
   "noticias": [
+    {
+      "titulo": "Limache manda al frente a Milad y sale al paso de ANFP por sumarse a denuncia: acusan filtración",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/18/limache-manda-al-frente-a-milad-y-sale-al-paso-de-anfp-por-sumarse-a-denuncia-acusan-filtracion.shtml",
+      "fecha_publicacion": "2026-12-18 09:23"
+    },
     {
       "titulo": "Manuel Mayo por Alexis Sánchez: \"Quién no quisiera contar con él\"",
       "fuente": "Cooperativa",
@@ -36,6 +42,12 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/17/elecciones-en-anfp-asi-quedaron-tribunales-disciplina-honor-patrimonio.shtml",
       "fecha_publicacion": "2026-12-17 17:28"
+    },
+    {
+      "titulo": "Alamos confirmó acercamientos de la U con Alexis Sánchez",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/alamos-confirmo-acercamientos-de-la-u-con-alexis-sanchez/2026-12-17/165942.html",
+      "fecha_publicacion": "2026-12-17 165942"
     },
     {
       "titulo": "Colo Colo oficializa primeros tres ’cortados’ del plantel de cara a una exigente temporada 2027",
@@ -74,12 +86,6 @@
       "fecha_publicacion": "2026-12-17 14:04"
     },
     {
-      "titulo": "¡Bomba! Alexis Sánchez se acerca a U. de Chile",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/bomba-alexis-sanchez-se-acerca-a-u-de-chile/2026-12-17/133856.html",
-      "fecha_publicacion": "2026-12-17 133856"
-    },
-    {
       "titulo": "Universidad Católica oficializó el fichaje del paraguayo Thiago Servín",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-oficializo-el-fichaje-del-paraguayo-thiago-servin/2026-12-17/131800.html",
@@ -92,16 +98,16 @@
       "fecha_publicacion": "2026-12-17 13:05"
     },
     {
-      "titulo": "La Roja sub 20 sufrió dura goleada ante Uruguay en gira preparatoria para el Sudamericano",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/la-roja-sub-20-sufrio-dura-goleada-ante-uruguay-en-gira-preparatoria/2026-12-17/123904.html",
-      "fecha_publicacion": "2026-12-17 123904"
-    },
-    {
       "titulo": "Aquino reveló complejo drama familiar que le afectó durante su paso por Colo Colo",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/aquino-revelo-complejo-drama-familiar-que-le-afecto-durante-su-paso-por/2026-12-17/122718.html",
       "fecha_publicacion": "2026-12-17 122718"
+    },
+    {
+      "titulo": "Caszely festejó el año de Colo Colo con recado a la U: \"Las copitas chicas las dejamos de lado\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/caszely-festejo-el-ano-de-colo-colo-con-recado-a-la-u-las-copitas/2026-12-17/101439.html",
+      "fecha_publicacion": "2026-12-17 101439"
     }
   ]
 }
