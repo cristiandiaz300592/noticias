@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-19T17:30:35.484363+00:00",
+  "actualizado": "2026-12-19T18:00:35.294410+00:00",
   "noticias": [
+    {
+      "titulo": "U. de Chile presentó oferta para obtener préstamo de Rey Domenech desde Boca",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/u-de-chile-presento-oferta-para-obtener-prestamo-de-rey-domenech-desde/2026-12-19/144003.html",
+      "fecha_publicacion": "2026-12-19 144003"
+    },
+    {
+      "titulo": "Tras su viaje a Venezuela: La Roja sub 20 citó a Gedeón Díaz",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/tras-su-viaje-a-venezuela-la-roja-sub-20-cito-a-gedeon-diaz/2026-12-19/143059.html",
+      "fecha_publicacion": "2026-12-19 143059"
+    },
     {
       "titulo": "Caszely: La selección es un circo, Pellegrini es demasiado inteligente como para venir",
       "fuente": "Cooperativa",
@@ -26,28 +38,16 @@
       "fecha_publicacion": "2026-12-18 170753"
     },
     {
-      "titulo": "¿La UC quiere a Javier Mascherano como DT?",
+      "titulo": "\"Bienvenido a los 100 años\": U. de Chile oficializó la renovación de Charles Aránguiz",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/la-uc-quiere-a-javier-mascherano-como-dt/2026-12-18/155548.html",
-      "fecha_publicacion": "2026-12-18 155548"
-    },
-    {
-      "titulo": "La U se ilusiona con Matías Dituro para el 2027",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-u-se-ilusiona-con-matias-dituro-para-el-2027/2026-12-18/141613.html",
-      "fecha_publicacion": "2026-12-18 141613"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/bienvenido-a-los-100-anos-u-de-chile-oficializo-la-renovacion-de/2026-12-18/155700.html",
+      "fecha_publicacion": "2026-12-18 155700"
     },
     {
       "titulo": "Felipe Mora: Estoy contento de volver al club del que soy hincha",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/felipe-mora-estoy-contento-de-volver-al-club-del-que-soy-hincha/2026-12-18/130725.html",
       "fecha_publicacion": "2026-12-18 130725"
-    },
-    {
-      "titulo": "Agustín Arce lidera a los jugadores que más se valorizaron en Liga de Primera",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/agustin-arce-lidera-a-los-jugadores-que-mas-se-valorizaron-en-liga-de/2026-12-18/121134.html",
-      "fecha_publicacion": "2026-12-18 121134"
     }
   ]
 }
