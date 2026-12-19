@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-19T17:00:35.877676+00:00",
+  "actualizado": "2026-12-19T17:30:35.484363+00:00",
   "noticias": [
+    {
+      "titulo": "Caszely: La selección es un circo, Pellegrini es demasiado inteligente como para venir",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/caszely-la-seleccion-es-un-circo-pellegrini-es-demasiado-inteligente/2026-12-19/135910.html",
+      "fecha_publicacion": "2026-12-19 135910"
+    },
     {
       "titulo": "Se baja como candidato a La Roja: Gustavo Álvarez dejó Liga de Quito para negociar con Independiente",
       "fuente": "BioBioChile",
@@ -24,12 +30,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/la-uc-quiere-a-javier-mascherano-como-dt/2026-12-18/155548.html",
       "fecha_publicacion": "2026-12-18 155548"
-    },
-    {
-      "titulo": "Barticciotto perdió la paciencia con reclamo de hincha azul por arbitrajes: \"La diferencia es abismal\"",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/18/barticciotto-perdio-la-paciencia-con-reclamo-de-hincha-azul-por-arbitrajes-la-diferencia-es-abismal.shtml",
-      "fecha_publicacion": "2026-12-18 14:49"
     },
     {
       "titulo": "La U se ilusiona con Matías Dituro para el 2027",
