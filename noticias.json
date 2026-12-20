@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T23:30:30.146238+00:00",
+  "actualizado": "2026-12-20T00:00:38.768832+00:00",
   "noticias": [
     {
       "titulo": "Venezuela ridiculizó a La Roja por Gedeón Díaz: publicó fotos minutos después de ser citado por Chile",
@@ -12,6 +12,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/universidad-de-chile-dijo-adios-a-cristopher-toselli/2026-12-19/173944.html",
       "fecha_publicacion": "2026-12-19 173944"
+    },
+    {
+      "titulo": "U. de Chile presentó oferta para obtener préstamo de Rey Domenech desde Boca",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/u-de-chile-presento-oferta-para-obtener-prestamo-de-rey-domenech-desde/2026-12-19/144003.html",
+      "fecha_publicacion": "2026-12-19 144003"
     },
     {
       "titulo": "Tras su viaje a Venezuela: La Roja sub 20 citó a Gedeón Díaz",
@@ -30,12 +36,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-oficializo-la-compra-del-pase-de-alvaro-madrid-a-everton/2026-12-18/193545.html",
       "fecha_publicacion": "2026-12-18 193545"
-    },
-    {
-      "titulo": "\"Bienvenido a los 100 años\": U. de Chile oficializó la renovación de Charles Aránguiz",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/bienvenido-a-los-100-anos-u-de-chile-oficializo-la-renovacion-de/2026-12-18/155700.html",
-      "fecha_publicacion": "2026-12-18 155700"
     }
   ]
 }
