@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-22T20:00:36.606303+00:00",
+  "actualizado": "2026-12-22T20:30:32.280735+00:00",
   "noticias": [
+    {
+      "titulo": "Lucas Soto se perfila como una alternativa para Colo Colo en 2027",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/lucas-soto-se-perfila-como-una-alternativa-para-colo-colo-en-2027/2026-12-22/171958.html",
+      "fecha_publicacion": "2026-12-22 171958"
+    },
+    {
+      "titulo": "Poda masiva: Unión Española informó salidas de 13 jugadores",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/union-espanola/poda-masiva-union-espanola-informo-salidas-de-13-jugadores/2026-12-22/170903.html",
+      "fecha_publicacion": "2026-12-22 170903"
+    },
     {
       "titulo": "Con Conmebol atenta: el llamado de Milad al ministro del Deporte para defender a casas de apuestas",
       "fuente": "BioBioChile",
@@ -50,6 +62,12 @@
       "fecha_publicacion": "2026-12-22 150505"
     },
     {
+      "titulo": "Pérez Lázaro por llegada de Pellerano: Era el mejor perfil para la UC",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/perez-lazaro-por-llegada-de-pellerano-era-el-mejor-perfil-para-la-uc/2026-12-22/150212.html",
+      "fecha_publicacion": "2026-12-22 150212"
+    },
+    {
       "titulo": "Jaime Pizarro por decisión de Gedeón Díaz de jugar por Venezuela: Acompañamos este proceso",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/jaime-pizarro-por-decision-de-gedeon-diaz-de-jugar-por-venezuela/2026-12-22/143639.html",
@@ -84,12 +102,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/21/nublense-reconocio-prohibicion-temporal-de-registro-de-jugadores-explico-motivo-y-pasos-a-seguir.shtml",
       "fecha_publicacion": "2026-12-21 23:54"
-    },
-    {
-      "titulo": "Felipe Mora y su retorno a la U: Significa mucho volver para los 100 años",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/felipe-mora-y-su-retorno-a-la-u-significa-mucho-volver-para-los-100-anos/2026-12-21/164042.html",
-      "fecha_publicacion": "2026-12-21 164042"
     },
     {
       "titulo": "\"Primer refuerzo para nuestros 100 años\": La U oficializó el regreso de Felipe Mora",
