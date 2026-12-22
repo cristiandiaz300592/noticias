@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-22T00:00:36.612356+00:00",
+  "actualizado": "2026-12-22T00:30:32.823345+00:00",
   "noticias": [
+    {
+      "titulo": "Presidente de Limache tranquilo tras descargos en Tribunal: \"Descendieron y esperaban el escritorio\"",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/21/presidente-de-limache-tranquilo-tras-descargos-en-tribunal-descendieron-y-esperaban-el-escritorio.shtml",
+      "fecha_publicacion": "2026-12-21 21:20"
+    },
     {
       "titulo": "Qué pasa con el futuro de Alexis: Su situación en el CF Montreal y los acercamientos de la U y Colo Colo",
       "fuente": "Emol",
@@ -90,12 +96,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-anuncio-al-argentino-cristian-pellerano-como-su/2026-12-21/131715.html",
       "fecha_publicacion": "2026-12-21 131715"
-    },
-    {
-      "titulo": "Erick Pulgar volvió a manifestar su fanatismo: \"Yo soy de Colo Colo\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/erick-pulgar-volvio-a-manifestar-su-fanatismo-yo-soy-de-colo-colo/2026-12-21/124345.html",
-      "fecha_publicacion": "2026-12-21 124345"
     }
   ]
 }
