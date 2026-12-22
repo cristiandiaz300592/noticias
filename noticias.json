@@ -1,11 +1,29 @@
 {
-  "actualizado": "2026-12-22T19:00:34.717131+00:00",
+  "actualizado": "2026-12-22T19:30:30.027945+00:00",
   "noticias": [
+    {
+      "titulo": "ANFP publicó informe nueve días después de la final de Copa Chile: Explica la roja a Alarcón",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/anfp-publico-informe-nueve-dias-despues-de-la-final-de-copa-chile/2026-12-22/160933.html",
+      "fecha_publicacion": "2026-12-22 160933"
+    },
+    {
+      "titulo": "\"Son un desastre\": Revelan por qué fue expulsado Garnero en su último partido con la UC",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/son-un-desastre-revelan-por-que-fue-expulsado-garnero-en-su-ultimo/2026-12-22/160705.html",
+      "fecha_publicacion": "2026-12-22 160705"
+    },
     {
       "titulo": "Santiago Morning no desciende: el ’salvataje’ del directorio ANFP tras desafiliación de Santiago City",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/22/santiago-morning-no-desciende-el-salvataje-del-directorio-anfp-tras-desafiliacion-de-santiago-city.shtml",
       "fecha_publicacion": "2026-12-22 15:52"
+    },
+    {
+      "titulo": "Movidas: Colo Colo oficializa a Arnaldo Castillo, Católica amarra nuevo refuerzo y Toselli encuentra club",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/22/1220704/movidas-catolica-colocolo-u.html",
+      "fecha_publicacion": "2026-12-22 15:16"
     },
     {
       "titulo": "Cruzados: Medel termina contrato el 31 de diciembre, siempre tendrá las puertas abiertas",
@@ -50,28 +68,10 @@
       "fecha_publicacion": "2026-12-22 111124"
     },
     {
-      "titulo": "Edwin van der Sar sorprendió con mención a Colo Colo en la despedida de Tevez",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/edwin-van-der-sar-sorprendio-con-mencion-a-colo-colo-en-la-despedida-de/2026-12-22/103750.html",
-      "fecha_publicacion": "2026-12-22 103750"
-    },
-    {
-      "titulo": "El lío ante la FIFA que tiene a Ñublense sin poder inscribir jugadores",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/22/1220669/nublense-fifa-inscribir-jugadores-sancion.html",
-      "fecha_publicacion": "2026-12-22 10:19"
-    },
-    {
       "titulo": "Ñublense reconoció prohibición temporal de registro de jugadores: explicó motivo y pasos a seguir",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/21/nublense-reconocio-prohibicion-temporal-de-registro-de-jugadores-explico-motivo-y-pasos-a-seguir.shtml",
       "fecha_publicacion": "2026-12-21 23:54"
-    },
-    {
-      "titulo": "Presidente de Limache tranquilo tras descargos en Tribunal: \"Descendieron y esperaban el escritorio\"",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/21/presidente-de-limache-tranquilo-tras-descargos-en-tribunal-descendieron-y-esperaban-el-escritorio.shtml",
-      "fecha_publicacion": "2026-12-21 21:20"
     },
     {
       "titulo": "Felipe Mora y su retorno a la U: Significa mucho volver para los 100 años",
