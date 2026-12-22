@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-22T21:30:32.783592+00:00",
+  "actualizado": "2026-12-22T22:00:31.609379+00:00",
   "noticias": [
+    {
+      "titulo": "Unión Española se suma a las \"podas\": anunció salida de once futbolistas tras no lograr ascenso",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/22/union-espanola-se-suma-a-las-podas-anuncio-salida-de-once-futbolistas-tras-no-lograr-ascenso.shtml",
+      "fecha_publicacion": "2026-12-22 18:58"
+    },
+    {
+      "titulo": "Aránguiz y los 100 años de la U: \"Vamos a trabajar para estar a la altura\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/aranguiz-y-los-100-anos-de-la-u-vamos-a-trabajar-para-estar-a-la/2026-12-22/184451.html",
+      "fecha_publicacion": "2026-12-22 184451"
+    },
     {
       "titulo": "Lucas Soto se perfila como una alternativa para Colo Colo en 2027",
       "fuente": "Cooperativa",
@@ -30,6 +42,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/francisco-salinas-arribo-a-santiago-para-sumarse-a-la-uc/2026-12-22/163840.html",
       "fecha_publicacion": "2026-12-22 163840"
+    },
+    {
+      "titulo": "ANFP publicó informe nueve días después de la final de Copa Chile: Explica la roja a Alarcón",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/anfp-publico-informe-nueve-dias-despues-de-la-final-de-copa-chile/2026-12-22/160933.html",
+      "fecha_publicacion": "2026-12-22 160933"
     },
     {
       "titulo": "\"Son un desastre\": Revelan por qué fue expulsado Garnero en su último partido con la UC",
@@ -68,6 +86,12 @@
       "fecha_publicacion": "2026-12-22 143639"
     },
     {
+      "titulo": "Colo Colo gestiona amistoso en Argentina para cerrar la pretemporada",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-gestiona-amistoso-en-argentina-para-cerrar-la-pretemporada/2026-12-22/143135.html",
+      "fecha_publicacion": "2026-12-22 143135"
+    },
+    {
       "titulo": "Arnaldo Castillo fue presentado en Colo Colo: Llegar al más grande es una presión",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/arnaldo-castillo-fue-presentado-en-colo-colo-llegar-al-mas-grande-es/2026-12-22/142510.html",
@@ -84,18 +108,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/pellerano-nuevo-dt-de-la-uc-la-licencia-conmebol-no-es-un-problema-ya/2026-12-22/122829.html",
       "fecha_publicacion": "2026-12-22 122829"
-    },
-    {
-      "titulo": "Gerente deportivo de la UC defendió contratación de Pellerano: Es el indicado",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/gerente-deportivo-de-la-uc-defendio-contratacion-de-pellerano-es-el/2026-12-22/111124.html",
-      "fecha_publicacion": "2026-12-22 111124"
-    },
-    {
-      "titulo": "Ñublense reconoció prohibición temporal de registro de jugadores: explicó motivo y pasos a seguir",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/21/nublense-reconocio-prohibicion-temporal-de-registro-de-jugadores-explico-motivo-y-pasos-a-seguir.shtml",
-      "fecha_publicacion": "2026-12-21 23:54"
     },
     {
       "titulo": "\"Primer refuerzo para nuestros 100 años\": La U oficializó el regreso de Felipe Mora",
