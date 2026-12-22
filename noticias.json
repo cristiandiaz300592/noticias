@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T22:30:34.268634+00:00",
+  "actualizado": "2026-12-22T23:00:37.940989+00:00",
   "noticias": [
     {
       "titulo": "Unión Española se suma a las \"podas\": anunció salida de once futbolistas tras no lograr ascenso",
@@ -38,12 +38,6 @@
       "fecha_publicacion": "2026-12-22 164613"
     },
     {
-      "titulo": "Francisco Salinas arribó a Santiago para sumarse a la UC",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/francisco-salinas-arribo-a-santiago-para-sumarse-a-la-uc/2026-12-22/163840.html",
-      "fecha_publicacion": "2026-12-22 163840"
-    },
-    {
       "titulo": "ANFP publicó informe nueve días después de la final de Copa Chile: Explica la roja a Alarcón",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/anfp-publico-informe-nueve-dias-despues-de-la-final-de-copa-chile/2026-12-22/160933.html",
@@ -66,12 +60,6 @@
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/22/1220704/movidas-catolica-colocolo-u.html",
       "fecha_publicacion": "2026-12-22 15:16"
-    },
-    {
-      "titulo": "Cruzados: Medel termina contrato el 31 de diciembre, siempre tendrá las puertas abiertas",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/cruzados-medel-termina-contrato-el-31-de-diciembre-siempre-tendra-las/2026-12-22/150505.html",
-      "fecha_publicacion": "2026-12-22 150505"
     },
     {
       "titulo": "Pérez Lázaro por llegada de Pellerano: Era el mejor perfil para la UC",
@@ -104,10 +92,22 @@
       "fecha_publicacion": "2026-12-22 142146"
     },
     {
+      "titulo": "Arnaldo Castillo y su \"vuelta larga\" hasta Colo Colo: Ha sido necesaria para madurar",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/arnaldo-castillo-y-su-vuelta-larga-hasta-colo-colo-ha-sido-necesaria/2026-12-22/141237.html",
+      "fecha_publicacion": "2026-12-22 141237"
+    },
+    {
       "titulo": "Pellerano, nuevo DT de la UC: La Licencia Conmebol no es un problema, ya está tramitada",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/pellerano-nuevo-dt-de-la-uc-la-licencia-conmebol-no-es-un-problema-ya/2026-12-22/122829.html",
       "fecha_publicacion": "2026-12-22 122829"
+    },
+    {
+      "titulo": "Gerente deportivo de la UC defendió contratación de Pellerano: Es el indicado",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/gerente-deportivo-de-la-uc-defendio-contratacion-de-pellerano-es-el/2026-12-22/111124.html",
+      "fecha_publicacion": "2026-12-22 111124"
     },
     {
       "titulo": "\"Primer refuerzo para nuestros 100 años\": La U oficializó el regreso de Felipe Mora",
