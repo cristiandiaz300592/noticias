@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-22T23:00:37.940989+00:00",
+  "actualizado": "2026-12-22T23:30:28.409325+00:00",
   "noticias": [
+    {
+      "titulo": "Fernández Vial seguirá esperando por su futuro: Consejo de ANFA se aplazó por falta de quórum",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/22/fernandez-vial-seguira-esperando-por-su-futuro-consejo-de-anfa-se-aplazo-por-falta-de-quorum.shtml",
+      "fecha_publicacion": "2026-12-22 20:12"
+    },
+    {
+      "titulo": "Vuelco en el descenso de Santiago Morning y se mantendría en el profesionalismo",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/22/1220751/santiago-morning-descenso.html",
+      "fecha_publicacion": "2026-12-22 19:06"
+    },
     {
       "titulo": "Unión Española se suma a las \"podas\": anunció salida de once futbolistas tras no lograr ascenso",
       "fuente": "BioBioChile",
@@ -108,18 +120,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/gerente-deportivo-de-la-uc-defendio-contratacion-de-pellerano-es-el/2026-12-22/111124.html",
       "fecha_publicacion": "2026-12-22 111124"
-    },
-    {
-      "titulo": "\"Primer refuerzo para nuestros 100 años\": La U oficializó el regreso de Felipe Mora",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/primer-refuerzo-para-nuestros-100-anos-la-u-oficializo-el-regreso-de/2026-12-21/162321.html",
-      "fecha_publicacion": "2026-12-21 162321"
-    },
-    {
-      "titulo": "Gedeón Díaz fue liberado de la Roja sub 20 tras anunciar que jugará el Sudamericano por Venezuela",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/gedeon-diaz-fue-liberado-de-la-roja-sub-20-tras-anunciar-que-jugara-el/2026-12-21/144901.html",
-      "fecha_publicacion": "2026-12-21 144901"
     }
   ]
 }
