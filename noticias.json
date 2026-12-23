@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-23T15:30:30.518318+00:00",
+  "actualizado": "2026-12-23T16:00:38.834664+00:00",
   "noticias": [
+    {
+      "titulo": "Colo Colo tiene en carpeta a Moisés Paniagua, una de las joyas del fútbol boliviano",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-tiene-en-carpeta-a-moises-paniagua-una-de-las-joyas-del/2026-12-23/123906.html",
+      "fecha_publicacion": "2026-12-23 123906"
+    },
     {
       "titulo": "Joaquín Montecinos estalla por filtración en caso Limache y anuncia querella contra la ANFP",
       "fuente": "BioBioChile",
@@ -18,6 +24,12 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/23/como-argentina-y-brasil-legislaron-contra-casas-de-apuestas-no-es-como-dicen-en-chile.shtml",
       "fecha_publicacion": "2026-12-23 10:45"
+    },
+    {
+      "titulo": "Pellerano destacó el liderazgo de Zampedri y fijó la meta de la UC",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/pellerano-destaco-el-liderazgo-de-zampedri-y-fijo-la-meta-de-la-uc/2026-12-23/103359.html",
+      "fecha_publicacion": "2026-12-23 103359"
     },
     {
       "titulo": "Captan a Alexis Sánchez jugando ’pichanga’ en Tocopilla: anotó gol y corrió a dedicárselo a su hija",
@@ -60,12 +72,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/tas-rechazo-apelacion-y-la-u-buscara-alternativas-ante-castigo-de-la/2026-12-22/164613.html",
       "fecha_publicacion": "2026-12-22 164613"
-    },
-    {
-      "titulo": "ANFP publicó informe nueve días después de la final de Copa Chile: Explica la roja a Alarcón",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/anfp-publico-informe-nueve-dias-despues-de-la-final-de-copa-chile/2026-12-22/160933.html",
-      "fecha_publicacion": "2026-12-22 160933"
     },
     {
       "titulo": "Cruzados: Medel termina contrato el 31 de diciembre, siempre tendrá las puertas abiertas",
