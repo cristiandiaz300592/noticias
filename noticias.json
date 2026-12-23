@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-23T17:30:30.809259+00:00",
+  "actualizado": "2026-12-23T17:58:41.469357+00:00",
   "noticias": [
+    {
+      "titulo": "Universidad de Chile avanzó en las negociaciones para fichar a Dituro",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/universidad-de-chile-avanzo-en-las-negociaciones-para-fichar-a-dituro/2026-12-23/145303.html",
+      "fecha_publicacion": "2026-12-23 145303"
+    },
+    {
+      "titulo": "Lucas Bovaglio se queda en Rancagua: DT renovó con O’Higgins tras intenso 2026",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/23/ohiggins-confirma-renovacion-del-tecnico-lucas-bovaglio.shtml",
+      "fecha_publicacion": "2026-12-23 14:52"
+    },
+    {
+      "titulo": "Colo Colo avanzó en el fichaje de Bruno Barticciotto",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-avanzo-en-el-fichaje-de-bruno-barticciotto/2026-12-23/142731.html",
+      "fecha_publicacion": "2026-12-23 142731"
+    },
     {
       "titulo": "La U volvió a la carga por Ignacio Lago y envió oferta formal a Colón de Santa Fe",
       "fuente": "Cooperativa",
@@ -36,6 +54,12 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/23/joaquin-montecinos-estalla-por-filtracion-en-caso-limache-y-anuncia-querella-contra-la-anfp.shtml",
       "fecha_publicacion": "2026-12-23 11:55"
+    },
+    {
+      "titulo": "Claro explicó salida de Medel: Está la convicción de iniciar un nuevo ciclo con sangre nueva",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/claro-explico-salida-de-medel-esta-la-conviccion-de-iniciar-un-nuevo/2026-12-23/104837.html",
+      "fecha_publicacion": "2026-12-23 104837"
     },
     {
       "titulo": "Cómo Argentina y Brasil legislaron contra casas de apuestas y no es el ’terror’ que vaticinan en Chile",
@@ -74,22 +98,10 @@
       "fecha_publicacion": "2026-12-22 20:12"
     },
     {
-      "titulo": "Unión Española se suma a las \"podas\": anunció salida de once futbolistas tras no lograr ascenso",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/22/union-espanola-se-suma-a-las-podas-anuncio-salida-de-once-futbolistas-tras-no-lograr-ascenso.shtml",
-      "fecha_publicacion": "2026-12-22 18:58"
-    },
-    {
       "titulo": "TAS rechazó apelación y la U \"buscará alternativas\" ante castigo de la Conmebol",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/tas-rechazo-apelacion-y-la-u-buscara-alternativas-ante-castigo-de-la/2026-12-22/164613.html",
       "fecha_publicacion": "2026-12-22 164613"
-    },
-    {
-      "titulo": "Arnaldo Castillo fue presentado en Colo Colo: Llegar al más grande es una presión",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/arnaldo-castillo-fue-presentado-en-colo-colo-llegar-al-mas-grande-es/2026-12-22/142510.html",
-      "fecha_publicacion": "2026-12-22 142510"
     }
   ]
 }
