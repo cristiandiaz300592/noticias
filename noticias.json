@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-23T16:30:32.779214+00:00",
+  "actualizado": "2026-12-23T17:00:38.883387+00:00",
   "noticias": [
+    {
+      "titulo": "O'Higgins confirmó la renovación de Lucas Bovaglio",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/ohiggins/o-higgins-confirmo-la-renovacion-de-lucas-bovaglio/2026-12-23/135454.html",
+      "fecha_publicacion": "2026-12-23 135454"
+    },
+    {
+      "titulo": "Audax Italiano anunció al argentino Ezequiel Medrán como su nuevo entrenador",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/audax-italiano/audax-italiano-anuncio-al-argentino-ezequiel-medran-como-su-nuevo/2026-12-23/133653.html",
+      "fecha_publicacion": "2026-12-23 133653"
+    },
     {
       "titulo": "Tribunal golpea arcas de ANFP y la condena a pagar casi mil millones de pesos a Deportes Santa Cruz",
       "fuente": "BioBioChile",
@@ -30,12 +42,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/23/como-argentina-y-brasil-legislaron-contra-casas-de-apuestas-no-es-como-dicen-en-chile.shtml",
       "fecha_publicacion": "2026-12-23 10:45"
-    },
-    {
-      "titulo": "Pellerano destacó el liderazgo de Zampedri y fijó la meta de la UC",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/pellerano-destaco-el-liderazgo-de-zampedri-y-fijo-la-meta-de-la-uc/2026-12-23/103359.html",
-      "fecha_publicacion": "2026-12-23 103359"
     },
     {
       "titulo": "Captan a Alexis Sánchez jugando ’pichanga’ en Tocopilla: anotó gol y corrió a dedicárselo a su hija",
@@ -102,12 +108,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/mosa-llegaran-por-lo-menos-un-par-mas-de-refuerzos-a-colo-colo/2026-12-22/142146.html",
       "fecha_publicacion": "2026-12-22 142146"
-    },
-    {
-      "titulo": "Gerente deportivo de la UC defendió contratación de Pellerano: Es el indicado",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/gerente-deportivo-de-la-uc-defendio-contratacion-de-pellerano-es-el/2026-12-22/111124.html",
-      "fecha_publicacion": "2026-12-22 111124"
     }
   ]
 }
