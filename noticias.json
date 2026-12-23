@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-23T19:30:33.779542+00:00",
+  "actualizado": "2026-12-23T20:00:33.783702+00:00",
   "noticias": [
+    {
+      "titulo": "Con cuatro títulos: Erick Wiemberg cerró su etapa en Colo Colo",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/con-cuatro-titulos-erick-wiemberg-cerro-su-etapa-en-colo-colo/2026-12-23/164952.html",
+      "fecha_publicacion": "2026-12-23 164952"
+    },
+    {
+      "titulo": "Huachipato es el club al que Independiente adeuda más dinero",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/huachipato/huachipato-es-el-club-al-que-independiente-adeuda-mas-dinero/2026-12-23/163943.html",
+      "fecha_publicacion": "2026-12-23 163943"
+    },
+    {
+      "titulo": "Histórica referente de la U Isabel Berríos fue declarada Hija Ilustre de Cerro Navia",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/historica-referente-de-la-u-isabel-berrios-fue-declarada-hija-ilustre-de/2026-12-23/163656.html",
+      "fecha_publicacion": "2026-12-23 163656"
+    },
+    {
+      "titulo": "Audax y O'Higgins oficializaron sus entrenadores para el 2027",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/23/1220843/tecnico-audax-ohiggins-bovaglio-medran.html",
+      "fecha_publicacion": "2026-12-23 16:24"
+    },
     {
       "titulo": "La U entró en tierra derecha para sumar a Rey Domenech, \"regalón de Gago\"",
       "fuente": "Cooperativa",
@@ -50,6 +74,12 @@
       "fecha_publicacion": "2026-12-23 13:11"
     },
     {
+      "titulo": "Colo Colo tiene en carpeta a Moisés Paniagua, una de las joyas del fútbol boliviano",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-tiene-en-carpeta-a-moises-paniagua-una-de-las-joyas-del/2026-12-23/123906.html",
+      "fecha_publicacion": "2026-12-23 123906"
+    },
+    {
       "titulo": "Joaquín Montecinos estalla por filtración en caso Limache y anuncia querella contra la ANFP",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/23/joaquin-montecinos-estalla-por-filtracion-en-caso-limache-y-anuncia-querella-contra-la-anfp.shtml",
@@ -66,12 +96,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/23/como-argentina-y-brasil-legislaron-contra-casas-de-apuestas-no-es-como-dicen-en-chile.shtml",
       "fecha_publicacion": "2026-12-23 10:45"
-    },
-    {
-      "titulo": "Pellerano destacó el liderazgo de Zampedri y fijó la meta de la UC",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/pellerano-destaco-el-liderazgo-de-zampedri-y-fijo-la-meta-de-la-uc/2026-12-23/103359.html",
-      "fecha_publicacion": "2026-12-23 103359"
     },
     {
       "titulo": "Captan a Alexis Sánchez jugando ’pichanga’ en Tocopilla: anotó gol y corrió a dedicárselo a su hija",
