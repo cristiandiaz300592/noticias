@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-23T22:30:31.944423+00:00",
+  "actualizado": "2026-12-23T23:00:37.789386+00:00",
   "noticias": [
+    {
+      "titulo": "Clubes del fútbol chileno salen en defensa de las casas de apuestas ilegales",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/23/clubes-del-futbol-chileno-salen-en-defensa-de-las-casas-de-apuestas-ilegales.shtml",
+      "fecha_publicacion": "2026-12-23 19:54"
+    },
+    {
+      "titulo": "Pavez reveló el \"error\" que lo perjudicó en Colo Colo y marcó el aspecto en que \"hay mucha diferencia\" entre el fútbol chileno y el peruano",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/23/1220866/esteban-pavez-colocolo-alianza-lima.html",
+      "fecha_publicacion": "2026-12-23 19:31"
+    },
     {
       "titulo": "Milei sorprendió con crítica a Fernando Gago: \"Por eso no me gusta\"",
       "fuente": "Cooperativa",
@@ -108,18 +120,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/23/como-argentina-y-brasil-legislaron-contra-casas-de-apuestas-no-es-como-dicen-en-chile.shtml",
       "fecha_publicacion": "2026-12-23 10:45"
-    },
-    {
-      "titulo": "Captan a Alexis Sánchez jugando ’pichanga’ en Tocopilla: anotó gol y corrió a dedicárselo a su hija",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/23/captan-a-alexis-sanchez-jugando-pichanga-en-tocopilla-anoto-gol-y-corrio-a-dedicarselo-a-su-hija.shtml",
-      "fecha_publicacion": "2026-12-23 10:15"
-    },
-    {
-      "titulo": "Pellerano y las críticas a su inexperiencia como DT: Entrenador quise ser toda mi vida",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/pellerano-y-las-criticas-a-su-inexperiencia-como-dt-entrenador-quise/2026-12-23/095458.html",
-      "fecha_publicacion": "2026-12-23 095458"
     }
   ]
 }
