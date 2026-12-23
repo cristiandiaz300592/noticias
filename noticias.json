@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-23T12:30:32.726909+00:00",
+  "actualizado": "2026-12-23T13:00:37.249199+00:00",
   "noticias": [
+    {
+      "titulo": "La presentación de Cristián Pellerano como DT de la UC",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/la-presentacion-de-cristian-pellerano-como-dt-de-la-uc/2026-12-23/094015.html",
+      "fecha_publicacion": "2026-12-23 094015"
+    },
     {
       "titulo": "[VIDEO] ¡Comenzó su trabajo! Cristián Pellerano recorrió las instalaciones de la UC",
       "fuente": "Cooperativa",
@@ -38,16 +44,16 @@
       "fecha_publicacion": "2026-12-22 184451"
     },
     {
-      "titulo": "Poda masiva: Unión Española informó salidas de 13 jugadores",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/union-espanola/poda-masiva-union-espanola-informo-salidas-de-13-jugadores/2026-12-22/170903.html",
-      "fecha_publicacion": "2026-12-22 170903"
-    },
-    {
       "titulo": "Con Conmebol atenta: el llamado de Milad al ministro del Deporte para defender a casas de apuestas",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/22/el-llamado-de-milad-al-ministro-del-deporte-para-defender-a-casas-de-apuestas.shtml",
       "fecha_publicacion": "2026-12-22 16:52"
+    },
+    {
+      "titulo": "TAS rechazó apelación y la U \"buscará alternativas\" ante castigo de la Conmebol",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/tas-rechazo-apelacion-y-la-u-buscara-alternativas-ante-castigo-de-la/2026-12-22/164613.html",
+      "fecha_publicacion": "2026-12-22 164613"
     },
     {
       "titulo": "ANFP publicó informe nueve días después de la final de Copa Chile: Explica la roja a Alarcón",
@@ -74,12 +80,6 @@
       "fecha_publicacion": "2026-12-22 150505"
     },
     {
-      "titulo": "Pérez Lázaro por llegada de Pellerano: Era el mejor perfil para la UC",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/perez-lazaro-por-llegada-de-pellerano-era-el-mejor-perfil-para-la-uc/2026-12-22/150212.html",
-      "fecha_publicacion": "2026-12-22 150212"
-    },
-    {
       "titulo": "Colo Colo gestiona amistoso en Argentina para cerrar la pretemporada",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-gestiona-amistoso-en-argentina-para-cerrar-la-pretemporada/2026-12-22/143135.html",
@@ -92,10 +92,10 @@
       "fecha_publicacion": "2026-12-22 142510"
     },
     {
-      "titulo": "Mosa: Llegarán \"por lo menos un par más\" de refuerzos a Colo Colo",
+      "titulo": "Pellerano, nuevo DT de la UC: La Licencia Conmebol no es un problema, ya está tramitada",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/mosa-llegaran-por-lo-menos-un-par-mas-de-refuerzos-a-colo-colo/2026-12-22/142146.html",
-      "fecha_publicacion": "2026-12-22 142146"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/pellerano-nuevo-dt-de-la-uc-la-licencia-conmebol-no-es-un-problema-ya/2026-12-22/122829.html",
+      "fecha_publicacion": "2026-12-22 122829"
     },
     {
       "titulo": "Gerente deportivo de la UC defendió contratación de Pellerano: Es el indicado",
