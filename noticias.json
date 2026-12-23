@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T11:00:58.978814+00:00",
+  "actualizado": "2026-12-23T11:30:34.981343+00:00",
   "noticias": [
     {
       "titulo": "¿Se puede negar Colo Colo a que Gedeón Díaz juegue el Sudamericano con Venezuela?",
@@ -26,10 +26,10 @@
       "fecha_publicacion": "2026-12-22 18:58"
     },
     {
-      "titulo": "Lucas Soto se perfila como una alternativa para Colo Colo en 2027",
+      "titulo": "Aránguiz y los 100 años de la U: \"Vamos a trabajar para estar a la altura\"",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/lucas-soto-se-perfila-como-una-alternativa-para-colo-colo-en-2027/2026-12-22/171958.html",
-      "fecha_publicacion": "2026-12-22 171958"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/aranguiz-y-los-100-anos-de-la-u-vamos-a-trabajar-para-estar-a-la/2026-12-22/184451.html",
+      "fecha_publicacion": "2026-12-22 184451"
     },
     {
       "titulo": "Poda masiva: Unión Española informó salidas de 13 jugadores",
@@ -68,16 +68,16 @@
       "fecha_publicacion": "2026-12-22 15:52"
     },
     {
+      "titulo": "Cruzados: Medel termina contrato el 31 de diciembre, siempre tendrá las puertas abiertas",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/cruzados-medel-termina-contrato-el-31-de-diciembre-siempre-tendra-las/2026-12-22/150505.html",
+      "fecha_publicacion": "2026-12-22 150505"
+    },
+    {
       "titulo": "Pérez Lázaro por llegada de Pellerano: Era el mejor perfil para la UC",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/perez-lazaro-por-llegada-de-pellerano-era-el-mejor-perfil-para-la-uc/2026-12-22/150212.html",
       "fecha_publicacion": "2026-12-22 150212"
-    },
-    {
-      "titulo": "Jaime Pizarro por decisión de Gedeón Díaz de jugar por Venezuela: Acompañamos este proceso",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/jaime-pizarro-por-decision-de-gedeon-diaz-de-jugar-por-venezuela/2026-12-22/143639.html",
-      "fecha_publicacion": "2026-12-22 143639"
     },
     {
       "titulo": "Colo Colo gestiona amistoso en Argentina para cerrar la pretemporada",
@@ -98,18 +98,6 @@
       "fecha_publicacion": "2026-12-22 142146"
     },
     {
-      "titulo": "Arnaldo Castillo y su \"vuelta larga\" hasta Colo Colo: Ha sido necesaria para madurar",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/arnaldo-castillo-y-su-vuelta-larga-hasta-colo-colo-ha-sido-necesaria/2026-12-22/141237.html",
-      "fecha_publicacion": "2026-12-22 141237"
-    },
-    {
-      "titulo": "Pellerano, nuevo DT de la UC: La Licencia Conmebol no es un problema, ya está tramitada",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/pellerano-nuevo-dt-de-la-uc-la-licencia-conmebol-no-es-un-problema-ya/2026-12-22/122829.html",
-      "fecha_publicacion": "2026-12-22 122829"
-    },
-    {
       "titulo": "Gerente deportivo de la UC defendió contratación de Pellerano: Es el indicado",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/gerente-deportivo-de-la-uc-defendio-contratacion-de-pellerano-es-el/2026-12-22/111124.html",
@@ -120,6 +108,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/primer-refuerzo-para-nuestros-100-anos-la-u-oficializo-el-regreso-de/2026-12-21/162321.html",
       "fecha_publicacion": "2026-12-21 162321"
+    },
+    {
+      "titulo": "Gedeón Díaz fue liberado de la Roja sub 20 tras anunciar que jugará el Sudamericano por Venezuela",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/gedeon-diaz-fue-liberado-de-la-roja-sub-20-tras-anunciar-que-jugara-el/2026-12-21/144901.html",
+      "fecha_publicacion": "2026-12-21 144901"
     }
   ]
 }
