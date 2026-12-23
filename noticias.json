@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-23T22:00:36.491840+00:00",
+  "actualizado": "2026-12-23T22:30:31.944423+00:00",
   "noticias": [
+    {
+      "titulo": "Milei sorprendió con crítica a Fernando Gago: \"Por eso no me gusta\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/milei-sorprendio-con-critica-a-fernando-gago-por-eso-no-me-gusta/2026-12-23/191612.html",
+      "fecha_publicacion": "2026-12-23 191612"
+    },
     {
       "titulo": "Confirman que ANFP cambió regla de minutos Sub 21 para Liga de Primera y Primera B 2027",
       "fuente": "BioBioChile",
@@ -114,12 +120,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/pellerano-y-las-criticas-a-su-inexperiencia-como-dt-entrenador-quise/2026-12-23/095458.html",
       "fecha_publicacion": "2026-12-23 095458"
-    },
-    {
-      "titulo": "Golpe a las arcas azules: La U perderá millonaria recaudación en Libertadores tras revés en el TAS",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/23/golpe-a-las-arcas-azules-la-u-perdera-millonaria-recaudacion-en-libertadores-tras-reves-en-el-tas.shtml",
-      "fecha_publicacion": "2026-12-23 08:51"
     }
   ]
 }
