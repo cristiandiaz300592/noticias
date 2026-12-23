@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-23T17:00:38.883387+00:00",
+  "actualizado": "2026-12-23T17:30:30.809259+00:00",
   "noticias": [
+    {
+      "titulo": "La U volvió a la carga por Ignacio Lago y envió oferta formal a Colón de Santa Fe",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-u-volvio-a-la-carga-por-ignacio-lago-y-envio-oferta-formal-a-colon-de/2026-12-23/135805.html",
+      "fecha_publicacion": "2026-12-23 135805"
+    },
     {
       "titulo": "O'Higgins confirmó la renovación de Lucas Bovaglio",
       "fuente": "Cooperativa",
@@ -32,16 +38,16 @@
       "fecha_publicacion": "2026-12-23 11:55"
     },
     {
-      "titulo": "Claro explicó salida de Medel: Está la convicción de iniciar un nuevo ciclo con sangre nueva",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/claro-explico-salida-de-medel-esta-la-conviccion-de-iniciar-un-nuevo/2026-12-23/104837.html",
-      "fecha_publicacion": "2026-12-23 104837"
-    },
-    {
       "titulo": "Cómo Argentina y Brasil legislaron contra casas de apuestas y no es el ’terror’ que vaticinan en Chile",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/23/como-argentina-y-brasil-legislaron-contra-casas-de-apuestas-no-es-como-dicen-en-chile.shtml",
       "fecha_publicacion": "2026-12-23 10:45"
+    },
+    {
+      "titulo": "Pellerano destacó el liderazgo de Zampedri y fijó la meta de la UC",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/pellerano-destaco-el-liderazgo-de-zampedri-y-fijo-la-meta-de-la-uc/2026-12-23/103359.html",
+      "fecha_publicacion": "2026-12-23 103359"
     },
     {
       "titulo": "Captan a Alexis Sánchez jugando ’pichanga’ en Tocopilla: anotó gol y corrió a dedicárselo a su hija",
@@ -80,34 +86,10 @@
       "fecha_publicacion": "2026-12-22 164613"
     },
     {
-      "titulo": "Cruzados: Medel termina contrato el 31 de diciembre, siempre tendrá las puertas abiertas",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/cruzados-medel-termina-contrato-el-31-de-diciembre-siempre-tendra-las/2026-12-22/150505.html",
-      "fecha_publicacion": "2026-12-22 150505"
-    },
-    {
-      "titulo": "Pérez Lázaro por llegada de Pellerano: Era el mejor perfil para la UC",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/perez-lazaro-por-llegada-de-pellerano-era-el-mejor-perfil-para-la-uc/2026-12-22/150212.html",
-      "fecha_publicacion": "2026-12-22 150212"
-    },
-    {
-      "titulo": "Colo Colo gestiona amistoso en Argentina para cerrar la pretemporada",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-gestiona-amistoso-en-argentina-para-cerrar-la-pretemporada/2026-12-22/143135.html",
-      "fecha_publicacion": "2026-12-22 143135"
-    },
-    {
       "titulo": "Arnaldo Castillo fue presentado en Colo Colo: Llegar al más grande es una presión",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/arnaldo-castillo-fue-presentado-en-colo-colo-llegar-al-mas-grande-es/2026-12-22/142510.html",
       "fecha_publicacion": "2026-12-22 142510"
-    },
-    {
-      "titulo": "Mosa: Llegarán \"por lo menos un par más\" de refuerzos a Colo Colo",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/mosa-llegaran-por-lo-menos-un-par-mas-de-refuerzos-a-colo-colo/2026-12-22/142146.html",
-      "fecha_publicacion": "2026-12-22 142146"
     }
   ]
 }
