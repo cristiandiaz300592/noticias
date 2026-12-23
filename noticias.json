@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T23:00:37.789386+00:00",
+  "actualizado": "2026-12-23T23:16:09.895348+00:00",
   "noticias": [
     {
       "titulo": "Clubes del fútbol chileno salen en defensa de las casas de apuestas ilegales",
@@ -80,12 +80,6 @@
       "fecha_publicacion": "2026-12-23 135805"
     },
     {
-      "titulo": "O'Higgins confirmó la renovación de Lucas Bovaglio",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/ohiggins/o-higgins-confirmo-la-renovacion-de-lucas-bovaglio/2026-12-23/135454.html",
-      "fecha_publicacion": "2026-12-23 135454"
-    },
-    {
       "titulo": "Audax Italiano anunció al argentino Ezequiel Medrán como su nuevo entrenador",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/audax-italiano/audax-italiano-anuncio-al-argentino-ezequiel-medran-como-su-nuevo/2026-12-23/133653.html",
@@ -120,6 +114,12 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/23/como-argentina-y-brasil-legislaron-contra-casas-de-apuestas-no-es-como-dicen-en-chile.shtml",
       "fecha_publicacion": "2026-12-23 10:45"
+    },
+    {
+      "titulo": "Captan a Alexis Sánchez jugando ’pichanga’ en Tocopilla: anotó gol y corrió a dedicárselo a su hija",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/23/captan-a-alexis-sanchez-jugando-pichanga-en-tocopilla-anoto-gol-y-corrio-a-dedicarselo-a-su-hija.shtml",
+      "fecha_publicacion": "2026-12-23 10:15"
     }
   ]
 }
