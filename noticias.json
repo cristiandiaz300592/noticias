@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T01:00:33.898596+00:00",
+  "actualizado": "2026-12-23T01:30:31.087836+00:00",
   "noticias": [
     {
       "titulo": "Fernández Vial seguirá esperando por su futuro: Consejo de ANFA se aplazó por falta de quórum",
@@ -18,12 +18,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/22/union-espanola-se-suma-a-las-podas-anuncio-salida-de-once-futbolistas-tras-no-lograr-ascenso.shtml",
       "fecha_publicacion": "2026-12-22 18:58"
-    },
-    {
-      "titulo": "Aránguiz y los 100 años de la U: \"Vamos a trabajar para estar a la altura\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/aranguiz-y-los-100-anos-de-la-u-vamos-a-trabajar-para-estar-a-la/2026-12-22/184451.html",
-      "fecha_publicacion": "2026-12-22 184451"
     },
     {
       "titulo": "Lucas Soto se perfila como una alternativa para Colo Colo en 2027",
@@ -120,6 +114,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/gerente-deportivo-de-la-uc-defendio-contratacion-de-pellerano-es-el/2026-12-22/111124.html",
       "fecha_publicacion": "2026-12-22 111124"
+    },
+    {
+      "titulo": "\"Primer refuerzo para nuestros 100 años\": La U oficializó el regreso de Felipe Mora",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/primer-refuerzo-para-nuestros-100-anos-la-u-oficializo-el-regreso-de/2026-12-21/162321.html",
+      "fecha_publicacion": "2026-12-21 162321"
     }
   ]
 }
