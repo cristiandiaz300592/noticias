@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-23T13:30:31.447131+00:00",
+  "actualizado": "2026-12-23T14:00:37.500077+00:00",
   "noticias": [
+    {
+      "titulo": "Claro explicó salida de Medel: Está la convicción de iniciar un nuevo ciclo con sangre nueva",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/claro-explico-salida-de-medel-esta-la-conviccion-de-iniciar-un-nuevo/2026-12-23/104837.html",
+      "fecha_publicacion": "2026-12-23 104837"
+    },
+    {
+      "titulo": "Cómo Argentina y Brasil legislaron contra casas de apuestas y no es el ’terror’ que vaticinan en Chile",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/23/como-argentina-y-brasil-legislaron-contra-casas-de-apuestas-no-es-como-dicen-en-chile.shtml",
+      "fecha_publicacion": "2026-12-23 10:45"
+    },
+    {
+      "titulo": "Pellerano destacó el liderazgo de Zampedri y fijó la meta de la UC",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/pellerano-destaco-el-liderazgo-de-zampedri-y-fijo-la-meta-de-la-uc/2026-12-23/103359.html",
+      "fecha_publicacion": "2026-12-23 103359"
+    },
     {
       "titulo": "Captan a Alexis Sánchez jugando ’pichanga’ en Tocopilla: anotó gol y corrió a dedicárselo a su hija",
       "fuente": "BioBioChile",
@@ -50,6 +68,12 @@
       "fecha_publicacion": "2026-12-22 184451"
     },
     {
+      "titulo": "Lucas Soto se perfila como una alternativa para Colo Colo en 2027",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/lucas-soto-se-perfila-como-una-alternativa-para-colo-colo-en-2027/2026-12-22/171958.html",
+      "fecha_publicacion": "2026-12-22 171958"
+    },
+    {
       "titulo": "Con Conmebol atenta: el llamado de Milad al ministro del Deporte para defender a casas de apuestas",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/22/el-llamado-de-milad-al-ministro-del-deporte-para-defender-a-casas-de-apuestas.shtml",
@@ -86,40 +110,16 @@
       "fecha_publicacion": "2026-12-22 150505"
     },
     {
-      "titulo": "Colo Colo gestiona amistoso en Argentina para cerrar la pretemporada",
+      "titulo": "Pérez Lázaro por llegada de Pellerano: Era el mejor perfil para la UC",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-gestiona-amistoso-en-argentina-para-cerrar-la-pretemporada/2026-12-22/143135.html",
-      "fecha_publicacion": "2026-12-22 143135"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/perez-lazaro-por-llegada-de-pellerano-era-el-mejor-perfil-para-la-uc/2026-12-22/150212.html",
+      "fecha_publicacion": "2026-12-22 150212"
     },
     {
       "titulo": "Arnaldo Castillo fue presentado en Colo Colo: Llegar al más grande es una presión",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/arnaldo-castillo-fue-presentado-en-colo-colo-llegar-al-mas-grande-es/2026-12-22/142510.html",
       "fecha_publicacion": "2026-12-22 142510"
-    },
-    {
-      "titulo": "Pellerano, nuevo DT de la UC: La Licencia Conmebol no es un problema, ya está tramitada",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/pellerano-nuevo-dt-de-la-uc-la-licencia-conmebol-no-es-un-problema-ya/2026-12-22/122829.html",
-      "fecha_publicacion": "2026-12-22 122829"
-    },
-    {
-      "titulo": "Gerente deportivo de la UC defendió contratación de Pellerano: Es el indicado",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/gerente-deportivo-de-la-uc-defendio-contratacion-de-pellerano-es-el/2026-12-22/111124.html",
-      "fecha_publicacion": "2026-12-22 111124"
-    },
-    {
-      "titulo": "\"Primer refuerzo para nuestros 100 años\": La U oficializó el regreso de Felipe Mora",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/primer-refuerzo-para-nuestros-100-anos-la-u-oficializo-el-regreso-de/2026-12-21/162321.html",
-      "fecha_publicacion": "2026-12-21 162321"
-    },
-    {
-      "titulo": "Gedeón Díaz fue liberado de la Roja sub 20 tras anunciar que jugará el Sudamericano por Venezuela",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/gedeon-diaz-fue-liberado-de-la-roja-sub-20-tras-anunciar-que-jugara-el/2026-12-21/144901.html",
-      "fecha_publicacion": "2026-12-21 144901"
     }
   ]
 }
