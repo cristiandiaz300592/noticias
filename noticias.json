@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-24T14:00:35.946217+00:00",
+  "actualizado": "2026-12-24T14:30:34.103663+00:00",
   "noticias": [
+    {
+      "titulo": "Desde Inglaterra al arco cruzado: La UC está tras los pasos de Vicente Reyes",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/desde-inglaterra-al-arco-cruzado-la-uc-esta-tras-los-pasos-de-vicente/2026-12-24/110059.html",
+      "fecha_publicacion": "2026-12-24 110059"
+    },
     {
       "titulo": "Las celebraciones de la U para su centenario: BullaFest, gira nacional y homenaje a ídolos",
       "fuente": "Cooperativa",
@@ -44,18 +50,6 @@
       "fecha_publicacion": "2026-12-23 17:31"
     },
     {
-      "titulo": "Con cuatro títulos: Erick Wiemberg cerró su etapa en Colo Colo",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/con-cuatro-titulos-erick-wiemberg-cerro-su-etapa-en-colo-colo/2026-12-23/164952.html",
-      "fecha_publicacion": "2026-12-23 164952"
-    },
-    {
-      "titulo": "Huachipato es el club al que Independiente adeuda más dinero",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/huachipato/huachipato-es-el-club-al-que-independiente-adeuda-mas-dinero/2026-12-23/163943.html",
-      "fecha_publicacion": "2026-12-23 163943"
-    },
-    {
       "titulo": "La U entró en tierra derecha para sumar a Rey Domenech, \"regalón de Gago\"",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-u-entro-en-tierra-derecha-para-sumar-a-rey-domenech-regalon-de-gago/2026-12-23/150533.html",
@@ -78,6 +72,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-avanzo-en-el-fichaje-de-bruno-barticciotto/2026-12-23/142731.html",
       "fecha_publicacion": "2026-12-23 142731"
+    },
+    {
+      "titulo": "O'Higgins confirmó la renovación de Lucas Bovaglio",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/ohiggins/o-higgins-confirmo-la-renovacion-de-lucas-bovaglio/2026-12-23/135454.html",
+      "fecha_publicacion": "2026-12-23 135454"
     },
     {
       "titulo": "Audax Italiano anunció al argentino Ezequiel Medrán como su nuevo entrenador",
