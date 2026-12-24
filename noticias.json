@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-24T18:00:51.647266+00:00",
+  "actualizado": "2026-12-24T18:30:33.390447+00:00",
   "noticias": [
+    {
+      "titulo": "Nueva directiva de ANFP confirma apoyo a Aguad para presidencia de FFCh y pone dos nombres en testera",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/24/nueva-directiva-de-anfp-confirma-apoyo-a-aguad-para-presidencia-de-ffch-y-pone-dos-nombres-en-testera.shtml",
+      "fecha_publicacion": "2026-12-24 15:21"
+    },
+    {
+      "titulo": "La U afronta dificultades en el sueño de fichar a Alexis Sánchez",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-u-afronta-dificultades-en-el-sueno-de-fichar-a-alexis-sanchez/2026-12-24/151104.html",
+      "fecha_publicacion": "2026-12-24 151104"
+    },
     {
       "titulo": "Esteban Matus apareció en el radar de Colo Colo para reforzar la defensa",
       "fuente": "Cooperativa",
@@ -56,12 +68,6 @@
       "fecha_publicacion": "2026-12-24 115156"
     },
     {
-      "titulo": "Desde Inglaterra al arco cruzado: La UC está tras los pasos de Vicente Reyes",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/desde-inglaterra-al-arco-cruzado-la-uc-esta-tras-los-pasos-de-vicente/2026-12-24/110059.html",
-      "fecha_publicacion": "2026-12-24 110059"
-    },
-    {
       "titulo": "Las celebraciones de la U para su centenario: BullaFest, gira nacional y homenaje a ídolos",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/las-celebraciones-de-la-u-para-su-centenario-bullafest-gira-nacional-y/2026-12-24/104021.html",
@@ -72,6 +78,12 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/24/futbol-chileno-da-portazo-a-milad-y-su-reforma-a-escritoriazos-clubes-se-negaron-a-modificar-medida.shtml",
       "fecha_publicacion": "2026-12-24 09:52"
+    },
+    {
+      "titulo": "¿Gedeón Díaz está en el radar de clubes europeos?",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/gedeon-diaz-esta-en-el-radar-de-clubes-europeos/2026-12-24/091441.html",
+      "fecha_publicacion": "2026-12-24 091441"
     },
     {
       "titulo": "Gedeón Díaz despierta interés en Europa: dos históricos clubes siguen de cerca a la joya de Colo Colo",
@@ -96,12 +108,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/con-cuatro-titulos-erick-wiemberg-cerro-su-etapa-en-colo-colo/2026-12-23/164952.html",
       "fecha_publicacion": "2026-12-23 164952"
-    },
-    {
-      "titulo": "Huachipato es el club al que Independiente adeuda más dinero",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/huachipato/huachipato-es-el-club-al-que-independiente-adeuda-mas-dinero/2026-12-23/163943.html",
-      "fecha_publicacion": "2026-12-23 163943"
     }
   ]
 }
