@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-24T22:30:32.256718+00:00",
+  "actualizado": "2026-12-24T23:00:32.865318+00:00",
   "noticias": [
+    {
+      "titulo": "Colo Colo perdió a su goleador: Maxi Romero fue presentado en Club León de México",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-perdio-a-su-goleador-maxi-romero-fue-presentado-en-club-leon/2026-12-24/194210.html",
+      "fecha_publicacion": "2026-12-24 194210"
+    },
     {
       "titulo": "Luis Pavez: La UC te exige ser campeón y rendir al máximo",
       "fuente": "Cooperativa",
@@ -38,12 +44,6 @@
       "fecha_publicacion": "2026-12-24 151104"
     },
     {
-      "titulo": "Esteban Matus apareció en el radar de Colo Colo para reforzar la defensa",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/esteban-matus-aparecio-en-el-radar-de-colo-colo-para-reforzar-la-defensa/2026-12-24/145301.html",
-      "fecha_publicacion": "2026-12-24 145301"
-    },
-    {
       "titulo": "Cruzados suman experiencia: U. Católica oficializó a Luis Pavez como su segundo refuerzo para el 2027",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/24/cruzados-suman-experiencia-u-catolica-oficializo-a-luis-pavez-como-su-segundo-refuerzo-para-el-2027.shtml",
@@ -54,12 +54,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-informo-la-contratacion-de-luis-pavez/2026-12-24/142544.html",
       "fecha_publicacion": "2026-12-24 142544"
-    },
-    {
-      "titulo": "Talleres rechazó la primera oferta de Colo Colo por Barticciotto",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/talleres-rechazo-la-primera-oferta-de-colo-colo-por-barticciotto/2026-12-24/134453.html",
-      "fecha_publicacion": "2026-12-24 134453"
     },
     {
       "titulo": "Vozinha fue elegido entre los 100 mejores futbolistas del año por The Guardian",
@@ -108,12 +102,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/gedeon-diaz-esta-en-el-radar-de-clubes-europeos/2026-12-24/091441.html",
       "fecha_publicacion": "2026-12-24 091441"
-    },
-    {
-      "titulo": "Gedeón Díaz despierta interés en Europa: dos históricos clubes siguen de cerca a la joya de Colo Colo",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/24/gedeon-diaz-despierta-interes-en-europa-dos-historicos-clubes-siguen-de-cerca-a-la-joya-de-colo-colo.shtml",
-      "fecha_publicacion": "2026-12-24 08:56"
     }
   ]
 }
