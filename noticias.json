@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-24T15:00:34.138214+00:00",
+  "actualizado": "2026-12-24T16:00:37.493833+00:00",
   "noticias": [
+    {
+      "titulo": "Prensa argentina puso a Rey Domenech a un paso de la U",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/prensa-argentina-puso-a-rey-domenech-a-un-paso-de-la-u/2026-12-24/125208.html",
+      "fecha_publicacion": "2026-12-24 125208"
+    },
+    {
+      "titulo": "La U ya lo negocia y hasta suena en Colo Colo: El motivo que tendría a Matías Dituro cerca de volver a Chile",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/24/1220901/u-colocolo-matias-dituro-chile.html",
+      "fecha_publicacion": "2026-12-24 12:12"
+    },
+    {
+      "titulo": "Revelan reunión clave entre Pellegrini y Felipe Correa, gerente de La Roja: DT aún no renueva en Betis",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/la-roja/2026/12/24/revelan-reunion-clave-entre-pellegrini-y-felipe-correa-gerente-de-la-roja-dt-aun-no-renueva-en-betis.shtml",
+      "fecha_publicacion": "2026-12-24 12:11"
+    },
     {
       "titulo": "Maximiliano Romero apareció en la carpeta de León de México",
       "fuente": "Cooperativa",
@@ -80,28 +98,16 @@
       "fecha_publicacion": "2026-12-23 145303"
     },
     {
-      "titulo": "Lucas Bovaglio se queda en Rancagua: DT renovó con O’Higgins tras intenso 2026",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/23/ohiggins-confirma-renovacion-del-tecnico-lucas-bovaglio.shtml",
-      "fecha_publicacion": "2026-12-23 14:52"
-    },
-    {
       "titulo": "Colo Colo avanzó en el fichaje de Bruno Barticciotto",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-avanzo-en-el-fichaje-de-bruno-barticciotto/2026-12-23/142731.html",
       "fecha_publicacion": "2026-12-23 142731"
     },
     {
-      "titulo": "O'Higgins confirmó la renovación de Lucas Bovaglio",
+      "titulo": "Claro explicó salida de Medel: Está la convicción de iniciar un nuevo ciclo con sangre nueva",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/ohiggins/o-higgins-confirmo-la-renovacion-de-lucas-bovaglio/2026-12-23/135454.html",
-      "fecha_publicacion": "2026-12-23 135454"
-    },
-    {
-      "titulo": "Audax Italiano anunció al argentino Ezequiel Medrán como su nuevo entrenador",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/audax-italiano/audax-italiano-anuncio-al-argentino-ezequiel-medran-como-su-nuevo/2026-12-23/133653.html",
-      "fecha_publicacion": "2026-12-23 133653"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/claro-explico-salida-de-medel-esta-la-conviccion-de-iniciar-un-nuevo/2026-12-23/104837.html",
+      "fecha_publicacion": "2026-12-23 104837"
     }
   ]
 }
