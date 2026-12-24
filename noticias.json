@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T13:00:35.281930+00:00",
+  "actualizado": "2026-12-24T13:30:32.930017+00:00",
   "noticias": [
     {
       "titulo": "Fútbol chileno da ’portazo’ a Milad y su reforma a escritoriazos: clubes se negaron a modificar medida",
@@ -56,12 +56,6 @@
       "fecha_publicacion": "2026-12-23 163943"
     },
     {
-      "titulo": "La U entró en tierra derecha para sumar a Rey Domenech, \"regalón de Gago\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-u-entro-en-tierra-derecha-para-sumar-a-rey-domenech-regalon-de-gago/2026-12-23/150533.html",
-      "fecha_publicacion": "2026-12-23 150533"
-    },
-    {
       "titulo": "U. de Chile sumó pasos en las negociaciones para fichar a Dituro",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/universidad-de-chile-avanzo-en-las-negociaciones-para-fichar-a-dituro/2026-12-23/145303.html",
@@ -92,10 +86,22 @@
       "fecha_publicacion": "2026-12-23 135454"
     },
     {
+      "titulo": "Audax Italiano anunció al argentino Ezequiel Medrán como su nuevo entrenador",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/audax-italiano/audax-italiano-anuncio-al-argentino-ezequiel-medran-como-su-nuevo/2026-12-23/133653.html",
+      "fecha_publicacion": "2026-12-23 133653"
+    },
+    {
       "titulo": "Tribunal golpea arcas de ANFP y la condena a pagar casi mil millones de pesos a Deportes Santa Cruz",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/23/tribunal-golpea-arcas-de-anfp-y-la-condena-a-pagar-casi-mil-milllones-de-pesos-a-deportes-santa-cruz.shtml",
       "fecha_publicacion": "2026-12-23 13:11"
+    },
+    {
+      "titulo": "Claro explicó salida de Medel: Está la convicción de iniciar un nuevo ciclo con sangre nueva",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/claro-explico-salida-de-medel-esta-la-conviccion-de-iniciar-un-nuevo/2026-12-23/104837.html",
+      "fecha_publicacion": "2026-12-23 104837"
     },
     {
       "titulo": "Pellerano y las críticas a su inexperiencia como DT: Entrenador quise ser toda mi vida",
