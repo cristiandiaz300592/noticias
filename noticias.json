@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-24T17:30:34.582496+00:00",
+  "actualizado": "2026-12-24T18:00:51.647266+00:00",
   "noticias": [
+    {
+      "titulo": "Esteban Matus apareció en el radar de Colo Colo para reforzar la defensa",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/esteban-matus-aparecio-en-el-radar-de-colo-colo-para-reforzar-la-defensa/2026-12-24/145301.html",
+      "fecha_publicacion": "2026-12-24 145301"
+    },
+    {
+      "titulo": "Cruzados suman experiencia: U. Católica oficializó a Luis Pavez como su segundo refuerzo para el 2027",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/24/cruzados-suman-experiencia-u-catolica-oficializo-a-luis-pavez-como-su-segundo-refuerzo-para-el-2027.shtml",
+      "fecha_publicacion": "2026-12-24 14:50"
+    },
     {
       "titulo": "Universidad Católica informó la contratación de Luis Pavez",
       "fuente": "Cooperativa",
@@ -62,12 +74,6 @@
       "fecha_publicacion": "2026-12-24 09:52"
     },
     {
-      "titulo": "¿Gedeón Díaz está en el radar de clubes europeos?",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/gedeon-diaz-esta-en-el-radar-de-clubes-europeos/2026-12-24/091441.html",
-      "fecha_publicacion": "2026-12-24 091441"
-    },
-    {
       "titulo": "Gedeón Díaz despierta interés en Europa: dos históricos clubes siguen de cerca a la joya de Colo Colo",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/24/gedeon-diaz-despierta-interes-en-europa-dos-historicos-clubes-siguen-de-cerca-a-la-joya-de-colo-colo.shtml",
@@ -84,12 +90,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/23/clubes-del-futbol-chileno-salen-en-defensa-de-las-casas-de-apuestas-ilegales.shtml",
       "fecha_publicacion": "2026-12-23 19:54"
-    },
-    {
-      "titulo": "Confirman que ANFP cambió regla de minutos Sub 21 para Liga de Primera y Primera B 2027",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/23/confirman-que-anfp-cambio-regla-de-minutos-sub-21-para-liga-de-primera-y-primera-b-2027.shtml",
-      "fecha_publicacion": "2026-12-23 17:31"
     },
     {
       "titulo": "Con cuatro títulos: Erick Wiemberg cerró su etapa en Colo Colo",
