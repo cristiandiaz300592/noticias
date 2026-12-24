@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-24T14:30:34.103663+00:00",
+  "actualizado": "2026-12-24T15:00:34.138214+00:00",
   "noticias": [
+    {
+      "titulo": "Maximiliano Romero apareció en la carpeta de León de México",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/maximiliano-romero-aparecio-en-la-carpeta-de-leon-de-mexico/2026-12-24/115156.html",
+      "fecha_publicacion": "2026-12-24 115156"
+    },
     {
       "titulo": "Desde Inglaterra al arco cruzado: La UC está tras los pasos de Vicente Reyes",
       "fuente": "Cooperativa",
@@ -50,6 +56,18 @@
       "fecha_publicacion": "2026-12-23 17:31"
     },
     {
+      "titulo": "Con cuatro títulos: Erick Wiemberg cerró su etapa en Colo Colo",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/con-cuatro-titulos-erick-wiemberg-cerro-su-etapa-en-colo-colo/2026-12-23/164952.html",
+      "fecha_publicacion": "2026-12-23 164952"
+    },
+    {
+      "titulo": "Huachipato es el club al que Independiente adeuda más dinero",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/huachipato/huachipato-es-el-club-al-que-independiente-adeuda-mas-dinero/2026-12-23/163943.html",
+      "fecha_publicacion": "2026-12-23 163943"
+    },
+    {
       "titulo": "La U entró en tierra derecha para sumar a Rey Domenech, \"regalón de Gago\"",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-u-entro-en-tierra-derecha-para-sumar-a-rey-domenech-regalon-de-gago/2026-12-23/150533.html",
@@ -84,24 +102,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/audax-italiano/audax-italiano-anuncio-al-argentino-ezequiel-medran-como-su-nuevo/2026-12-23/133653.html",
       "fecha_publicacion": "2026-12-23 133653"
-    },
-    {
-      "titulo": "Tribunal golpea arcas de ANFP y la condena a pagar casi mil millones de pesos a Deportes Santa Cruz",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/23/tribunal-golpea-arcas-de-anfp-y-la-condena-a-pagar-casi-mil-milllones-de-pesos-a-deportes-santa-cruz.shtml",
-      "fecha_publicacion": "2026-12-23 13:11"
-    },
-    {
-      "titulo": "Claro explicó salida de Medel: Está la convicción de iniciar un nuevo ciclo con sangre nueva",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/claro-explico-salida-de-medel-esta-la-conviccion-de-iniciar-un-nuevo/2026-12-23/104837.html",
-      "fecha_publicacion": "2026-12-23 104837"
-    },
-    {
-      "titulo": "Pellerano y las críticas a su inexperiencia como DT: Entrenador quise ser toda mi vida",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/pellerano-y-las-criticas-a-su-inexperiencia-como-dt-entrenador-quise/2026-12-23/095458.html",
-      "fecha_publicacion": "2026-12-23 095458"
     }
   ]
 }
