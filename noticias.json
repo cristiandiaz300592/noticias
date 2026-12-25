@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-25T14:30:29.822817+00:00",
+  "actualizado": "2026-12-25T14:55:16.039161+00:00",
   "noticias": [
+    {
+      "titulo": "\"Ningún muro detendrá la luz\": El sentido mensaje navideño de Palestino",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/palestino/ningun-muro-detendra-la-luz-el-sentido-mensaje-navideno-de-palestino/2026-12-25/112402.html",
+      "fecha_publicacion": "2026-12-25 112402"
+    },
     {
       "titulo": "Nano Díaz sigue en Deportes Concepción: club confirmó acuerdo con DT que los hizo ’renacer’ en Liga",
       "fuente": "BioBioChile",
@@ -44,6 +50,12 @@
       "fecha_publicacion": "2026-12-24 18:32"
     },
     {
+      "titulo": "\"Un grande del continente\": Pellerano valoró su nuevo desafío en Universidad Católica",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/un-grande-del-continente-pellerano-valoro-su-nuevo-desafio-en/2026-12-24/163736.html",
+      "fecha_publicacion": "2026-12-24 163736"
+    },
+    {
       "titulo": "Nueva directiva de ANFP confirma apoyo a Aguad para presidencia de FFCh y pone dos nombres en testera",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/24/nueva-directiva-de-anfp-confirma-apoyo-a-aguad-para-presidencia-de-ffch-y-pone-dos-nombres-en-testera.shtml",
@@ -80,12 +92,6 @@
       "fecha_publicacion": "2026-12-24 134453"
     },
     {
-      "titulo": "Vozinha fue elegido entre los 100 mejores futbolistas del año por The Guardian",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/vozinha-fue-elegido-entre-los-100-mejores-futbolistas-del-ano-por-the/2026-12-24/131851.html",
-      "fecha_publicacion": "2026-12-24 131851"
-    },
-    {
       "titulo": "Prensa argentina puso a Rey Domenech a un paso de la U",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/prensa-argentina-puso-a-rey-domenech-a-un-paso-de-la-u/2026-12-24/125208.html",
@@ -96,12 +102,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/la-roja/2026/12/24/revelan-reunion-clave-entre-pellegrini-y-felipe-correa-gerente-de-la-roja-dt-aun-no-renueva-en-betis.shtml",
       "fecha_publicacion": "2026-12-24 12:11"
-    },
-    {
-      "titulo": "Desde Inglaterra al arco cruzado: La UC está tras los pasos de Vicente Reyes",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/desde-inglaterra-al-arco-cruzado-la-uc-esta-tras-los-pasos-de-vicente/2026-12-24/110059.html",
-      "fecha_publicacion": "2026-12-24 110059"
     },
     {
       "titulo": "Las celebraciones de la U para su centenario: BullaFest, gira nacional y homenaje a ídolos",
