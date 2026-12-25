@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T13:00:37.173709+00:00",
+  "actualizado": "2026-12-25T13:30:56.485278+00:00",
   "noticias": [
     {
       "titulo": "[VIDEOS] Los saludos navideños de las figuras de la selección chilena",
@@ -50,6 +50,12 @@
       "fecha_publicacion": "2026-12-24 151104"
     },
     {
+      "titulo": "Esteban Matus apareció en el radar de Colo Colo para reforzar la defensa",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/esteban-matus-aparecio-en-el-radar-de-colo-colo-para-reforzar-la-defensa/2026-12-24/145301.html",
+      "fecha_publicacion": "2026-12-24 145301"
+    },
+    {
       "titulo": "Cruzados suman experiencia: U. Católica oficializó a Luis Pavez como su segundo refuerzo para el 2027",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/24/cruzados-suman-experiencia-u-catolica-oficializo-a-luis-pavez-como-su-segundo-refuerzo-para-el-2027.shtml",
@@ -60,6 +66,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-informo-la-contratacion-de-luis-pavez/2026-12-24/142544.html",
       "fecha_publicacion": "2026-12-24 142544"
+    },
+    {
+      "titulo": "Talleres rechazó la primera oferta de Colo Colo por Barticciotto",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/talleres-rechazo-la-primera-oferta-de-colo-colo-por-barticciotto/2026-12-24/134453.html",
+      "fecha_publicacion": "2026-12-24 134453"
     },
     {
       "titulo": "Vozinha fue elegido entre los 100 mejores futbolistas del año por The Guardian",
@@ -84,12 +96,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/desde-inglaterra-al-arco-cruzado-la-uc-esta-tras-los-pasos-de-vicente/2026-12-24/110059.html",
       "fecha_publicacion": "2026-12-24 110059"
-    },
-    {
-      "titulo": "Las celebraciones de la U para su centenario: BullaFest, gira nacional y homenaje a ídolos",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/las-celebraciones-de-la-u-para-su-centenario-bullafest-gira-nacional-y/2026-12-24/104021.html",
-      "fecha_publicacion": "2026-12-24 104021"
     },
     {
       "titulo": "¿Gedeón Díaz está en el radar de clubes europeos?",
