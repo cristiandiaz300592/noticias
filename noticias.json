@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-25T19:00:34.968364+00:00",
+  "actualizado": "2026-12-25T19:30:31.341931+00:00",
   "noticias": [
+    {
+      "titulo": "No vuelve a Colo Colo: Maximiliano Falcón acepta oferta de Everton y regresa al fútbol chileno",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/25/no-vuelve-a-colo-colo-maximiliano-falcon-regresa-al-futbol-chileno.shtml",
+      "fecha_publicacion": "2026-12-25 16:11"
+    },
+    {
+      "titulo": "O'Higgins sondea a Nicolás Guerra para repatriarlo tras su fugaz paso por Argentina",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/ohiggins/o-higgins-sondea-a-nicolas-guerra-para-repatriarlo-tras-su-fugaz-paso/2026-12-25/160141.html",
+      "fecha_publicacion": "2026-12-25 160141"
+    },
     {
       "titulo": "Maximiliano Falcón volvería a Chile, pero para jugar en Everton",
       "fuente": "Emol",
@@ -44,22 +56,10 @@
       "fecha_publicacion": "2026-12-25 104214"
     },
     {
-      "titulo": "Movidas: La UC va por un argentino, Colo Colo se decide con Pastrán y Salas quiere a dos jugadores de la U para Cobreloa",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/25/1220952/francisco-gonzalez-metilli-uc-colocolo.html",
-      "fecha_publicacion": "2026-12-25 08:27"
-    },
-    {
       "titulo": "[VIDEOS] Los saludos navideños de las figuras de la selección chilena",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/videos-los-saludos-navidenos-de-las-figuras-de-la-seleccion-chilena/2026-12-24/201631.html",
       "fecha_publicacion": "2026-12-24 201631"
-    },
-    {
-      "titulo": "Colo Colo perdió a su goleador: Maxi Romero fue presentado en Club León de México",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-perdio-a-su-goleador-maxi-romero-fue-presentado-en-club-leon/2026-12-24/194210.html",
-      "fecha_publicacion": "2026-12-24 194210"
     },
     {
       "titulo": "\"Un grande del continente\": Pellerano valoró su nuevo desafío en Universidad Católica",
@@ -78,12 +78,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-u-afronta-dificultades-en-el-sueno-de-fichar-a-alexis-sanchez/2026-12-24/151104.html",
       "fecha_publicacion": "2026-12-24 151104"
-    },
-    {
-      "titulo": "Esteban Matus apareció en el radar de Colo Colo para reforzar la defensa",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/esteban-matus-aparecio-en-el-radar-de-colo-colo-para-reforzar-la-defensa/2026-12-24/145301.html",
-      "fecha_publicacion": "2026-12-24 145301"
     },
     {
       "titulo": "Cruzados suman experiencia: U. Católica oficializó a Luis Pavez como su segundo refuerzo para el 2027",
@@ -108,12 +102,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/vozinha-fue-elegido-entre-los-100-mejores-futbolistas-del-ano-por-the/2026-12-24/131851.html",
       "fecha_publicacion": "2026-12-24 131851"
-    },
-    {
-      "titulo": "Prensa argentina puso a Rey Domenech a un paso de la U",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/prensa-argentina-puso-a-rey-domenech-a-un-paso-de-la-u/2026-12-24/125208.html",
-      "fecha_publicacion": "2026-12-24 125208"
     },
     {
       "titulo": "Las celebraciones de la U para su centenario: BullaFest, gira nacional y homenaje a ídolos",
