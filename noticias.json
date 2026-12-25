@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T17:00:35.285838+00:00",
+  "actualizado": "2026-12-25T17:30:31.416250+00:00",
   "noticias": [
     {
       "titulo": "Busca golpear el mercado: Everton inició negociaciones para fichar a Maximiliano Falcón",
@@ -68,10 +68,22 @@
       "fecha_publicacion": "2026-12-24 19:34"
     },
     {
+      "titulo": "\"Un grande del continente\": Pellerano valoró su nuevo desafío en Universidad Católica",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/un-grande-del-continente-pellerano-valoro-su-nuevo-desafio-en/2026-12-24/163736.html",
+      "fecha_publicacion": "2026-12-24 163736"
+    },
+    {
       "titulo": "Nueva directiva de ANFP confirma apoyo a Aguad para presidencia de FFCh y pone dos nombres en testera",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/24/nueva-directiva-de-anfp-confirma-apoyo-a-aguad-para-presidencia-de-ffch-y-pone-dos-nombres-en-testera.shtml",
       "fecha_publicacion": "2026-12-24 15:21"
+    },
+    {
+      "titulo": "La U afronta dificultades en el sueño de fichar a Alexis Sánchez",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-u-afronta-dificultades-en-el-sueno-de-fichar-a-alexis-sanchez/2026-12-24/151104.html",
+      "fecha_publicacion": "2026-12-24 151104"
     },
     {
       "titulo": "Esteban Matus apareció en el radar de Colo Colo para reforzar la defensa",
@@ -86,22 +98,10 @@
       "fecha_publicacion": "2026-12-24 14:50"
     },
     {
-      "titulo": "Universidad Católica informó la contratación de Luis Pavez",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-informo-la-contratacion-de-luis-pavez/2026-12-24/142544.html",
-      "fecha_publicacion": "2026-12-24 142544"
-    },
-    {
       "titulo": "Talleres rechazó la primera oferta de Colo Colo por Barticciotto",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/talleres-rechazo-la-primera-oferta-de-colo-colo-por-barticciotto/2026-12-24/134453.html",
       "fecha_publicacion": "2026-12-24 134453"
-    },
-    {
-      "titulo": "Vozinha fue elegido entre los 100 mejores futbolistas del año por The Guardian",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/vozinha-fue-elegido-entre-los-100-mejores-futbolistas-del-ano-por-the/2026-12-24/131851.html",
-      "fecha_publicacion": "2026-12-24 131851"
     },
     {
       "titulo": "Prensa argentina puso a Rey Domenech a un paso de la U",
@@ -110,16 +110,10 @@
       "fecha_publicacion": "2026-12-24 125208"
     },
     {
-      "titulo": "Revelan reunión clave entre Pellegrini y Felipe Correa, gerente de La Roja: DT aún no renueva en Betis",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/la-roja/2026/12/24/revelan-reunion-clave-entre-pellegrini-y-felipe-correa-gerente-de-la-roja-dt-aun-no-renueva-en-betis.shtml",
-      "fecha_publicacion": "2026-12-24 12:11"
-    },
-    {
-      "titulo": "Desde Inglaterra al arco cruzado: La UC está tras los pasos de Vicente Reyes",
+      "titulo": "Las celebraciones de la U para su centenario: BullaFest, gira nacional y homenaje a ídolos",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/desde-inglaterra-al-arco-cruzado-la-uc-esta-tras-los-pasos-de-vicente/2026-12-24/110059.html",
-      "fecha_publicacion": "2026-12-24 110059"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/las-celebraciones-de-la-u-para-su-centenario-bullafest-gira-nacional-y/2026-12-24/104021.html",
+      "fecha_publicacion": "2026-12-24 104021"
     }
   ]
 }
