@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-25T14:55:16.039161+00:00",
+  "actualizado": "2026-12-25T15:00:45.893416+00:00",
   "noticias": [
+    {
+      "titulo": "García Basso y su balance del fútbol chileno: Me sorprendió que hay muchas canchas sintéticas",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/garcia-basso-y-su-balance-del-futbol-chileno-me-sorprendio-que-hay/2026-12-25/115423.html",
+      "fecha_publicacion": "2026-12-25 115423"
+    },
     {
       "titulo": "\"Ningún muro detendrá la luz\": El sentido mensaje navideño de Palestino",
       "fuente": "Cooperativa",
@@ -68,12 +74,6 @@
       "fecha_publicacion": "2026-12-24 151104"
     },
     {
-      "titulo": "Esteban Matus apareció en el radar de Colo Colo para reforzar la defensa",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/esteban-matus-aparecio-en-el-radar-de-colo-colo-para-reforzar-la-defensa/2026-12-24/145301.html",
-      "fecha_publicacion": "2026-12-24 145301"
-    },
-    {
       "titulo": "Cruzados suman experiencia: U. Católica oficializó a Luis Pavez como su segundo refuerzo para el 2027",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/24/cruzados-suman-experiencia-u-catolica-oficializo-a-luis-pavez-como-su-segundo-refuerzo-para-el-2027.shtml",
@@ -92,6 +92,12 @@
       "fecha_publicacion": "2026-12-24 134453"
     },
     {
+      "titulo": "Vozinha fue elegido entre los 100 mejores futbolistas del año por The Guardian",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/vozinha-fue-elegido-entre-los-100-mejores-futbolistas-del-ano-por-the/2026-12-24/131851.html",
+      "fecha_publicacion": "2026-12-24 131851"
+    },
+    {
       "titulo": "Prensa argentina puso a Rey Domenech a un paso de la U",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/prensa-argentina-puso-a-rey-domenech-a-un-paso-de-la-u/2026-12-24/125208.html",
@@ -104,16 +110,16 @@
       "fecha_publicacion": "2026-12-24 12:11"
     },
     {
+      "titulo": "Desde Inglaterra al arco cruzado: La UC está tras los pasos de Vicente Reyes",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/desde-inglaterra-al-arco-cruzado-la-uc-esta-tras-los-pasos-de-vicente/2026-12-24/110059.html",
+      "fecha_publicacion": "2026-12-24 110059"
+    },
+    {
       "titulo": "Las celebraciones de la U para su centenario: BullaFest, gira nacional y homenaje a ídolos",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/las-celebraciones-de-la-u-para-su-centenario-bullafest-gira-nacional-y/2026-12-24/104021.html",
       "fecha_publicacion": "2026-12-24 104021"
-    },
-    {
-      "titulo": "¿Gedeón Díaz está en el radar de clubes europeos?",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/gedeon-diaz-esta-en-el-radar-de-clubes-europeos/2026-12-24/091441.html",
-      "fecha_publicacion": "2026-12-24 091441"
     }
   ]
 }
