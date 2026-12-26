@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-26T20:30:33.868068+00:00",
+  "actualizado": "2026-12-26T21:00:50.237177+00:00",
   "noticias": [
+    {
+      "titulo": "Representante de Maximiliano Falcón confirma su fichaje en Everton y explica con detalles el portazo de Colo Colo",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/26/1221037/maximiliano-falcon-everton-fichaje.html",
+      "fecha_publicacion": "2026-12-26 17:41"
+    },
     {
       "titulo": "Representante de Falcón confirmó fichaje en Everton: Ya firmó, él va donde tenga trabajo",
       "fuente": "Cooperativa",
@@ -12,6 +18,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/la-uc-cerro-un-acuerdo-para-el-prestamo-de-vicente-reyes-desde-norwich/2026-12-26/160953.html",
       "fecha_publicacion": "2026-12-26 160953"
+    },
+    {
+      "titulo": "Zampedri descartó el retiro en la UC: \"Mientras el físico me dé, voy a seguir jugando\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/zampedri-descarto-el-retiro-en-la-uc-mientras-el-fisico-me-de-voy-a/2026-12-26/141239.html",
+      "fecha_publicacion": "2026-12-26 141239"
     },
     {
       "titulo": "Universidad Católica avanza con fuerza por el fichaje de chileno que milita en la MLS",
