@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-26T21:30:30.368491+00:00",
+  "actualizado": "2026-12-26T22:00:40.922410+00:00",
   "noticias": [
+    {
+      "titulo": "Germán Lanaro se convirtió en nuevo director técnico de Ñublense",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/nublense/german-lanaro-se-convirtio-en-nuevo-director-tecnico-de-nublense/2026-12-26/175412.html",
+      "fecha_publicacion": "2026-12-26 175412"
+    },
     {
       "titulo": "Representante de Maximiliano Falcón confirma su fichaje en Everton y explica con detalles el portazo de Colo Colo",
       "fuente": "Emol",
@@ -54,12 +60,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/palestino/ningun-muro-detendra-la-luz-el-sentido-mensaje-navideno-de-palestino/2026-12-25/112402.html",
       "fecha_publicacion": "2026-12-25 112402"
-    },
-    {
-      "titulo": "Gabriel Maureira fue destacado en prestigioso ranking mundial",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/gabriel-maureira-fue-destacado-en-prestigioso-ranking-mundial/2026-12-25/104214.html",
-      "fecha_publicacion": "2026-12-25 104214"
     }
   ]
 }
