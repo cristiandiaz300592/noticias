@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T18:30:32.186155+00:00",
+  "actualizado": "2026-12-26T19:00:39.378860+00:00",
   "noticias": [
     {
       "titulo": "Zampedri descartó el retiro en la UC: \"Mientras el físico me dé, voy a seguir jugando\"",
@@ -32,10 +32,22 @@
       "fecha_publicacion": "2026-12-25 16:18"
     },
     {
+      "titulo": "Busca golpear el mercado: Everton inició negociaciones para fichar a Maximiliano Falcón",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/everton/busca-golpear-el-mercado-everton-inicio-negociaciones-para-fichar-a/2026-12-25/133127.html",
+      "fecha_publicacion": "2026-12-25 133127"
+    },
+    {
       "titulo": "Mientras Mosa y Colo Colo lo esquivan: afirman que Everton sondea a Maximiliano Falcón de cara a 2027",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/25/mientras-mosa-y-colo-colo-lo-esquivan-afirman-que-everton-sondea-a-maximiliano-falcon-de-cara-a-2027.shtml",
       "fecha_publicacion": "2026-12-25 12:22"
+    },
+    {
+      "titulo": "\"Ningún muro detendrá la luz\": El sentido mensaje navideño de Palestino",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/palestino/ningun-muro-detendra-la-luz-el-sentido-mensaje-navideno-de-palestino/2026-12-25/112402.html",
+      "fecha_publicacion": "2026-12-25 112402"
     },
     {
       "titulo": "Nano Díaz sigue en Deportes Concepción: club confirmó acuerdo con DT que los hizo ’renacer’ en Liga",
@@ -54,12 +66,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/videos-los-saludos-navidenos-de-las-figuras-de-la-seleccion-chilena/2026-12-24/201631.html",
       "fecha_publicacion": "2026-12-24 201631"
-    },
-    {
-      "titulo": "Luis Pavez: La UC te exige ser campeón y rendir al máximo",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/luis-pavez-la-uc-te-exige-ser-campeon-y-rendir-al-maximo/2026-12-24/183925.html",
-      "fecha_publicacion": "2026-12-24 183925"
     }
   ]
 }
