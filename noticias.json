@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-26T17:00:35.394919+00:00",
+  "actualizado": "2026-12-26T17:30:32.090686+00:00",
   "noticias": [
+    {
+      "titulo": "Zampedri descartó el retiro en la UC: \"Mientras el físico me dé, voy a seguir jugando\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/zampedri-descarto-el-retiro-en-la-uc-mientras-el-fisico-me-de-voy-a/2026-12-26/141239.html",
+      "fecha_publicacion": "2026-12-26 141239"
+    },
+    {
+      "titulo": "Universidad Católica avanza con fuerza por el fichaje de chileno que milita en la MLS",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-avanza-con-fuerza-por-el-fichaje-de-chileno-que/2026-12-26/140905.html",
+      "fecha_publicacion": "2026-12-26 140905"
+    },
     {
       "titulo": "Ganó medalla en Chile: JJOO reflota desconocido pasado deportivo de actriz de Mi Pobre Angelito",
       "fuente": "BioBioChile",
@@ -44,10 +56,22 @@
       "fecha_publicacion": "2026-12-25 10:49"
     },
     {
+      "titulo": "Gabriel Maureira fue destacado en prestigioso ranking mundial",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/gabriel-maureira-fue-destacado-en-prestigioso-ranking-mundial/2026-12-25/104214.html",
+      "fecha_publicacion": "2026-12-25 104214"
+    },
+    {
       "titulo": "[VIDEOS] Los saludos navideños de las figuras de la selección chilena",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/videos-los-saludos-navidenos-de-las-figuras-de-la-seleccion-chilena/2026-12-24/201631.html",
       "fecha_publicacion": "2026-12-24 201631"
+    },
+    {
+      "titulo": "Luis Pavez: La UC te exige ser campeón y rendir al máximo",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/luis-pavez-la-uc-te-exige-ser-campeon-y-rendir-al-maximo/2026-12-24/183925.html",
+      "fecha_publicacion": "2026-12-24 183925"
     }
   ]
 }
