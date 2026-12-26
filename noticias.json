@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-26T20:00:36.691392+00:00",
+  "actualizado": "2026-12-26T20:30:33.868068+00:00",
   "noticias": [
+    {
+      "titulo": "Representante de Falcón confirmó fichaje en Everton: Ya firmó, él va donde tenga trabajo",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/everton/representante-de-falcon-confirmo-fichaje-en-everton-ya-firmo-el-va/2026-12-26/171358.html",
+      "fecha_publicacion": "2026-12-26 171358"
+    },
     {
       "titulo": "La UC cerró un acuerdo para el préstamo de Vicente Reyes desde Norwich City",
       "fuente": "Cooperativa",
@@ -8,10 +14,10 @@
       "fecha_publicacion": "2026-12-26 160953"
     },
     {
-      "titulo": "Zampedri descartó el retiro en la UC: \"Mientras el físico me dé, voy a seguir jugando\"",
+      "titulo": "Universidad Católica avanza con fuerza por el fichaje de chileno que milita en la MLS",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/zampedri-descarto-el-retiro-en-la-uc-mientras-el-fisico-me-de-voy-a/2026-12-26/141239.html",
-      "fecha_publicacion": "2026-12-26 141239"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-avanza-con-fuerza-por-el-fichaje-de-chileno-que/2026-12-26/140905.html",
+      "fecha_publicacion": "2026-12-26 140905"
     },
     {
       "titulo": "Ganó medalla en Chile: JJOO reflota desconocido pasado deportivo de actriz de Mi Pobre Angelito",
@@ -32,12 +38,6 @@
       "fecha_publicacion": "2026-12-25 16:18"
     },
     {
-      "titulo": "Busca golpear el mercado: Everton inició negociaciones para fichar a Maximiliano Falcón",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/everton/busca-golpear-el-mercado-everton-inicio-negociaciones-para-fichar-a/2026-12-25/133127.html",
-      "fecha_publicacion": "2026-12-25 133127"
-    },
-    {
       "titulo": "\"Ningún muro detendrá la luz\": El sentido mensaje navideño de Palestino",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/palestino/ningun-muro-detendra-la-luz-el-sentido-mensaje-navideno-de-palestino/2026-12-25/112402.html",
@@ -48,12 +48,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/gabriel-maureira-fue-destacado-en-prestigioso-ranking-mundial/2026-12-25/104214.html",
       "fecha_publicacion": "2026-12-25 104214"
-    },
-    {
-      "titulo": "[VIDEOS] Los saludos navideños de las figuras de la selección chilena",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/videos-los-saludos-navidenos-de-las-figuras-de-la-seleccion-chilena/2026-12-24/201631.html",
-      "fecha_publicacion": "2026-12-24 201631"
     }
   ]
 }
