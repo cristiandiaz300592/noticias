@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T23:00:36.219418+00:00",
+  "actualizado": "2026-12-27T23:30:29.868693+00:00",
   "noticias": [
     {
       "titulo": "Revelan propuesta de Buffon a Vidal en despedida de Tévez: \"¿Estoy para un año en Colo Colo?\"",
@@ -14,12 +14,6 @@
       "fecha_publicacion": "2026-12-27 14:38"
     },
     {
-      "titulo": "Movidas: La UC pretende a Ignacio Lago, Audax se fija en central argentino y Curicó quiere a Diego Rojas",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/27/1221068/ignacio-lago-universidad-catolica.html",
-      "fecha_publicacion": "2026-12-27 13:31"
-    },
-    {
       "titulo": "¿\"Palo\" a Colo Colo? El mensaje de Lichnovsky con la Copa Chile: El que ríe último ríe mejor",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/palo-a-colo-colo-el-mensaje-de-lichnovsky-con-la-copa-chile-el-que/2026-12-27/095315.html",
@@ -30,6 +24,12 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/26/el-peluca-es-el-primer-refuerzo-ruletero-everton-anuncio-el-arribo-de-maximiliano-falcon.shtml",
       "fecha_publicacion": "2026-12-26 21:02"
+    },
+    {
+      "titulo": "Con IA y un gesto albo: Everton oficializó a Maximiliano Falcón",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/everton/con-ia-y-un-gesto-albo-everton-oficializo-a-maximiliano-falcon/2026-12-26/200144.html",
+      "fecha_publicacion": "2026-12-26 200144"
     },
     {
       "titulo": "Germán Lanaro se convirtió en nuevo director técnico de Ñublense",
