@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-27T21:30:44.766810+00:00",
+  "actualizado": "2026-12-27T22:00:32.306428+00:00",
   "noticias": [
+    {
+      "titulo": "Revelan propuesta de Buffon a Vidal en despedida de Tévez: \"¿Estoy para un año en Colo Colo?\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/revelan-propuesta-de-buffon-a-vidal-en-despedida-de-tevez-estoy-para/2026-12-27/185214.html",
+      "fecha_publicacion": "2026-12-27 185214"
+    },
     {
       "titulo": "¿\"Palo\" a Colo Colo? La foto que subió Igor Lichnovsky con el título de la Copa Chile que ganó la U y el mensaje que dejó",
       "fuente": "Emol",
@@ -32,22 +38,10 @@
       "fecha_publicacion": "2026-12-26 200144"
     },
     {
-      "titulo": "Germán Lanaro se convirtió en nuevo director técnico de Ñublense",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/nublense/german-lanaro-se-convirtio-en-nuevo-director-tecnico-de-nublense/2026-12-26/175412.html",
-      "fecha_publicacion": "2026-12-26 175412"
-    },
-    {
       "titulo": "La UC cerró un acuerdo para el préstamo de Vicente Reyes desde Norwich City",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/la-uc-cerro-un-acuerdo-para-el-prestamo-de-vicente-reyes-desde-norwich/2026-12-26/160953.html",
       "fecha_publicacion": "2026-12-26 160953"
-    },
-    {
-      "titulo": "Zampedri descartó el retiro en la UC: \"Mientras el físico me dé, voy a seguir jugando\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/zampedri-descarto-el-retiro-en-la-uc-mientras-el-fisico-me-de-voy-a/2026-12-26/141239.html",
-      "fecha_publicacion": "2026-12-26 141239"
     }
   ]
 }
