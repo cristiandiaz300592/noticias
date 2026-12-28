@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-28T17:00:38.960016+00:00",
+  "actualizado": "2026-12-28T17:30:32.655935+00:00",
   "noticias": [
+    {
+      "titulo": "Por encima de Vidal y Correa: La exigencia económica que alejó a Romero de Colo Colo",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/por-encima-de-vidal-y-correa-la-exigencia-economica-que-alejo-a-romero/2026-12-28/140542.html",
+      "fecha_publicacion": "2026-12-28 140542"
+    },
+    {
+      "titulo": "Matías Catalán ya está en Chile para convertirse en el segundo refuerzo de Colo Colo",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/28/1221150/matiascatalan-colocolo-refuerzo-2027.html",
+      "fecha_publicacion": "2026-12-28 12:28"
+    },
     {
       "titulo": "Matías Catalán llegó a Chile para sumarse a Colo Colo",
       "fuente": "Cooperativa",
@@ -60,12 +72,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/revelan-propuesta-de-buffon-a-vidal-en-despedida-de-tevez-estoy-para/2026-12-27/185214.html",
       "fecha_publicacion": "2026-12-27 185214"
-    },
-    {
-      "titulo": "Con IA y un gesto albo: Everton oficializó a Maximiliano Falcón",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/everton/con-ia-y-un-gesto-albo-everton-oficializo-a-maximiliano-falcon/2026-12-26/200144.html",
-      "fecha_publicacion": "2026-12-26 200144"
     }
   ]
 }
