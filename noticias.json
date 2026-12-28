@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-28T14:30:32.114666+00:00",
+  "actualizado": "2026-12-28T15:00:36.351031+00:00",
   "noticias": [
+    {
+      "titulo": "Prensa uruguaya anticipó que Colo Colo será el único chileno en la Serie Río de la Plata",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/prensa-uruguaya-anticipo-que-colo-colo-sera-el-unico-chileno-en-la-serie/2026-12-28/114910.html",
+      "fecha_publicacion": "2026-12-28 114910"
+    },
+    {
+      "titulo": "Desde Argentina adelantaron fecha y rival para amistoso de Colo Colo en la pretemporada",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/desde-argentina-adelantaron-fecha-y-rival-para-amistoso-de-colo-colo-en/2026-12-28/113537.html",
+      "fecha_publicacion": "2026-12-28 113537"
+    },
     {
       "titulo": "Zuqui quedó a un paso de regresar a Godoy Cruz tras su salida de la UC",
       "fuente": "Cooperativa",
@@ -42,12 +54,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/revelan-propuesta-de-buffon-a-vidal-en-despedida-de-tevez-estoy-para/2026-12-27/185214.html",
       "fecha_publicacion": "2026-12-27 185214"
-    },
-    {
-      "titulo": "¿\"Palo\" a Colo Colo? El mensaje de Lichnovsky con la Copa Chile: El que ríe último ríe mejor",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/palo-a-colo-colo-el-mensaje-de-lichnovsky-con-la-copa-chile-el-que/2026-12-27/095315.html",
-      "fecha_publicacion": "2026-12-27 095315"
     },
     {
       "titulo": "Con IA y un gesto albo: Everton oficializó a Maximiliano Falcón",
