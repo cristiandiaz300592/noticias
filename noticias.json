@@ -1,11 +1,17 @@
 {
-  "actualizado": "2026-12-28T19:30:31.357936+00:00",
+  "actualizado": "2026-12-28T20:00:34.289647+00:00",
   "noticias": [
     {
       "titulo": "La U acelera por Alexis Sánchez: gestionan para que deje Montreal y dan fecha clave para ficharlo",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/28/la-u-acelera-por-alexis-sanchez-gestionan-para-que-deje-montreal-y-dan-fecha-clave-para-ficharlo.shtml",
       "fecha_publicacion": "2026-12-28 16:12"
+    },
+    {
+      "titulo": "Sorpresa para la UC: Liga de Quito arremetió y sumará a Cristián Cuevas como refuerzo",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/sorpresa-para-la-uc-liga-de-quito-arremetio-y-sumara-a-cristian-cuevas/2026-12-28/160459.html",
+      "fecha_publicacion": "2026-12-28 160459"
     },
     {
       "titulo": "La fórmula de Colo Colo para seducir a Talleres por Bruno Barticciotto",
@@ -20,16 +26,16 @@
       "fecha_publicacion": "2026-12-28 153212"
     },
     {
-      "titulo": "Por encima de Vidal y Correa: La exigencia económica que alejó a Romero de Colo Colo",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/por-encima-de-vidal-y-correa-la-exigencia-economica-que-alejo-a-romero/2026-12-28/140542.html",
-      "fecha_publicacion": "2026-12-28 140542"
-    },
-    {
       "titulo": "Matías Catalán ya está en Chile para convertirse en el segundo refuerzo de Colo Colo",
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/28/1221150/matiascatalan-colocolo-refuerzo-2027.html",
       "fecha_publicacion": "2026-12-28 12:28"
+    },
+    {
+      "titulo": "Matías Catalán llegó a Chile para sumarse a Colo Colo",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/matias-catalan-llego-a-chile-para-sumarse-a-colo-colo/2026-12-28/122017.html",
+      "fecha_publicacion": "2026-12-28 122017"
     },
     {
       "titulo": "Prensa uruguaya anticipó que Colo Colo será el único chileno en la Serie Río de la Plata",
@@ -54,24 +60,6 @@
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/28/1221118/alejandrotabilo-2027.html",
       "fecha_publicacion": "2026-12-28 10:34"
-    },
-    {
-      "titulo": "Desde Colombia revelaron conversaciones de Jhojan Valencia con Libertad de Garnero",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/desde-colombia-revelaron-conversaciones-de-jhojan-valencia-con-libertad/2026-12-28/092958.html",
-      "fecha_publicacion": "2026-12-28 092958"
-    },
-    {
-      "titulo": "Pellerano pidió en la UC a un delantero pretendido por Universidad de Chile",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/pellerano-pidio-en-la-uc-a-un-delantero-pretendido-por-universidad-de/2026-12-28/084100.html",
-      "fecha_publicacion": "2026-12-28 084100"
-    },
-    {
-      "titulo": "Revelan propuesta de Buffon a Vidal en despedida de Tévez: \"¿Estoy para un año en Colo Colo?\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/revelan-propuesta-de-buffon-a-vidal-en-despedida-de-tevez-estoy-para/2026-12-27/185214.html",
-      "fecha_publicacion": "2026-12-27 185214"
     }
   ]
 }
