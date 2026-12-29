@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-29T18:00:52.617032+00:00",
+  "actualizado": "2026-12-29T18:30:37.556024+00:00",
   "noticias": [
+    {
+      "titulo": "Nicolás Núñez asumió como nuevo entrenador de Deportes La Serena",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/la-serena/nicolas-nunez-asumio-como-nuevo-entrenador-de-deportes-la-serena/2026-12-29/151530.html",
+      "fecha_publicacion": "2026-12-29 151530"
+    },
+    {
+      "titulo": "Mosa y prohibición a casas de apuestas: Le afecta a Colo Colo y a la mayoría de los clubes",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/mosa-y-prohibicion-a-casas-de-apuestas-le-afecta-a-colo-colo-y-a-la/2026-12-29/150447.html",
+      "fecha_publicacion": "2026-12-29 150447"
+    },
     {
       "titulo": "Alamos por prohibición de casas de apuestas: Genera un caos en una industria frágil",
       "fuente": "Cooperativa",
@@ -38,12 +50,6 @@
       "fecha_publicacion": "2026-12-29 13:32"
     },
     {
-      "titulo": "Colo Colo y la U entraron al top 10 de destacado ranking a nivel sudamericano",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-y-la-u-entraron-al-top-10-de-destacado-ranking-a-nivel/2026-12-29/115454.html",
-      "fecha_publicacion": "2026-12-29 115454"
-    },
-    {
       "titulo": "Alcalde de Lampa y el posible estadio de la U: \"Me encantaría que para los 100 años se anuncie\"",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/alcalde-de-lampa-y-el-posible-estadio-de-la-u-me-encantaria-que-para/2026-12-29/110132.html",
@@ -72,12 +78,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-u-y-alexis-acercaron-numeros-e-intensificaron-dialogos-con-montreal/2026-12-28/153212.html",
       "fecha_publicacion": "2026-12-28 153212"
-    },
-    {
-      "titulo": "Por encima de Vidal y Correa: La exigencia económica que alejó a Romero de Colo Colo",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/por-encima-de-vidal-y-correa-la-exigencia-economica-que-alejo-a-romero/2026-12-28/140542.html",
-      "fecha_publicacion": "2026-12-28 140542"
     }
   ]
 }
