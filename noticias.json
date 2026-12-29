@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-29T17:30:32.342463+00:00",
+  "actualizado": "2026-12-29T18:00:52.617032+00:00",
   "noticias": [
+    {
+      "titulo": "Alamos por prohibición de casas de apuestas: Genera un caos en una industria frágil",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/alamos-por-prohibicion-de-casas-de-apuestas-genera-un-caos-en-una/2026-12-29/143417.html",
+      "fecha_publicacion": "2026-12-29 143417"
+    },
     {
       "titulo": "Mayo abordó la opción de Alexis: \"Es difícil que un club no quiera contar con él\"",
       "fuente": "Cooperativa",
@@ -26,7 +32,7 @@
       "fecha_publicacion": "2026-12-29 135030"
     },
     {
-      "titulo": "Confirman sede para la Supercopa 2027: Coquimbo defenderá la corona en el puerto ’pirata’",
+      "titulo": "Confirman sede y horario para la Supercopa 2027: Coquimbo defenderá la corona en el puerto ’pirata’",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/29/confirman-sede-supercopa-2027-coquimbo-recibira-a-los-tres-grandes.shtml",
       "fecha_publicacion": "2026-12-29 13:32"
@@ -56,18 +62,6 @@
       "fecha_publicacion": "2026-12-29 085450"
     },
     {
-      "titulo": "Acciones en Palestino abren inquietudes sobre postura de ministro del Deporte sobre apuestas online",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/28/acciones-en-palestino-abren-inquietudes-sobre-postura-de-ministro-del-deporte-sobre-apuestas-online.shtml",
-      "fecha_publicacion": "2026-12-28 17:02"
-    },
-    {
-      "titulo": "La U acelera por Alexis Sánchez: gestionan para que deje Montreal y dan fecha clave para ficharlo",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/28/la-u-acelera-por-alexis-sanchez-gestionan-para-que-deje-montreal-y-dan-fecha-clave-para-ficharlo.shtml",
-      "fecha_publicacion": "2026-12-28 16:12"
-    },
-    {
       "titulo": "La fórmula de Colo Colo para seducir a Talleres por Bruno Barticciotto",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/la-formula-de-colo-colo-para-seducir-a-talleres-por-bruno-barticciotto/2026-12-28/153453.html",
@@ -84,12 +78,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/por-encima-de-vidal-y-correa-la-exigencia-economica-que-alejo-a-romero/2026-12-28/140542.html",
       "fecha_publicacion": "2026-12-28 140542"
-    },
-    {
-      "titulo": "Matías Catalán llegó a Chile para sumarse a Colo Colo",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/matias-catalan-llego-a-chile-para-sumarse-a-colo-colo/2026-12-28/122017.html",
-      "fecha_publicacion": "2026-12-28 122017"
     }
   ]
 }
