@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-29T19:30:31.467660+00:00",
+  "actualizado": "2026-12-29T20:00:34.083103+00:00",
   "noticias": [
+    {
+      "titulo": "La U y Colo Colo cuestionan veto a apuestas y exigen regularización: \"¿Nos interesa la ludopatía?\"",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/29/la-u-y-colo-colo-cuestionan-veto-a-apuestas-y-exigen-regularizacion-nos-interesa-la-ludopatia.shtml",
+      "fecha_publicacion": "2026-12-29 16:57"
+    },
     {
       "titulo": "Universidad Católica abrochó el fichaje del volante Pablo Ruiz",
       "fuente": "Cooperativa",
@@ -86,12 +92,6 @@
       "fecha_publicacion": "2026-12-29 13:32"
     },
     {
-      "titulo": "Colo Colo y la U entraron al top 10 de destacado ranking a nivel sudamericano",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-y-la-u-entraron-al-top-10-de-destacado-ranking-a-nivel/2026-12-29/115454.html",
-      "fecha_publicacion": "2026-12-29 115454"
-    },
-    {
       "titulo": "Alcalde de Lampa y el posible estadio de la U: \"Me encantaría que para los 100 años se anuncie\"",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/alcalde-de-lampa-y-el-posible-estadio-de-la-u-me-encantaria-que-para/2026-12-29/110132.html",
@@ -102,12 +102,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/29/presidente-de-limache-explico-los-contratos-de-montecinos-y-pacto-con-pinares-estamos-tranquilos.shtml",
       "fecha_publicacion": "2026-12-29 10:01"
-    },
-    {
-      "titulo": "Sin humo: Los fichajes confirmados para la Liga de Primera 2027",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/sin-humo-los-fichajes-confirmados-para-la-liga-de-primera-2027/2026-12-28/185626.html",
-      "fecha_publicacion": "2026-12-28 185626"
     }
   ]
 }
