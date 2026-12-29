@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-29T19:00:34.326927+00:00",
+  "actualizado": "2026-12-29T19:30:31.467660+00:00",
   "noticias": [
+    {
+      "titulo": "Universidad Católica abrochó el fichaje del volante Pablo Ruiz",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-abrocho-el-fichaje-del-volante-pablo-ruiz/2026-12-29/161047.html",
+      "fecha_publicacion": "2026-12-29 161047"
+    },
+    {
+      "titulo": "FFCh desmiente haber ofrecido a Manuel Pellegrini la banca de La Roja: emitió comunicado oficial",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/la-roja/2026/12/29/ffch-desmiente-haber-ofrecido-a-manuel-pellegrini-la-banca-de-la-roja-emitio-comunicado-oficial.shtml",
+      "fecha_publicacion": "2026-12-29 16:04"
+    },
     {
       "titulo": "Matías Catalán destacó la motivación de disputar la Copa Libertadores con Colo Colo",
       "fuente": "Cooperativa",
@@ -24,6 +36,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-acelero-gestiones-y-el-fichaje-de-diego-valdes-es-inminente/2026-12-29/153014.html",
       "fecha_publicacion": "2026-12-29 153014"
+    },
+    {
+      "titulo": "Colo Colo presenta a Matías Catalán como segundo fichaje y asegura a su tercer refuerzo",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/29/1221279/colocolo-matias-catalan-diego-valdes.html",
+      "fecha_publicacion": "2026-12-29 15:23"
     },
     {
       "titulo": "Matías Catalán proyectó su etapa en Colo Colo: Vengo a aportar madurez",
