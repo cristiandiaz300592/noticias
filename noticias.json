@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-12-30T11:00:38.757773+00:00",
+  "actualizado": "2026-12-30T11:30:31.251875+00:00",
   "noticias": [
+    {
+      "titulo": "Movimiento en Cruzados: Familia Pavez aumentó su participación tras compra de acciones",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/movimiento-en-cruzados-familia-pavez-aumento-su-participacion-tras/2026-12-30/080227.html",
+      "fecha_publicacion": "2026-12-30 080227"
+    },
     {
       "titulo": "Movidas: Jean Meneses llegaría a Everton, ex UC y U ficha por Wanderers y Puerto Montt se refuerza con figura del clásico rival",
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/29/1221315/jean-meneses-everton-gomez-wanderers.html",
       "fecha_publicacion": "2026-12-29 23:54"
-    },
-    {
-      "titulo": "Everton renovó el vínculo del técnico Walter Ribonetto para la temporada 2027",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/everton/everton-renovo-el-vinculo-del-tecnico-walter-ribonetto-para-la-temporada/2026-12-29/200120.html",
-      "fecha_publicacion": "2026-12-29 200120"
     },
     {
       "titulo": "Fernández Vial volverá a jugar en 2027: ANFA levantó castigo de dos años tras votación de clubes",
@@ -84,6 +84,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/alamos-por-prohibicion-de-casas-de-apuestas-genera-un-caos-en-una/2026-12-29/143417.html",
       "fecha_publicacion": "2026-12-29 143417"
+    },
+    {
+      "titulo": "Matías Claro reveló que Universidad Católica apunta a 13 fichajes para 2027",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/matias-claro-revelo-que-universidad-catolica-apunta-a-13-fichajes-para/2026-12-29/135715.html",
+      "fecha_publicacion": "2026-12-29 135715"
     },
     {
       "titulo": "Felipe Mora y la clave para buscar el título: Debemos tener las pilas puestas desde el primer día",
