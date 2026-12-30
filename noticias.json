@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-30T16:30:30.801632+00:00",
+  "actualizado": "2026-12-30T17:00:32.824866+00:00",
   "noticias": [
+    {
+      "titulo": "Colo Colo sigue armándose para 2027 con la incorporación de Diego Valdés",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-sigue-armandose-para-2027-con-la-incorporacion-de-diego-valdes/2026-12-30/134205.html",
+      "fecha_publicacion": "2026-12-30 134205"
+    },
+    {
+      "titulo": "Ñublense asegura que FIFA le levantó prohibición de inscribir jugadores: club podrá sumar refuerzos",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/30/nublense-asegura-que-fifa-le-levanto-prohibicion-de-inscribir-jugadores-club-podra-sumar-refuerzos.shtml",
+      "fecha_publicacion": "2026-12-30 13:41"
+    },
+    {
+      "titulo": "La serie de cambios en materia de dopaje que impactan al tenis y la modificación que hubiese \"protegido\" a Jarry",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/30/1221353/cambios-dopaje-tenis-jarry.html",
+      "fecha_publicacion": "2026-12-30 13:24"
+    },
     {
       "titulo": "Manuel Pellegrini no está caído: destapan conversaciones y cómo \"avanza\" su arribo a La Roja",
       "fuente": "BioBioChile",
@@ -24,12 +42,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/nublense/fifa-levanto-la-sancion-que-impedia-a-nublense-inscribir-jugadores/2026-12-30/122949.html",
       "fecha_publicacion": "2026-12-30 122949"
-    },
-    {
-      "titulo": "Superó a Cristiano Ronaldo: Zampedri cerró 2026 entre los diez máximos goleadores del mundo",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/supero-a-cristiano-ronaldo-zampedri-cerro-2026-entre-los-diez-maximos/2026-12-30/122041.html",
-      "fecha_publicacion": "2026-12-30 122041"
     },
     {
       "titulo": "Diego Valdés, refuerzo de Colo Colo: Un paso por Vélez marcado por las lesiones y cómo le fue cuando coincidió con Ortiz",
@@ -60,12 +72,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/29/fernandez-vial-volvera-a-jugar-en-2027-anfa-levanto-castigo-de-dos-anos-tras-votacion-de-clubes.shtml",
       "fecha_publicacion": "2026-12-29 19:11"
-    },
-    {
-      "titulo": "La Serena apuesta por un ex Católica: Nicolás Núñez es nuevo técnico de los ’papayeros’",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/29/la-serena-apuesta-por-un-ex-catolica-nicolas-nunez-es-nuevo-tecnico-de-los-papayeros.shtml",
-      "fecha_publicacion": "2026-12-29 19:10"
     },
     {
       "titulo": "Federación de Fútbol de Chile: \"No se ha realizado ninguna propuesta formal a Manuel Pellegrini\"",
