@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-30T13:30:34.368361+00:00",
+  "actualizado": "2026-12-30T14:00:38.682820+00:00",
   "noticias": [
+    {
+      "titulo": "Ministro del Deporte proyecta regreso de público visitante: \"Tenemos que normalizar esa situación\"",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/ministro-del-deporte-proyecta-regreso-de-publico-visitante-tenemos-que/2026-12-30/105306.html",
+      "fecha_publicacion": "2026-12-30 105306"
+    },
+    {
+      "titulo": "O'Higgins oficializó el fichaje del delantero argentino Franco Torres",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/ohiggins/o-higgins-oficializo-el-fichaje-del-delantero-argentino-franco-torres/2026-12-30/103044.html",
+      "fecha_publicacion": "2026-12-30 103044"
+    },
     {
       "titulo": "Montecinos evalúa acciones contra Limache por audio filtrado: abogado lo exculpa de lío con ANFP",
       "fuente": "BioBioChile",
@@ -50,34 +62,22 @@
       "fecha_publicacion": "2026-12-29 18:32"
     },
     {
-      "titulo": "La U y Colo Colo defienden las casas de apuestas ilegales y ahora dicen preocuparse por la ludopatía",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/29/la-u-y-colo-colo-cuestionan-veto-a-apuestas-y-exigen-regularizacion-nos-interesa-la-ludopatia.shtml",
-      "fecha_publicacion": "2026-12-29 16:57"
-    },
-    {
       "titulo": "Universidad Católica abrochó el fichaje del volante Pablo Ruiz",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-abrocho-el-fichaje-del-volante-pablo-ruiz/2026-12-29/161047.html",
       "fecha_publicacion": "2026-12-29 161047"
     },
     {
-      "titulo": "Colo Colo aceleró gestiones y el fichaje de Diego Valdés es inminente",
+      "titulo": "Federación de Fútbol de Chile: \"No se ha realizado ninguna propuesta formal a Manuel Pellegrini\"",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-acelero-gestiones-y-el-fichaje-de-diego-valdes-es-inminente/2026-12-29/153014.html",
-      "fecha_publicacion": "2026-12-29 153014"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/federacion-de-futbol-de-chile-no-se-ha-realizado-ninguna-propuesta/2026-12-29/153358.html",
+      "fecha_publicacion": "2026-12-29 153358"
     },
     {
       "titulo": "Matías Catalán proyectó su etapa en Colo Colo: Vengo a aportar madurez",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/matias-catalan-proyecto-su-etapa-en-colo-colo-vengo-a-aportar-madurez/2026-12-29/152233.html",
       "fecha_publicacion": "2026-12-29 152233"
-    },
-    {
-      "titulo": "Nicolás Núñez asumió como nuevo entrenador de Deportes La Serena",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/la-serena/nicolas-nunez-asumio-como-nuevo-entrenador-de-deportes-la-serena/2026-12-29/151530.html",
-      "fecha_publicacion": "2026-12-29 151530"
     },
     {
       "titulo": "Mosa y prohibición a casas de apuestas: Le afecta a Colo Colo y a la mayoría de los clubes",
