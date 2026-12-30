@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-30T12:00:33.244055+00:00",
+  "actualizado": "2026-12-30T12:30:31.560026+00:00",
   "noticias": [
+    {
+      "titulo": "Montecinos evalúa acciones contra Limache por audio filtrado: abogado lo exculpa de lío con ANFP",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/30/montecinos-evalua-acciones-contra-limache-por-audio-filtrado-abogado-lo-exculpa-de-lio-con-anfp.shtml",
+      "fecha_publicacion": "2026-12-30 09:07"
+    },
+    {
+      "titulo": "La U oficializó el regreso de Fernanda Pinilla para los 100 años",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-u-oficializo-el-regreso-de-fernanda-pinilla-para-los-100-anos/2026-12-30/090058.html",
+      "fecha_publicacion": "2026-12-30 090058"
+    },
     {
       "titulo": "Diego Valdés dio un paso más a Colo Colo tras someterse a exámenes médicos",
       "fuente": "Cooperativa",
@@ -56,16 +68,16 @@
       "fecha_publicacion": "2026-12-29 16:04"
     },
     {
-      "titulo": "Federación de Fútbol de Chile: \"No se ha realizado ninguna propuesta formal a Manuel Pellegrini\"",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/federacion-de-futbol-de-chile-no-se-ha-realizado-ninguna-propuesta/2026-12-29/153358.html",
-      "fecha_publicacion": "2026-12-29 153358"
-    },
-    {
       "titulo": "Colo Colo aceleró gestiones y el fichaje de Diego Valdés es inminente",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-acelero-gestiones-y-el-fichaje-de-diego-valdes-es-inminente/2026-12-29/153014.html",
       "fecha_publicacion": "2026-12-29 153014"
+    },
+    {
+      "titulo": "Matías Catalán proyectó su etapa en Colo Colo: Vengo a aportar madurez",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/matias-catalan-proyecto-su-etapa-en-colo-colo-vengo-a-aportar-madurez/2026-12-29/152233.html",
+      "fecha_publicacion": "2026-12-29 152233"
     },
     {
       "titulo": "Nicolás Núñez asumió como nuevo entrenador de Deportes La Serena",
@@ -80,22 +92,10 @@
       "fecha_publicacion": "2026-12-29 150447"
     },
     {
-      "titulo": "Alamos por prohibición de casas de apuestas: Genera un caos en una industria frágil",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/alamos-por-prohibicion-de-casas-de-apuestas-genera-un-caos-en-una/2026-12-29/143417.html",
-      "fecha_publicacion": "2026-12-29 143417"
-    },
-    {
       "titulo": "Matías Claro reveló que Universidad Católica apunta a 13 fichajes para 2027",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/matias-claro-revelo-que-universidad-catolica-apunta-a-13-fichajes-para/2026-12-29/135715.html",
       "fecha_publicacion": "2026-12-29 135715"
-    },
-    {
-      "titulo": "Felipe Mora y la clave para buscar el título: Debemos tener las pilas puestas desde el primer día",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/felipe-mora-y-la-clave-para-buscar-el-titulo-debemos-tener-las-pilas/2026-12-29/135030.html",
-      "fecha_publicacion": "2026-12-29 135030"
     }
   ]
 }
