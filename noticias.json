@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-30T16:00:38.410073+00:00",
+  "actualizado": "2026-12-30T16:30:30.801632+00:00",
   "noticias": [
+    {
+      "titulo": "Manuel Pellegrini no está caído: destapan conversaciones y cómo \"avanza\" su arribo a La Roja",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/la-roja/2026/12/30/manuel-pellegrini-no-esta-caido-destapan-conversaciones-de-la-roja-con-el-dt.shtml",
+      "fecha_publicacion": "2026-12-30 13:06"
+    },
+    {
+      "titulo": "Universidad Católica fichó al lateral derecho Francisco Salinas",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-ficho-al-lateral-derecho-francisco-salinas/2026-12-30/130514.html",
+      "fecha_publicacion": "2026-12-30 130514"
+    },
+    {
+      "titulo": "Serie Río de La Plata oficializó horario y rival de Colo Colo",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/serie-rio-de-la-plata-oficializo-horario-y-rival-de-colo-colo/2026-12-30/125715.html",
+      "fecha_publicacion": "2026-12-30 125715"
+    },
     {
       "titulo": "FIFA levantó la sanción que impedía a Ñublense inscribir jugadores",
       "fuente": "Cooperativa",
@@ -20,6 +38,12 @@
       "fecha_publicacion": "2026-12-30 12:00"
     },
     {
+      "titulo": "O'Higgins oficializó el fichaje del delantero argentino Franco Torres",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/ohiggins/o-higgins-oficializo-el-fichaje-del-delantero-argentino-franco-torres/2026-12-30/103044.html",
+      "fecha_publicacion": "2026-12-30 103044"
+    },
+    {
       "titulo": "Montecinos evalúa acciones contra Limache por audio filtrado: abogado lo exculpa de lío con ANFP",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/30/montecinos-evalua-acciones-contra-limache-por-audio-filtrado-abogado-lo-exculpa-de-lio-con-anfp.shtml",
@@ -30,18 +54,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-u-oficializo-el-regreso-de-fernanda-pinilla-para-los-100-anos/2026-12-30/090058.html",
       "fecha_publicacion": "2026-12-30 090058"
-    },
-    {
-      "titulo": "Diego Valdés dio un paso más a Colo Colo tras someterse a exámenes médicos",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/diego-valdes-dio-un-paso-mas-a-colo-colo-tras-someterse-a-examenes/2026-12-30/082506.html",
-      "fecha_publicacion": "2026-12-30 082506"
-    },
-    {
-      "titulo": "Movimiento en Cruzados: Familia Pavez aumentó su participación tras compra de acciones",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/movimiento-en-cruzados-familia-pavez-aumento-su-participacion-tras/2026-12-30/080227.html",
-      "fecha_publicacion": "2026-12-30 080227"
     },
     {
       "titulo": "Fernández Vial volverá a jugar en 2027: ANFA levantó castigo de dos años tras votación de clubes",
@@ -56,12 +68,6 @@
       "fecha_publicacion": "2026-12-29 19:10"
     },
     {
-      "titulo": "Claudio Borghi revela que se arrepiente de haber dirigido a La Roja y apunta contra \"viudas\" de Bielsa",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/la-roja/2026/12/29/claudio-borghi-se-arrepiente-de-haber-dirigido-a-la-roja.shtml",
-      "fecha_publicacion": "2026-12-29 18:32"
-    },
-    {
       "titulo": "Federación de Fútbol de Chile: \"No se ha realizado ninguna propuesta formal a Manuel Pellegrini\"",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-chilena/federacion-de-futbol-de-chile-no-se-ha-realizado-ninguna-propuesta/2026-12-29/153358.html",
@@ -72,12 +78,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/matias-catalan-proyecto-su-etapa-en-colo-colo-vengo-a-aportar-madurez/2026-12-29/152233.html",
       "fecha_publicacion": "2026-12-29 152233"
-    },
-    {
-      "titulo": "Matías Claro reveló que Universidad Católica apunta a 13 fichajes para 2027",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/matias-claro-revelo-que-universidad-catolica-apunta-a-13-fichajes-para/2026-12-29/135715.html",
-      "fecha_publicacion": "2026-12-29 135715"
     }
   ]
 }
