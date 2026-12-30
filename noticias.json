@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-30T15:30:42.129810+00:00",
+  "actualizado": "2026-12-30T16:00:38.410073+00:00",
   "noticias": [
+    {
+      "titulo": "FIFA levantó la sanción que impedía a Ñublense inscribir jugadores",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/nublense/fifa-levanto-la-sancion-que-impedia-a-nublense-inscribir-jugadores/2026-12-30/122949.html",
+      "fecha_publicacion": "2026-12-30 122949"
+    },
     {
       "titulo": "Superó a Cristiano Ronaldo: Zampedri cerró 2026 entre los diez máximos goleadores del mundo",
       "fuente": "Cooperativa",
@@ -12,18 +18,6 @@
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/30/1221339/diegovaldes-colocolo-velez-lesiones-ortiz.html",
       "fecha_publicacion": "2026-12-30 12:00"
-    },
-    {
-      "titulo": "Ministro proyecta regreso de público visitante al fútbol: hay que normalizar esa situación",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/ministro-proyecta-regreso-de-publico-visitante-al-futbol-hay-que/2026-12-30/105306.html",
-      "fecha_publicacion": "2026-12-30 105306"
-    },
-    {
-      "titulo": "O'Higgins oficializó el fichaje del delantero argentino Franco Torres",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/ohiggins/o-higgins-oficializo-el-fichaje-del-delantero-argentino-franco-torres/2026-12-30/103044.html",
-      "fecha_publicacion": "2026-12-30 103044"
     },
     {
       "titulo": "Montecinos evalúa acciones contra Limache por audio filtrado: abogado lo exculpa de lío con ANFP",
@@ -66,12 +60,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/la-roja/2026/12/29/claudio-borghi-se-arrepiente-de-haber-dirigido-a-la-roja.shtml",
       "fecha_publicacion": "2026-12-29 18:32"
-    },
-    {
-      "titulo": "Universidad Católica abrochó el fichaje del volante Pablo Ruiz",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-abrocho-el-fichaje-del-volante-pablo-ruiz/2026-12-29/161047.html",
-      "fecha_publicacion": "2026-12-29 161047"
     },
     {
       "titulo": "Federación de Fútbol de Chile: \"No se ha realizado ninguna propuesta formal a Manuel Pellegrini\"",
