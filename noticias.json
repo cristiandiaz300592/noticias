@@ -1,17 +1,23 @@
 {
-  "actualizado": "2026-12-31T06:53:41.373372+00:00",
+  "actualizado": "2026-12-31T14:00:33.251613+00:00",
   "noticias": [
+    {
+      "titulo": "Zampedri conquista un lugar entre los 10 máximos goleadores del mundo en 2026: superó a Cristiano",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/31/zampedri-conquista-un-lugar-entre-los-10-maximos-goleadores-del-mundo-en-2026-supero-a-cristiano.shtml",
+      "fecha_publicacion": "2026-12-31 09:56"
+    },
+    {
+      "titulo": "Colo Colo acerca su cuarto fichaje, un anhelo se complica y Mosa le manda mensaje a Ortiz",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/31/1221460/colocolo-fichajes-2027.html",
+      "fecha_publicacion": "2026-12-31 09:18"
+    },
     {
       "titulo": "Movidas: La U tiene en carpeta a Enzo Ferrario, Daniel \"Popin\" Castro iría a Everton y Cobresal y Cobreloa anuncian refuerzos",
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2026/12/30/1221434/enzo-ferrario-udechile-daniel-castro.html",
       "fecha_publicacion": "2026-12-30 23:12"
-    },
-    {
-      "titulo": "Universidad de Chile tiene en carpeta a un defensor formado en la UC",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/universidad-de-chile-tiene-en-carpeta-a-un-defensor-formado-en-la-uc/2026-12-30/211123.html",
-      "fecha_publicacion": "2026-12-30 211123"
     },
     {
       "titulo": "\"Menos mal se equivocó\": revelan polémica frase que habría dicho Garay tras final de Copa Chile",
@@ -86,40 +92,16 @@
       "fecha_publicacion": "2026-12-30 145414"
     },
     {
-      "titulo": "Católica va por viejo conocido: prepara millonaria apuesta para concretar regreso de Benjamín Kuscevic",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/30/catolica-va-por-viejo-conocido-prepara-millonaria-apuesta-para-concretar-regreso-de-benjamin-kuscevic.shtml",
-      "fecha_publicacion": "2026-12-30 14:41"
-    },
-    {
       "titulo": "Colo Colo acercó posiciones con Talleres por Bruno Barticciotto",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/colo-colo-acerco-posiciones-con-talleres-por-bruno-barticciotto/2026-12-30/142932.html",
       "fecha_publicacion": "2026-12-30 142932"
     },
     {
-      "titulo": "Ñublense asegura que FIFA le levantó prohibición de inscribir jugadores: club podrá sumar refuerzos",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/30/nublense-asegura-que-fifa-le-levanto-prohibicion-de-inscribir-jugadores-club-podra-sumar-refuerzos.shtml",
-      "fecha_publicacion": "2026-12-30 13:41"
-    },
-    {
-      "titulo": "Manuel Pellegrini no está caído: destapan conversaciones y cómo \"avanza\" su arribo a La Roja",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/la-roja/2026/12/30/manuel-pellegrini-no-esta-caido-destapan-conversaciones-de-la-roja-con-el-dt.shtml",
-      "fecha_publicacion": "2026-12-30 13:06"
-    },
-    {
-      "titulo": "Universidad Católica fichó al lateral derecho Francisco Salinas",
+      "titulo": "Serie Río de La Plata oficializó horario y rival de Colo Colo",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-ficho-al-lateral-derecho-francisco-salinas/2026-12-30/130514.html",
-      "fecha_publicacion": "2026-12-30 130514"
-    },
-    {
-      "titulo": "FIFA levantó la sanción que impedía a Ñublense inscribir jugadores",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/nublense/fifa-levanto-la-sancion-que-impedia-a-nublense-inscribir-jugadores/2026-12-30/122949.html",
-      "fecha_publicacion": "2026-12-30 122949"
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/serie-rio-de-la-plata-oficializo-horario-y-rival-de-colo-colo/2026-12-30/125715.html",
+      "fecha_publicacion": "2026-12-30 125715"
     }
   ]
 }
