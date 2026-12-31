@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-30T23:47:57.939117+00:00",
+  "actualizado": "2026-12-31T06:53:41.373372+00:00",
   "noticias": [
+    {
+      "titulo": "Movidas: La U tiene en carpeta a Enzo Ferrario, Daniel \"Popin\" Castro iría a Everton y Cobresal y Cobreloa anuncian refuerzos",
+      "fuente": "Emol",
+      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/30/1221434/enzo-ferrario-udechile-daniel-castro.html",
+      "fecha_publicacion": "2026-12-30 23:12"
+    },
+    {
+      "titulo": "Universidad de Chile tiene en carpeta a un defensor formado en la UC",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/universidad-de-chile-tiene-en-carpeta-a-un-defensor-formado-en-la-uc/2026-12-30/211123.html",
+      "fecha_publicacion": "2026-12-30 211123"
+    },
+    {
+      "titulo": "\"Menos mal se equivocó\": revelan polémica frase que habría dicho Garay tras final de Copa Chile",
+      "fuente": "BioBioChile",
+      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/30/menos-mal-se-equivoco-revelan-polemica-frase-que-habria-dicho-garay-tras-final-de-copa-chile.shtml",
+      "fecha_publicacion": "2026-12-30 21:08"
+    },
     {
       "titulo": "No perdió tiempo: Ñublense anunció a Ángelo Araos tras recibir luz verde de FIFA para fichar",
       "fuente": "BioBioChile",
@@ -26,18 +44,6 @@
       "fecha_publicacion": "2026-12-30 16:19"
     },
     {
-      "titulo": "Angelo Araos dejó Unión Española y fichó en Ñublense para 2027",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/nublense/angelo-araos-dejo-union-espanola-y-ficho-en-nublense-para-2027/2026-12-30/161801.html",
-      "fecha_publicacion": "2026-12-30 161801"
-    },
-    {
-      "titulo": "\"Grave incumplimiento\": La acusación que hizo el Sifup contra Colo Colo",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/30/1221403/sifup-colocolo-pago-finiquitos.html",
-      "fecha_publicacion": "2026-12-30 16:15"
-    },
-    {
       "titulo": "Matías Palavecino dejará Universidad Católica y partirá al fútbol colombiano",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/matias-palavecino-dejara-universidad-catolica-y-partira-al-futbol/2026-12-30/161243.html",
@@ -48,6 +54,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/sifup-denuncio-grave-incumplimiento-laboral-de-colo-colo-por-el-pago/2026-12-30/160659.html",
       "fecha_publicacion": "2026-12-30 160659"
+    },
+    {
+      "titulo": "Godoy Cruz quiere repatriar a Lucero y presentó oferta a la U",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/godoy-cruz-quiere-repatriar-a-lucero-y-presento-oferta-a-la-u/2026-12-30/153058.html",
+      "fecha_publicacion": "2026-12-30 153058"
     },
     {
       "titulo": "La U gestiona reunión presencial con Alexis Sánchez para destrabar su fichaje",
@@ -68,12 +80,6 @@
       "fecha_publicacion": "2026-12-30 151420"
     },
     {
-      "titulo": "Diego Valdés y su llegada a Colo Colo: Puede ser la camiseta más importante",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/diego-valdes-y-su-llegada-a-colo-colo-puede-ser-la-camiseta-mas/2026-12-30/145459.html",
-      "fecha_publicacion": "2026-12-30 145459"
-    },
-    {
       "titulo": "Mosa puso exigencias para el 2027: Revalidar el título y cuartos de final en Libertadores",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/mosa-puso-exigencias-para-el-2027-revalidar-el-titulo-y-cuartos-de/2026-12-30/145414.html",
@@ -92,22 +98,10 @@
       "fecha_publicacion": "2026-12-30 142932"
     },
     {
-      "titulo": "FIFA da pie atrás y levanta sanción a Ñublense",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/30/1221389/nublense-sancion-fifa-fichar.html",
-      "fecha_publicacion": "2026-12-30 14:12"
-    },
-    {
       "titulo": "Ñublense asegura que FIFA le levantó prohibición de inscribir jugadores: club podrá sumar refuerzos",
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/30/nublense-asegura-que-fifa-le-levanto-prohibicion-de-inscribir-jugadores-club-podra-sumar-refuerzos.shtml",
       "fecha_publicacion": "2026-12-30 13:41"
-    },
-    {
-      "titulo": "La serie de cambios en materia de dopaje que impactan al tenis y la modificación que hubiese \"protegido\" a Jarry",
-      "fuente": "Emol",
-      "enlace": "https://www.emol.com/noticias/Deportes/2026/12/30/1221353/cambios-dopaje-tenis-jarry.html",
-      "fecha_publicacion": "2026-12-30 13:24"
     },
     {
       "titulo": "Manuel Pellegrini no está caído: destapan conversaciones y cómo \"avanza\" su arribo a La Roja",
@@ -120,6 +114,12 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-ficho-al-lateral-derecho-francisco-salinas/2026-12-30/130514.html",
       "fecha_publicacion": "2026-12-30 130514"
+    },
+    {
+      "titulo": "FIFA levantó la sanción que impedía a Ñublense inscribir jugadores",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/nublense/fifa-levanto-la-sancion-que-impedia-a-nublense-inscribir-jugadores/2026-12-30/122949.html",
+      "fecha_publicacion": "2026-12-30 122949"
     }
   ]
 }
