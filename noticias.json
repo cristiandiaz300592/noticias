@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-31T17:30:52.821742+00:00",
+  "actualizado": "2026-12-31T18:00:32.327527+00:00",
   "noticias": [
+    {
+      "titulo": "La Liga de Primera 2027 comienza el último fin de semana de enero: Conoce el fixture",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-liga-de-primera-2027-comienza-el-ultimo-fin-de-semana-de-enero/2026-12-31/143743.html",
+      "fecha_publicacion": "2026-12-31 143743"
+    },
     {
       "titulo": "U. de Chile expresó su preocupación por delicado estado de salud de Alberto Quintano",
       "fuente": "Cooperativa",
@@ -30,24 +36,6 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/30/no-perdio-tiempo-nublense-anuncio-a-su-primer-refuerzo-tras-recibir-luz-verde-de-fifa-para-fichar.shtml",
       "fecha_publicacion": "2026-12-30 17:54"
-    },
-    {
-      "titulo": "Limache y Cobresal se juegan todo: Tribunal fija fecha en que se conocerían veredictos de denuncias",
-      "fuente": "BioBioChile",
-      "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/30/limache-y-cobresal-se-juegan-todo-tribunal-fija-fecha-en-que-se-conocerian-veredictos-de-denuncias.shtml",
-      "fecha_publicacion": "2026-12-30 16:58"
-    },
-    {
-      "titulo": "Godoy Cruz quiere repatriar a Lucero y presentó oferta a la U",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/godoy-cruz-quiere-repatriar-a-lucero-y-presento-oferta-a-la-u/2026-12-30/153058.html",
-      "fecha_publicacion": "2026-12-30 153058"
-    },
-    {
-      "titulo": "La U gestiona reunión presencial con Alexis Sánchez para destrabar su fichaje",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-u-gestiona-reunion-presencial-con-alexis-sanchez-para-destrabar-su/2026-12-30/152941.html",
-      "fecha_publicacion": "2026-12-30 152941"
     }
   ]
 }
