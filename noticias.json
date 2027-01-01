@@ -1,17 +1,17 @@
 {
-  "actualizado": "2027-01-01T15:00:32.382617+00:00",
+  "actualizado": "2027-01-01T15:30:26.856760+00:00",
   "noticias": [
+    {
+      "titulo": "\"Here we go\": Fabrizio Romano dio por hecho el arribo de Alexis a la U",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/here-we-go-fabrizio-romano-dio-por-hecho-el-arribo-de-alexis-a-la-u/2027-01-01/114900.html",
+      "fecha_publicacion": "2027-01-01 114900"
+    },
     {
       "titulo": "Unión Española reforzó su defensa con ex jugador de Cobreloa",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/union-espanola/union-espanola-reforzo-su-defensa-con-ex-jugador-de-cobreloa/2027-01-01/114533.html",
       "fecha_publicacion": "2027-01-01 114533"
-    },
-    {
-      "titulo": "\"Un siglo de amor incondicional\": La U inició la cuenta regresiva para sus 100 años",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/un-siglo-de-amor-incondicional-la-u-inicio-la-cuenta-regresiva-para/2027-01-01/095949.html",
-      "fecha_publicacion": "2027-01-01 095949"
     },
     {
       "titulo": "Spoiler, con la 10: Pusieron a la venta el estampado de Alexis para camisetas de la U",
@@ -30,12 +30,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/en-argentina-aseguraron-que-colo-colo-quiere-el-regreso-de-carlos-palacios/2026-12-31/184345.html",
       "fecha_publicacion": "2026-12-31 184345"
-    },
-    {
-      "titulo": "Volante que dejó el fútbol de Irak se ilusionó con llegar a la U: Uno siempre quiere jugar en un grande",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/volante-que-dejo-el-futbol-de-irak-se-ilusiono-con-llegar-a-la-u-uno/2026-12-31/172024.html",
-      "fecha_publicacion": "2026-12-31 172024"
     },
     {
       "titulo": "Llamado de Marcelo Díaz y 98% cerrado: las claves de la negociación de Alexis Sánchez con La U",
