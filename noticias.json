@@ -1,6 +1,18 @@
 {
-  "actualizado": "2027-01-01T21:00:30.857460+00:00",
+  "actualizado": "2027-01-01T21:30:43.157281+00:00",
   "noticias": [
+    {
+      "titulo": "Everton sondea el fichaje de Steffan Pino",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/everton/everton-sondea-el-fichaje-de-steffan-pino/2027-01-01/180801.html",
+      "fecha_publicacion": "2027-01-01 180801"
+    },
+    {
+      "titulo": "No los olvida: Leonardo Gil festejó el Año Nuevo con mensaje a Colo Colo",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/no-los-olvida-leonardo-gil-festejo-el-ano-nuevo-con-mensaje-a-colo-colo/2027-01-01/180220.html",
+      "fecha_publicacion": "2027-01-01 180220"
+    },
     {
       "titulo": "Universidad Católica anunció principio de acuerdo con el volante Pablo Ruiz",
       "fuente": "Cooperativa",
