@@ -1,11 +1,23 @@
 {
-  "actualizado": "2027-01-01T17:30:27.793944+00:00",
+  "actualizado": "2027-01-01T18:00:31.619230+00:00",
   "noticias": [
     {
-      "titulo": "Daniel Garnero fue oficializado como nuevo técnico de Libertad de Paraguay tras su salida de la UC",
+      "titulo": "Vozinha fue nombrado \"futbolista del año\" por The Guardian",
       "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/daniel-garnero-fue-oficializado-como-nuevo-tecnico-de-libertad-de/2027-01-01/130933.html",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/vozinha-fue-nombrado-futbolista-del-ano-por-the-guardian/2027-01-01/140237.html",
+      "fecha_publicacion": "2027-01-01 140237"
+    },
+    {
+      "titulo": "Daniel Garnero fue oficializado como nuevo DT de Libertad de Paraguay tras salir de la UC",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/daniel-garnero-fue-oficializado-como-nuevo-dt-de-libertad-de-paraguay/2027-01-01/130933.html",
       "fecha_publicacion": "2027-01-01 130933"
+    },
+    {
+      "titulo": "\"Here we go\": Fabrizio Romano dio por hecho el arribo de Alexis a la U",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/here-we-go-fabrizio-romano-dio-por-hecho-el-arribo-de-alexis-a-la-u/2027-01-01/114900.html",
+      "fecha_publicacion": "2027-01-01 114900"
     },
     {
       "titulo": "\"Un siglo de amor incondicional\": La U inició la cuenta regresiva para sus 100 años",
