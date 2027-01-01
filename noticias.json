@@ -1,6 +1,12 @@
 {
-  "actualizado": "2027-01-01T14:30:28.088969+00:00",
+  "actualizado": "2027-01-01T15:00:32.382617+00:00",
   "noticias": [
+    {
+      "titulo": "Unión Española reforzó su defensa con ex jugador de Cobreloa",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/union-espanola/union-espanola-reforzo-su-defensa-con-ex-jugador-de-cobreloa/2027-01-01/114533.html",
+      "fecha_publicacion": "2027-01-01 114533"
+    },
     {
       "titulo": "\"Un siglo de amor incondicional\": La U inició la cuenta regresiva para sus 100 años",
       "fuente": "Cooperativa",
@@ -18,6 +24,12 @@
       "fuente": "BioBioChile",
       "enlace": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2027/01/01/aseguran-que-alexis-sanchez-es-nuevo-refuerzo-de-la-u-tras-alcanzar-total-acuerdo-con-el-club.shtml",
       "fecha_publicacion": "2027-01-01 01:02"
+    },
+    {
+      "titulo": "En Argentina aseguraron que Colo Colo quiere el regreso de Carlos Palacios",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/en-argentina-aseguraron-que-colo-colo-quiere-el-regreso-de-carlos-palacios/2026-12-31/184345.html",
+      "fecha_publicacion": "2026-12-31 184345"
     },
     {
       "titulo": "Volante que dejó el fútbol de Irak se ilusionó con llegar a la U: Uno siempre quiere jugar en un grande",
@@ -38,16 +50,16 @@
       "fecha_publicacion": "2026-12-31 15:19"
     },
     {
+      "titulo": "El fixture de los clásicos de la Liga de Primera 2027",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/el-fixture-de-los-clasicos-de-la-liga-de-primera-2027/2026-12-31/150329.html",
+      "fecha_publicacion": "2026-12-31 150329"
+    },
+    {
       "titulo": "La Liga de Primera 2027 comienza el último fin de semana de enero: Conoce el fixture",
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-liga-de-primera-2027-comienza-el-ultimo-fin-de-semana-de-enero/2026-12-31/143743.html",
       "fecha_publicacion": "2026-12-31 143743"
-    },
-    {
-      "titulo": "U. de Chile expresó su preocupación por delicado estado de salud de Alberto Quintano",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/u-de-chile-expreso-su-preocupacion-por-delicado-estado-de-salud-de/2026-12-31/135338.html",
-      "fecha_publicacion": "2026-12-31 135338"
     }
   ]
 }
