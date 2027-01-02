@@ -1,11 +1,23 @@
 {
-  "actualizado": "2027-01-02T15:31:05.086367+00:00",
+  "actualizado": "2027-01-02T16:00:29.253463+00:00",
   "noticias": [
+    {
+      "titulo": "Ignacio Tapia se transformó en nuevo jugador de Deportes La Serena",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/la-serena/ignacio-tapia-se-transformo-en-nuevo-jugador-de-deportes-la-serena/2027-01-02/124717.html",
+      "fecha_publicacion": "2027-01-02 124717"
+    },
     {
       "titulo": "Un técnico de lujo para Marcelino Núñez en la Premier: Ipswich anuncia a Rafael Benítez",
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2027/01/02/1221571/ipswich-marcelino-benitez-entrenador.html",
       "fecha_publicacion": "2027-01-02 10:48"
+    },
+    {
+      "titulo": "Audax y choque de Damián Pizarro: rechazamos cualquier conducta que ponga en riesgo a personas",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/audax-italiano/audax-y-choque-de-damian-pizarro-rechazamos-cualquier-conducta-que/2027-01-02/093634.html",
+      "fecha_publicacion": "2027-01-02 093634"
     },
     {
       "titulo": "Los clubes europeos que seguirían a Gedeón Díaz y qué pasa con el posible regreso de Carlos Palacios a Colo Colo",
