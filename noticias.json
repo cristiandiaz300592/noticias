@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T15:00:29.310496+00:00",
+  "actualizado": "2027-01-02T15:30:25.644459+00:00",
   "noticias": [
     {
       "titulo": "Un técnico de lujo para Marcelino Núñez en la Premier: Ipswich anuncia a Rafael Benítez",
@@ -8,16 +8,16 @@
       "fecha_publicacion": "2027-01-02 10:48"
     },
     {
-      "titulo": "Audax y choque de Damián Pizarro: rechazamos cualquier conducta que ponga en riesgo a personas",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/audax-italiano/audax-y-choque-de-damian-pizarro-rechazamos-cualquier-conducta-que/2027-01-02/093634.html",
-      "fecha_publicacion": "2027-01-02 093634"
-    },
-    {
       "titulo": "Los clubes europeos que seguirían a Gedeón Díaz y qué pasa con el posible regreso de Carlos Palacios a Colo Colo",
       "fuente": "Emol",
       "enlace": "https://www.emol.com/noticias/Deportes/2027/01/02/1221562/gedeon-diaz-ofertas-carlospalacios-colocolo.html",
       "fecha_publicacion": "2027-01-02 08:50"
+    },
+    {
+      "titulo": "Universidad Católica anunció principio de acuerdo con el volante Pablo Ruiz",
+      "fuente": "Cooperativa",
+      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-anuncio-principio-de-acuerdo-con-el-volante-pablo/2027-01-01/155551.html",
+      "fecha_publicacion": "2027-01-01 155551"
     },
     {
       "titulo": "Vozinha fue nombrado \"futbolista del año\" por The Guardian",
@@ -36,18 +36,6 @@
       "fuente": "Cooperativa",
       "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/un-siglo-de-amor-incondicional-la-u-inicio-la-cuenta-regresiva-para/2027-01-01/095949.html",
       "fecha_publicacion": "2027-01-01 095949"
-    },
-    {
-      "titulo": "Spoiler, con la 10: Pusieron a la venta el estampado de Alexis para camisetas de la U",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/spoiler-con-la-10-pusieron-a-la-venta-el-estampado-de-alexis-para/2027-01-01/090731.html",
-      "fecha_publicacion": "2027-01-01 090731"
-    },
-    {
-      "titulo": "El fixture de los clásicos de la Liga de Primera 2027",
-      "fuente": "Cooperativa",
-      "enlace": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/el-fixture-de-los-clasicos-de-la-liga-de-primera-2027/2026-12-31/150329.html",
-      "fecha_publicacion": "2026-12-31 150329"
     }
   ]
 }
